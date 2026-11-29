@@ -1,7 +1,14 @@
 {
   "_comment": "Super Essex Vision. NFHS Network broadcasts of member schools, newest first. No \"thumb\" is stored: the renderer derives the broadcast frame from the game id (social.nfhsnetwork.com/thumbnails/<id>_nfhs_net.jpg), and every entry here was checked to have one. Rebuild with scripts/build-nfhs-videos.js.",
-  "generated": "2026-11-22T00:57:10.261Z",
+  "generated": "2026-11-29T01:56:27.141Z",
   "videos": [
+    {
+      "url": "https://www.nfhsnetwork.com/events/matawan-regional-high-school-aberdeen-nj/game642ecd009",
+      "source": "nfhs",
+      "title": "2026 NJSIAA Boys Soccer Playoffs — Millburn vs. Matawan Reg.",
+      "date": "2026-11-24",
+      "sport": "Varsity Boys Soccer"
+    },
     {
       "url": "https://www.nfhsnetwork.com/events/d1-media-pro/gam1001a5bbee",
       "source": "nfhs",
@@ -220,11 +227,11 @@
       "sport": "Varsity Boys Football"
     },
     {
-      "url": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam32f662b89f",
+      "url": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam000edf71bf",
       "source": "nfhs",
       "title": "Verona vs. Montclair",
       "date": "2026-10-28",
-      "sport": "Junior Varsity Girls Field Hockey"
+      "sport": "Varsity Girls Field Hockey"
     },
     {
       "url": "https://www.nfhsnetwork.com/events/d1-media-pro/gamae81a366d6",
@@ -232,13 +239,6 @@
       "title": "2026 ECT Semifinals SHP vs West Orange — Seton Hall Preparatory School vs. West Orange High School",
       "date": "2026-10-28",
       "sport": "Varsity Boys Soccer"
-    },
-    {
-      "url": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam000edf71bf",
-      "source": "nfhs",
-      "title": "Verona vs. Montclair",
-      "date": "2026-10-27",
-      "sport": "Varsity Girls Field Hockey"
     },
     {
       "url": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gamd2a7a0d5c9",
@@ -318,9 +318,9 @@
       "sport": "Junior Varsity Girls Soccer"
     },
     {
-      "url": "https://www.nfhsnetwork.com/events/hillside-high-school-hillside-nj/gam09c6d6745e",
+      "url": "https://www.nfhsnetwork.com/events/east-side-high-school-newark-nj/gam687b191ca3",
       "source": "nfhs",
-      "title": "Barringer vs. Hillside",
+      "title": "Barringer vs. East Side",
       "date": "2026-10-23",
       "sport": "Varsity Girls Volleyball"
     },
@@ -350,13 +350,6 @@
       "source": "nfhs",
       "title": "West Side vs. Hillside",
       "date": "2026-10-23",
-      "sport": "Varsity Girls Volleyball"
-    },
-    {
-      "url": "https://www.nfhsnetwork.com/events/east-side-high-school-newark-nj/gam687b191ca3",
-      "source": "nfhs",
-      "title": "Barringer vs. East Side",
-      "date": "2026-10-22",
       "sport": "Varsity Girls Volleyball"
     },
     {
@@ -421,6 +414,13 @@
       "title": "SBP vs. East Side",
       "date": "2026-10-19",
       "sport": "Varsity Girls Volleyball"
+    },
+    {
+      "url": "https://www.nfhsnetwork.com/events/d1-media-pro/gam2505be559d",
+      "source": "nfhs",
+      "title": "Weequahic vs. Chatham",
+      "date": "2026-10-19",
+      "sport": "Varsity Boys Football"
     }
   ]
 }
