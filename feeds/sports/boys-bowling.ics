@@ -23,6 +23,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:arb:105883394@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261130T155000
+DTEND;TZID=America/New_York:20261130T175000
+SUMMARY:Millburn High School vs West Orange High School (Varsity Boys Boy
+ s Bowling)
+DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:50 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104520393@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261201T154500
@@ -45,8 +54,7 @@ UID:arb:105018601@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261202T154500
 DTEND;TZID=America/New_York:20261202T174500
-SUMMARY:Nutley High School vs Bloomfield/Honeoye (Varsity Boys Boys Bowli
- ng)
+SUMMARY:Nutley High School vs Bloomfield/HFL (Varsity Boys Boys Bowling)
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -57,6 +65,23 @@ DTEND;TZID=America/New_York:20261203T060000
 SUMMARY:Nutley High School vs North Arlington High School (Varsity Boys B
  oys Bowling)
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 4:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105883473@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261203T155000
+DTEND;TZID=America/New_York:20261203T175000
+SUMMARY:Millburn High School vs TBD (Varsity Boys Boys Bowling)
+DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:50 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105883487@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261207T155000
+DTEND;TZID=America/New_York:20261207T175000
+SUMMARY:Millburn High School vs Seton Hall Prep (Varsity Boys Boys Bowlin
+ g)
+DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:50 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104520642@super-essex-conference
@@ -95,6 +120,24 @@ SUMMARY:Belleville High School vs Newark Lab High School (Varsity Boys Bo
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105883497@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261210T155000
+DTEND;TZID=America/New_York:20261210T175000
+SUMMARY:Livingston High School at Millburn High School (Varsity Boys Boys
+  Bowling)
+DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:50 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105883510@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261214T155000
+DTEND;TZID=America/New_York:20261214T175000
+SUMMARY:Millburn High School vs James Caldwell High School (Varsity Boys 
+ Boys Bowling)
+DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:50 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105018638@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261215T154500
@@ -122,6 +165,23 @@ SUMMARY:Montclair High School at Nutley High School (Varsity Boys Boys Bo
 DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105883535@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261217T155000
+DTEND;TZID=America/New_York:20261217T175000
+SUMMARY:Millburn High School vs TBD (Varsity Boys Boys Bowling)
+DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:50 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105883944@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261221T155000
+DTEND;TZID=America/New_York:20261221T175000
+SUMMARY:Millburn High School vs West Orange High School (Varsity Boys Boy
+ s Bowling)
+DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:50 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104521373@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T154500
@@ -138,6 +198,15 @@ DTEND;TZID=America/New_York:20261222T174500
 SUMMARY:Newark Lab High School at Nutley High School (Varsity Boys Boys B
  owling)
 DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105883966@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270104T155000
+DTEND;TZID=America/New_York:20270104T175000
+SUMMARY:Livingston High School at Millburn High School (Varsity Boys Boys
+  Bowling)
+DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:50 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104521462@super-essex-conference
@@ -165,6 +234,24 @@ DTEND;TZID=America/New_York:20270106T174500
 SUMMARY:Belleville High School vs Nutley High School (Varsity Boys Boys B
  owling)
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105884038@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270107T155000
+DTEND;TZID=America/New_York:20270107T175000
+SUMMARY:Millburn High School vs James Caldwell High School (Varsity Boys 
+ Boys Bowling)
+DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:50 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105884053@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270111T155000
+DTEND;TZID=America/New_York:20270111T175000
+SUMMARY:Millburn High School vs Seton Hall Prep (Varsity Boys Boys Bowlin
+ g)
+DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:50 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105018906@super-essex-conference
@@ -203,12 +290,29 @@ SUMMARY:Belleville High School vs Newark Lab High School (Varsity Boys Bo
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105884140@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270114T155000
+DTEND;TZID=America/New_York:20270114T175000
+SUMMARY:Millburn High School vs West Orange High School (Varsity Boys Boy
+ s Bowling)
+DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:50 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105019013@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270115T154500
 DTEND;TZID=America/New_York:20270115T174500
 SUMMARY:Nutley High School at Seton Hall Prep (Varsity Boys Boys Bowling)
 DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105884315@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270119T130000
+DTEND;TZID=America/New_York:20270119T150000
+SUMMARY:Millburn High School at TBD (Varsity Boys Boys Bowling)
+DESCRIPTION:Varsity Boys Boys Bowling - Away - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105019511@super-essex-conference
@@ -227,12 +331,28 @@ SUMMARY:Nutley High School vs TBD (Varsity Boys Boys Bowling)
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 2:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105884378@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270121T130000
+DTEND;TZID=America/New_York:20270121T150000
+SUMMARY:Millburn High School at TBD (Varsity Boys Boys Bowling)
+DESCRIPTION:Varsity Boys Boys Bowling - Away - 1:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105019518@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T140000
 DTEND;TZID=America/New_York:20270121T160000
 SUMMARY:Nutley High School vs TBD (Varsity Boys Boys Bowling)
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 2:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105884157@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270125T155000
+DTEND;TZID=America/New_York:20270125T175000
+SUMMARY:Millburn High School vs TBD (Varsity Boys Boys Bowling)
+DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:50 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105019032@super-essex-conference
@@ -260,6 +380,24 @@ DTEND;TZID=America/New_York:20270127T174500
 SUMMARY:Montclair High School at Nutley High School (Varsity Boys Boys Bo
  wling)
 DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105884168@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270128T155000
+DTEND;TZID=America/New_York:20270128T175000
+SUMMARY:Millburn High School vs Seton Hall Prep (Varsity Boys Boys Bowlin
+ g)
+DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:50 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105884185@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270201T155000
+DTEND;TZID=America/New_York:20270201T175000
+SUMMARY:Livingston High School at Millburn High School (Varsity Boys Boys
+  Bowling)
+DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:50 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105019069@super-essex-conference
@@ -304,5 +442,22 @@ DTEND;TZID=America/New_York:20270204T174500
 SUMMARY:Nutley High School at Morris Knolls High School (Varsity Boys Boy
  s Bowling)
 DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105884192@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270204T155000
+DTEND;TZID=America/New_York:20270204T175000
+SUMMARY:Millburn High School vs James Caldwell High School (Varsity Boys 
+ Boys Bowling)
+DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:50 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105884243@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270211T155000
+DTEND;TZID=America/New_York:20270211T175000
+SUMMARY:Millburn High School vs TBD (Varsity Boys Boys Bowling)
+DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:50 PM
 END:VEVENT
 END:VCALENDAR

@@ -60,11 +60,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:105718923@super-essex-conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261130T194500
-DTEND;TZID=America/New_York:20261130T214500
+DTSTART;TZID=America/New_York:20261130T193000
+DTEND;TZID=America/New_York:20261130T213000
 SUMMARY:Millburn High School vs Nutley High School (Varsity Boys Boys Ice
   Hockey)
-DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 7:45 PM
+DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 7:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105889574@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261201T161500
+DTEND;TZID=America/New_York:20261201T181500
+SUMMARY:Montclair High School vs Clifton High School (Varsity Boys Boys I
+ ce Hockey)
+DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103044912@super-essex-conference
@@ -1130,9 +1139,8 @@ UID:arb:104189482@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T161500
 DTEND;TZID=America/New_York:20270120T181500
-SUMMARY:Montclair High School vs Nutley High School (Varsity Boys Boys Ic
- e Hockey)
-DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 4:15 PM
+SUMMARY:Nutley High School at TBD (Varsity Boys Boys Ice Hockey)
+DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103558591@super-essex-conference
@@ -1160,6 +1168,15 @@ DTEND;TZID=America/New_York:20270120T184000
 SUMMARY:Seton Hall Prep at Christian Brothers Academy (Varsity Boys Boys 
  Ice Hockey)
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 4:40 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:103044314@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270122T170000
+DTEND;TZID=America/New_York:20270122T190000
+SUMMARY:Verona High School at Hoboken High School (Varsity Boys Boys Ice 
+ Hockey)
+DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103476580@super-essex-conference
@@ -1447,15 +1464,6 @@ DTEND;TZID=America/New_York:20270204T180000
 SUMMARY:Seton Hall Prep at Holy Ghost Preparatory School (Varsity Boys Bo
  ys Ice Hockey)
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:103044314@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270205T170000
-DTEND;TZID=America/New_York:20270205T190000
-SUMMARY:Verona High School at Hoboken High School (Varsity Boys Boys Ice 
- Hockey)
-DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105848082@super-essex-conference

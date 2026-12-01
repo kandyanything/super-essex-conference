@@ -23,13 +23,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:arb:105889119@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261211T160000
+DTEND;TZID=America/New_York:20261211T180000
+SUMMARY:Millburn High School at Seton Hall Prep (Varsity Boys Boys Swimmi
+ ng)
+DESCRIPTION:Varsity Boys Boys Swimming - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104576043@super-essex-conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270106T193000
-DTEND;TZID=America/New_York:20270106T213000
+DTSTART;TZID=America/New_York:20270106T194500
+DTEND;TZID=America/New_York:20270106T214500
 SUMMARY:Columbia High School at Millburn High School (Varsity Boys Boys S
  wimming)
-DESCRIPTION:Varsity Boys Boys Swimming - Away - 7:30 PM
+DESCRIPTION:Varsity Boys Boys Swimming - Away - 7:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104574466@super-essex-conference

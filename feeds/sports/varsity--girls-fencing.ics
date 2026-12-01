@@ -169,6 +169,15 @@ DESCRIPTION:Varsity Girls Girls Fencing - Away - 6:00 PM
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105898853@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261222T160000
+DTEND;TZID=America/New_York:20261222T180000
+SUMMARY:Columbia High School vs Chatham High School (Varsity Girls Girls 
+ Fencing)
+DESCRIPTION:Varsity Girls Girls Fencing - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104978994@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T180000
@@ -203,6 +212,15 @@ DTEND;TZID=America/New_York:20270105T203000
 SUMMARY:Montclair High School vs Newark Academy (Varsity Girls Girls Fenc
  ing)
 DESCRIPTION:Varsity Girls Girls Fencing - Home - 6:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105898946@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270107T160000
+DTEND;TZID=America/New_York:20270107T180000
+SUMMARY:Columbia High School vs Livingston High School (Varsity Girls Gir
+ ls Fencing)
+DESCRIPTION:Varsity Girls Girls Fencing - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105555581@super-essex-conference
@@ -330,6 +348,15 @@ DTEND;TZID=America/New_York:20270114T180000
 SUMMARY:West Orange High School vs Governor Livingston High School (Varsi
  ty Girls Girls Fencing)
 DESCRIPTION:Varsity Girls Girls Fencing - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105900170@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270114T183000
+DTEND;TZID=America/New_York:20270114T203000
+SUMMARY:Columbia High School vs Oak Knoll School of the Holy Child (Varsi
+ ty Girls Girls Fencing)
+DESCRIPTION:Varsity Girls Girls Fencing - Home - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105667844@super-essex-conference
@@ -520,15 +547,6 @@ SUMMARY:West Essex High School at Kent Place School (Varsity Girls Girls
 DESCRIPTION:Varsity Girls Girls Fencing - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104979115@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270201T180000
-DTEND;TZID=America/New_York:20270201T200000
-SUMMARY:Millburn High School vs Montclair High School (Varsity Girls Girl
- s Fencing)
-DESCRIPTION:Varsity Girls Girls Fencing - Home - 6:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105160358@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270201T183000
@@ -536,6 +554,15 @@ DTEND;TZID=America/New_York:20270201T203000
 SUMMARY:Livingston High School at Governor Livingston High School (Varsit
  y Girls Girls Fencing)
 DESCRIPTION:Varsity Girls Girls Fencing - Away - 6:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104979115@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270201T183000
+DTEND;TZID=America/New_York:20270201T203000
+SUMMARY:Millburn High School vs Montclair High School (Varsity Girls Girl
+ s Fencing)
+DESCRIPTION:Varsity Girls Girls Fencing - Home - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105768750@super-essex-conference

@@ -60,11 +60,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:105718923@super-essex-conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261130T194500
-DTEND;TZID=America/New_York:20261130T214500
+DTSTART;TZID=America/New_York:20261130T193000
+DTEND;TZID=America/New_York:20261130T213000
 SUMMARY:Millburn High School vs Nutley High School (Varsity Boys Boys Ice
   Hockey)
-DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 7:45 PM
+DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 7:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105889574@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261201T161500
+DTEND;TZID=America/New_York:20261201T181500
+SUMMARY:Montclair High School vs Clifton High School (Varsity Boys Boys I
+ ce Hockey)
+DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103044912@super-essex-conference
@@ -564,13 +573,13 @@ SUMMARY:East Side High School vs Morris Catholic High School (Varsity Boy
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104902638@super-essex-conference
+UID:arb:105889501@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261217T163000
 DTEND;TZID=America/New_York:20261217T183000
-SUMMARY:Montclair High School vs Ridgewood High School (Junior Varsity Bo
+SUMMARY:Montclair High School at Ridgewood High School (Junior Varsity Bo
  ys Boys Ice Hockey)
-DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 4:30 PM
+DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104222953@super-essex-conference
@@ -937,6 +946,15 @@ DTEND;TZID=America/New_York:20270106T180000
 SUMMARY:James Caldwell High School vs Glen Rock High School (Varsity Boys
   Boys Ice Hockey)
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105893410@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270106T163000
+DTEND;TZID=America/New_York:20270106T183000
+SUMMARY:Montclair High School vs Ridgewood High School (Junior Varsity Bo
+ ys Boys Ice Hockey)
+DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104490752@super-essex-conference
@@ -1400,9 +1418,8 @@ UID:arb:104189482@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T161500
 DTEND;TZID=America/New_York:20270120T181500
-SUMMARY:Montclair High School vs Nutley High School (Varsity Boys Boys Ic
- e Hockey)
-DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 4:15 PM
+SUMMARY:Nutley High School at TBD (Varsity Boys Boys Ice Hockey)
+DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103558591@super-essex-conference
@@ -1439,6 +1456,15 @@ DTEND;TZID=America/New_York:20270121T183000
 SUMMARY:East Side High School vs Montclair High School (Junior Varsity Bo
  ys Boys Ice Hockey)
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:103044314@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270122T170000
+DTEND;TZID=America/New_York:20270122T190000
+SUMMARY:Verona High School at Hoboken High School (Varsity Boys Boys Ice 
+ Hockey)
+DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103476580@super-essex-conference
@@ -1639,6 +1665,15 @@ SUMMARY:Montclair Kimberley Academy at Saint Peter's Prep High School (Ju
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105888694@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270128T163000
+DTEND;TZID=America/New_York:20270128T183000
+SUMMARY:East Side High School vs Roxbury High School (Junior Varsity Boys
+  Boys Ice Hockey)
+DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:103476497@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270129T163000
@@ -1780,15 +1815,6 @@ DTEND;TZID=America/New_York:20270204T180000
 SUMMARY:Seton Hall Prep at Holy Ghost Preparatory School (Varsity Boys Bo
  ys Ice Hockey)
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:103044314@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270205T170000
-DTEND;TZID=America/New_York:20270205T190000
-SUMMARY:Verona High School at Hoboken High School (Varsity Boys Boys Ice 
- Hockey)
-DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105577104@super-essex-conference

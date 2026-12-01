@@ -23,12 +23,39 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:arb:105883487@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261207T155000
+DTEND;TZID=America/New_York:20261207T175000
+SUMMARY:Millburn High School vs Seton Hall Prep (Varsity Boys Boys Bowlin
+ g)
+DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:50 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105884053@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270111T155000
+DTEND;TZID=America/New_York:20270111T175000
+SUMMARY:Millburn High School vs Seton Hall Prep (Varsity Boys Boys Bowlin
+ g)
+DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:50 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105019013@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270115T154500
 DTEND;TZID=America/New_York:20270115T174500
 SUMMARY:Nutley High School at Seton Hall Prep (Varsity Boys Boys Bowling)
 DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105884168@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270128T155000
+DTEND;TZID=America/New_York:20270128T175000
+SUMMARY:Millburn High School vs Seton Hall Prep (Varsity Boys Boys Bowlin
+ g)
+DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:50 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105335519@super-essex-conference

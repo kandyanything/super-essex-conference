@@ -51,6 +51,15 @@ SUMMARY:Livingston High School vs Passaic High School (Junior Varsity Gir
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105898893@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261212T110000
+DTEND;TZID=America/New_York:20261212T130000
+SUMMARY:Livingston High School vs Payne Tech (Varsity Girls Girls Basketb
+ all)
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:100563440@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261217T173000
@@ -150,9 +159,10 @@ UID:arb:100563464@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T160000
 DTEND;TZID=America/New_York:20270107T180000
-SUMMARY:Bloomfield High School at Livingston High School (Freshman Girls 
- Girls Basketball)
+SUMMARY:[Canceled] Bloomfield High School at Livingston High School (Fres
+ hman Girls Girls Basketball)
 DESCRIPTION:Freshman Girls Girls Basketball - Away - 4:00 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100563442@super-essex-conference
@@ -189,15 +199,6 @@ DTEND;TZID=America/New_York:20270109T150000
 SUMMARY:Livingston High School vs Newark Tech (Varsity Girls Girls Basket
  ball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 1:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105660492@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270111T160000
-DTEND;TZID=America/New_York:20270111T180000
-SUMMARY:Livingston High School at James Caldwell High School (Freshman Gi
- rls Girls Basketball)
-DESCRIPTION:Freshman Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100563918@super-essex-conference
@@ -285,9 +286,10 @@ UID:arb:100563469@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270123T083000
 DTEND;TZID=America/New_York:20270123T103000
-SUMMARY:Livingston High School vs Millburn High School (Freshman Girls Gi
- rls Basketball)
+SUMMARY:[Canceled] Livingston High School vs Millburn High School (Freshm
+ an Girls Girls Basketball)
 DESCRIPTION:Freshman Girls Girls Basketball - Home - 8:30 AM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100563451@super-essex-conference
@@ -375,9 +377,10 @@ UID:arb:104344812@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270204T160000
 DTEND;TZID=America/New_York:20270204T180000
-SUMMARY:Livingston High School vs Chatham High School (Freshman Girls Gir
- ls Basketball)
+SUMMARY:[Canceled] Livingston High School vs Chatham High School (Freshma
+ n Girls Girls Basketball)
 DESCRIPTION:Freshman Girls Girls Basketball - Home - 4:00 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104344861@super-essex-conference
@@ -420,9 +423,10 @@ UID:arb:100563474@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270209T160000
 DTEND;TZID=America/New_York:20270209T180000
-SUMMARY:East Orange Campus High School at Livingston High School (Freshma
- n Girls Girls Basketball)
+SUMMARY:[Canceled] East Orange Campus High School at Livingston High Scho
+ ol (Freshman Girls Girls Basketball)
 DESCRIPTION:Freshman Girls Girls Basketball - Away - 4:00 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100563453@super-essex-conference
@@ -465,9 +469,10 @@ UID:arb:104344945@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270212T160000
 DTEND;TZID=America/New_York:20270212T180000
-SUMMARY:Livingston High School vs James Caldwell High School (Freshman Gi
- rls Girls Basketball)
+SUMMARY:[Canceled] Livingston High School vs James Caldwell High School (
+ Freshman Girls Girls Basketball)
 DESCRIPTION:Freshman Girls Girls Basketball - Home - 4:00 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104644112@super-essex-conference
