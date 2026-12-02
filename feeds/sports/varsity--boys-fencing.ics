@@ -114,16 +114,6 @@ SUMMARY:Montclair Kimberley Academy vs Governor Livingston High School (V
 DESCRIPTION:Varsity Boys Boys Fencing - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:102089072@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261216T180000
-DTEND;TZID=America/New_York:20261216T200000
-SUMMARY:[Canceled] Saint Benedict's Prep at Governor Livingston High Scho
- ol (Varsity Boys Boys Fencing)
-DESCRIPTION:Varsity Boys Boys Fencing - Away - 6:00 PM
-STATUS:CANCELLED
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105265955@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261217T170000
@@ -184,6 +174,16 @@ DTEND;TZID=America/New_York:20261221T183000
 SUMMARY:West Orange High School vs Bayonne High School (Varsity Boys Boys
   Fencing)
 DESCRIPTION:Varsity Boys Boys Fencing - Home - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:102089072@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261221T183000
+DTEND;TZID=America/New_York:20261221T203000
+SUMMARY:[Canceled] Saint Benedict's Prep at Governor Livingston High Scho
+ ol (Varsity Boys Boys Fencing)
+DESCRIPTION:Varsity Boys Boys Fencing - Away - 6:30 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105898792@super-essex-conference
@@ -555,11 +555,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:102089465@super-essex-conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270127T183000
-DTEND;TZID=America/New_York:20270127T203000
+DTSTART;TZID=America/New_York:20270127T180000
+DTEND;TZID=America/New_York:20270127T200000
 SUMMARY:West Essex High School at Governor Livingston High School (Varsit
  y Boys Boys Fencing)
-DESCRIPTION:Varsity Boys Boys Fencing - Away - 6:30 PM
+DESCRIPTION:Varsity Boys Boys Fencing - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104979041@super-essex-conference

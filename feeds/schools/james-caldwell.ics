@@ -3307,6 +3307,15 @@ SUMMARY:James Caldwell High School at Scotch Plains-Fanwood High School (
 DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105920475@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270317T160000
+DTEND;TZID=America/New_York:20270317T180000
+SUMMARY:James Caldwell High School at Pompton Lakes High School (Varsity 
+ Girls Softball)
+DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105843505@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270317T163000
@@ -3587,6 +3596,15 @@ SUMMARY:James Caldwell High School vs Montclair High School (Varsity Boys
 DESCRIPTION:Varsity Boys Baseball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105843566@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270412T163000
+DTEND;TZID=America/New_York:20270412T183000
+SUMMARY:James Caldwell High School vs Cranford High School (Varsity Boys 
+ Boys Lacrosse)
+DESCRIPTION:Varsity Boys Boys Lacrosse - Home - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105099577@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270412T163000
@@ -3596,19 +3614,10 @@ SUMMARY:James Caldwell High School at Scotch Plains-Fanwood High School (
 DESCRIPTION:Freshman Boys Boys Lacrosse - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105843566@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270413T163000
-DTEND;TZID=America/New_York:20270413T183000
-SUMMARY:James Caldwell High School vs Cranford High School (Varsity Boys 
- Boys Lacrosse)
-DESCRIPTION:Varsity Boys Boys Lacrosse - Home - 4:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105843643@super-essex-conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270413T180000
-DTEND;TZID=America/New_York:20270413T200000
+DTSTART;TZID=America/New_York:20270412T180000
+DTEND;TZID=America/New_York:20270412T200000
 SUMMARY:James Caldwell High School vs Cranford High School (Junior Varsit
  y Boys Boys Lacrosse)
 DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Home - 6:00 PM
