@@ -41538,15 +41538,6 @@ SUMMARY:Nutley High School at Bergen Catholic High School (Varsity Coed C
 DESCRIPTION:Varsity Coed Coed Bowling - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104231442@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261204T160000
-DTEND;TZID=America/New_York:20261204T180000
-SUMMARY:West Essex High School at West Orange High School (Varsity Boys B
- oys Swimming)
-DESCRIPTION:Varsity Boys Boys Swimming - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:101126195@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261204T160000
@@ -41619,6 +41610,15 @@ SUMMARY:James Caldwell High School vs Governor Livingston High School (Va
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 8:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:104231442@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261204T203000
+DTEND;TZID=America/New_York:20261204T223000
+SUMMARY:West Essex High School at West Orange High School (Varsity Boys B
+ oys Swimming)
+DESCRIPTION:Varsity Boys Boys Swimming - Away - 8:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:102648343@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261205T154500
@@ -41644,6 +41644,14 @@ DTEND;TZID=America/New_York:20261205T214500
 SUMMARY:Livingston High School vs Morristown High School (Varsity Boys Bo
  ys Ice Hockey)
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 7:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105937191@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261206T180000
+DTEND;TZID=America/New_York:20261206T200000
+SUMMARY:Millburn High School at TBD (Varsity Girls Girls Ice Hockey)
+DESCRIPTION:Varsity Girls Girls Ice Hockey - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103170081@super-essex-conference
@@ -41866,9 +41874,9 @@ UID:arb:102411161@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261207T163000
 DTEND;TZID=America/New_York:20261207T183000
-SUMMARY:Cedar Grove High School at Paterson Arts & Science Charter School
+SUMMARY:Cedar Grove High School vs Paterson Arts & Science Charter School
   (Varsity Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:30 PM
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104807648@super-essex-conference
@@ -42647,6 +42655,14 @@ SUMMARY:Nutley High School at Frisch School (The) (Varsity Boys Boys Ice
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 8:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105937231@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261208T203000
+DTEND;TZID=America/New_York:20261208T223000
+SUMMARY:Millburn High School at TBD (Varsity Girls Girls Ice Hockey)
+DESCRIPTION:Varsity Girls Girls Ice Hockey - Away - 8:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:102611420@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261209T043000
@@ -43160,6 +43176,14 @@ SUMMARY:Livingston High School at Millburn High School (Varsity Boys Boys
 DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:50 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105937361@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261210T160000
+DTEND;TZID=America/New_York:20261210T180000
+SUMMARY:Millburn High School at TBD (Varsity Girls Girls Ice Hockey)
+DESCRIPTION:Varsity Girls Girls Ice Hockey - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105582546@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261210T160000
@@ -43221,6 +43245,15 @@ DTEND;TZID=America/New_York:20261210T180000
 SUMMARY:Livingston High School at Whippany Park High School (Varsity Boys
   Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105941121@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261210T160000
+DTEND;TZID=America/New_York:20261210T180000
+SUMMARY:Millburn High School vs Jonathan Dayton High School (Junior Varsi
+ ty Girls Girls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105576513@super-essex-conference
@@ -43585,6 +43618,24 @@ SUMMARY:Seton Hall Prep vs Delbarton School (Junior Varsity Boys Boys Ice
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 6:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105953335@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261210T183000
+DTEND;TZID=America/New_York:20261210T203000
+SUMMARY:Livingston High School vs Newark Academy (Varsity Girls Girls Fen
+ cing)
+DESCRIPTION:Varsity Girls Girls Fencing - Home - 6:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105953325@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261210T183000
+DTEND;TZID=America/New_York:20261210T203000
+SUMMARY:Livingston High School vs Newark Academy (Varsity Boys Boys Fenci
+ ng)
+DESCRIPTION:Varsity Boys Boys Fencing - Home - 6:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105284757@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261210T183000
@@ -43820,6 +43871,15 @@ SUMMARY:Columbia High School vs East Orange Campus High School (Varsity G
 DESCRIPTION:Varsity Girls Girls Wrestling - Home - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:102733913@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261211T170000
+DTEND;TZID=America/New_York:20261211T190000
+SUMMARY:Livingston High School vs Millburn High School (Junior Varsity Bo
+ ys Boys Wrestling)
+DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104551731@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261211T170000
@@ -43928,13 +43988,13 @@ SUMMARY:Cedar Grove High School vs West Essex High School (Varsity Boys B
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:102733913@super-essex-conference
+UID:arb:102733918@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261211T180000
 DTEND;TZID=America/New_York:20261211T200000
-SUMMARY:Livingston High School vs Millburn High School (Junior Varsity Bo
- ys Boys Wrestling)
-DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 6:00 PM
+SUMMARY:Livingston High School vs Millburn High School (Varsity Boys Boys
+  Wrestling)
+DESCRIPTION:Varsity Boys Boys Wrestling - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104241246@super-essex-conference
@@ -44018,15 +44078,6 @@ SUMMARY:Columbia High School vs East Orange Campus High School (Varsity B
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:102733918@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261211T190000
-DTEND;TZID=America/New_York:20261211T210000
-SUMMARY:Livingston High School vs Millburn High School (Varsity Boys Boys
-  Wrestling)
-DESCRIPTION:Varsity Boys Boys Wrestling - Home - 7:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:104429407@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261211T190000
@@ -44096,6 +44147,15 @@ SUMMARY:Livingston High School vs TBD (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105935572@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261212T090000
+DTEND;TZID=America/New_York:20261212T110000
+SUMMARY:Mount Saint Dominic Academy vs TBD (Varsity Girls Girls Track & F
+ ield - Indoor)
+DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Home - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104444131@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261212T090000
@@ -44112,6 +44172,24 @@ DTEND;TZID=America/New_York:20261212T110000
 SUMMARY:Irvington High School vs Scotch Plains-Fanwood High School (Varsi
  ty Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105941028@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261212T090000
+DTEND;TZID=America/New_York:20261212T110000
+SUMMARY:Millburn High School vs Verona High School (Junior Varsity Boys B
+ oys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105941011@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261212T090000
+DTEND;TZID=America/New_York:20261212T110000
+SUMMARY:Millburn High School vs Verona High School (Freshman Boys Boys Ba
+ sketball)
+DESCRIPTION:Freshman Boys Boys Basketball - Home - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104763930@super-essex-conference
@@ -44154,8 +44232,9 @@ UID:arb:105199990@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261212T100000
 DTEND;TZID=America/New_York:20261212T120000
-SUMMARY:Nutley High School at TBD (Varsity Coed Track & Field - Indoor)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Away - 10:00 AM
+SUMMARY:Nutley High School at TBD (Varsity Coed Coed Track & Field - Indo
+ or)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102615768@super-essex-conference
@@ -44274,6 +44353,15 @@ DTEND;TZID=America/New_York:20261212T123000
 SUMMARY:Belleville High School at Waldwick High School (Junior Varsity Bo
  ys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 10:30 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105941066@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261212T103000
+DTEND;TZID=America/New_York:20261212T123000
+SUMMARY:Millburn High School vs Ridge High School (Junior Varsity Girls G
+ irls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 10:30 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105158936@super-essex-conference
@@ -44402,6 +44490,15 @@ SUMMARY:West Orange High School vs Immaculate Heart Academy (Varsity Girl
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105941044@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261212T120000
+DTEND;TZID=America/New_York:20261212T140000
+SUMMARY:Millburn High School vs Ridge High School (Freshman Girls Girls B
+ asketball)
+DESCRIPTION:Freshman Girls Girls Basketball - Home - 12:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105159035@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261212T120000
@@ -44427,6 +44524,15 @@ DTEND;TZID=America/New_York:20261212T140000
 SUMMARY:Mount Saint Dominic Academy at Pingry (Varsity Girls Girls Basket
  ball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 12:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105936926@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261212T120000
+DTEND;TZID=America/New_York:20261212T140000
+SUMMARY:Newark Academy vs Oratory Prep School (Junior Varsity Boys Boys B
+ asketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 12:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103675615@super-essex-conference
@@ -44568,8 +44674,9 @@ UID:arb:105477972@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261212T160000
 DTEND;TZID=America/New_York:20261212T180000
-SUMMARY:Montclair High School at TBD (Varsity Coed Track & Field - Indoor)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Away - 4:00 PM
+SUMMARY:Montclair High School at TBD (Varsity Coed Coed Track & Field - I
+ ndoor)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105175482@super-essex-conference
@@ -44678,6 +44785,14 @@ DTEND;TZID=America/New_York:20261213T181500
 SUMMARY:West Orange High School at Lakeland Regional High School (Varsity
   Boys Boys Ice Hockey)
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105937411@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261213T162500
+DTEND;TZID=America/New_York:20261213T182500
+SUMMARY:Millburn High School at TBD (Varsity Girls Girls Ice Hockey)
+DESCRIPTION:Varsity Girls Girls Ice Hockey - Away - 4:25 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102648371@super-essex-conference
@@ -47176,17 +47291,27 @@ UID:arb:104232919@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261218T160000
 DTEND;TZID=America/New_York:20261218T180000
-SUMMARY:Belleville High School at TBD (Varsity Coed Track & Field - Indoo
- r)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Away - 4:00 PM
+SUMMARY:Belleville High School at TBD (Varsity Coed Coed Track & Field - 
+ Indoor)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105935583@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261218T160000
+DTEND;TZID=America/New_York:20261218T180000
+SUMMARY:Mount Saint Dominic Academy vs TBD (Varsity Girls Girls Track & F
+ ield - Indoor)
+DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105200028@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261218T160000
 DTEND;TZID=America/New_York:20261218T180000
-SUMMARY:Nutley High School at TBD (Varsity Coed Track & Field - Indoor)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Away - 4:00 PM
+SUMMARY:Nutley High School at TBD (Varsity Coed Coed Track & Field - Indo
+ or)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105692071@super-essex-conference
@@ -47261,7 +47386,7 @@ SUMMARY:West Essex High School at Pope John XXIII High School (Middle Sch
 DESCRIPTION:Middle School Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43483:7699401@super-essex-conference
+UID:ds:43483:7818232@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261218T160000
 DTEND;TZID=America/New_York:20261218T180000
@@ -47973,6 +48098,15 @@ SUMMARY:East Orange Campus High School vs Millburn High School (Junior Va
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:100568077@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261219T113000
+DTEND;TZID=America/New_York:20261219T133000
+SUMMARY:East Side High School at Science Park High School (Varsity Girls 
+ Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 11:30 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:100551277@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T113000
@@ -48172,15 +48306,6 @@ SUMMARY:East Orange Campus High School vs Millburn High School (Varsity B
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:100568077@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261219T130000
-DTEND;TZID=America/New_York:20261219T150000
-SUMMARY:East Side High School at Science Park High School (Varsity Girls 
- Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 1:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:104241264@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T130000
@@ -48348,8 +48473,9 @@ UID:arb:105477994@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T170000
 DTEND;TZID=America/New_York:20261219T190000
-SUMMARY:Montclair High School at TBD (Varsity Coed Track & Field - Indoor)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Away - 5:00 PM
+SUMMARY:Montclair High School at TBD (Varsity Coed Coed Track & Field - I
+ ndoor)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103804741@super-essex-conference
@@ -49067,8 +49193,9 @@ UID:arb:105200107@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T163000
 DTEND;TZID=America/New_York:20261222T183000
-SUMMARY:Nutley High School at TBD (Varsity Coed Track & Field - Indoor)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Away - 4:30 PM
+SUMMARY:Nutley High School at TBD (Varsity Coed Coed Track & Field - Indo
+ or)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105103848@super-essex-conference
@@ -49696,6 +49823,15 @@ SUMMARY:West Caldwell Tech at Columbia High School (Junior Varsity Boys B
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105935603@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261223T160000
+DTEND;TZID=America/New_York:20261223T180000
+SUMMARY:Mount Saint Dominic Academy vs TBD (Varsity Girls Girls Track & F
+ ield - Indoor)
+DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105887757@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261223T160000
@@ -50141,6 +50277,14 @@ SUMMARY:West Orange High School at Delbarton School (Freshman Boys Boys B
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105941193@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261228T100000
+DTEND;TZID=America/New_York:20261228T120000
+SUMMARY:Millburn High School at TBD (Junior Varsity Boys Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104774368@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261228T100000
@@ -50197,9 +50341,18 @@ UID:arb:105912424@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261228T120000
 DTEND;TZID=America/New_York:20261228T140000
-SUMMARY:Mount Saint Dominic Academy vs Demarest High School (Junior Varsi
- ty Girls Girls Basketball)
+SUMMARY:Mount Saint Dominic Academy vs TBD (Junior Varsity Girls Girls Ba
+ sketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 12:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105935117@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261228T120000
+DTEND;TZID=America/New_York:20261228T140000
+SUMMARY:Mount Saint Dominic Academy at Demarest High School (Junior Varsi
+ ty Girls Girls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 12:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104156907@super-essex-conference
@@ -50245,6 +50398,14 @@ SUMMARY:Seton Hall Prep at Mendham High School (Junior Varsity Boys Boys
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 1:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105941174@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261228T143000
+DTEND;TZID=America/New_York:20261228T163000
+SUMMARY:Millburn High School at TBD (Varsity Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 2:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:42244:7818347@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261228T170000
@@ -50258,8 +50419,9 @@ UID:arb:105200438@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261229T090000
 DTEND;TZID=America/New_York:20261229T110000
-SUMMARY:Nutley High School at TBD (Varsity Coed Track & Field - Indoor)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Away - 9:00 AM
+SUMMARY:Nutley High School at TBD (Varsity Coed Coed Track & Field - Indo
+ or)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102748898@super-essex-conference
@@ -50313,6 +50475,14 @@ DTSTART;TZID=America/New_York:20261229T110000
 DTEND;TZID=America/New_York:20261229T130000
 SUMMARY:West Orange High School vs TBD (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105941262@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261229T113000
+DTEND;TZID=America/New_York:20261229T133000
+SUMMARY:Millburn High School at TBD (Junior Varsity Boys Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105213977@super-essex-conference
@@ -50421,6 +50591,14 @@ SUMMARY:Verona High School vs TBD (Varsity Boys Boys Ice Hockey)
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 8:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105941288@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Millburn High School at TBD (Varsity Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105070313@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;VALUE=DATE:20261229
@@ -50442,8 +50620,9 @@ UID:arb:105200509@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261230T090000
 DTEND;TZID=America/New_York:20261230T110000
-SUMMARY:Nutley High School at TBD (Varsity Coed Track & Field - Indoor)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Away - 9:00 AM
+SUMMARY:Nutley High School at TBD (Varsity Coed Coed Track & Field - Indo
+ or)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104043879@super-essex-conference
@@ -50526,6 +50705,15 @@ SUMMARY:Livingston High School vs TBD (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 12:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105928977@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261230T130000
+DTEND;TZID=America/New_York:20261230T150000
+SUMMARY:Newark Academy at Ocean City High School (Varsity Girls Girls Bas
+ ketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 1:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104344650@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261230T133000
@@ -50586,6 +50774,15 @@ SUMMARY:West Caldwell Tech vs TBD (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105935056@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261231T123000
+DTEND;TZID=America/New_York:20261231T143000
+SUMMARY:Bard Early College at Ridgefield Park Jr-Sr High School (Varsity 
+ Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 12:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:101772843@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270102T090000
@@ -50638,6 +50835,15 @@ DTEND;TZID=America/New_York:20270102T130000
 SUMMARY:Bloomfield High School vs Union City High School (Varsity Boys Bo
  ys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105935068@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270102T113000
+DTEND;TZID=America/New_York:20270102T133000
+SUMMARY:Bard Early College at Dumont High School (Varsity Girls Girls Bas
+ ketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102735087@super-essex-conference
@@ -50694,6 +50900,15 @@ SUMMARY:Mount Saint Dominic Academy vs Morris Hills High School (Varsity
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105935071@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270102T130000
+DTEND;TZID=America/New_York:20270102T150000
+SUMMARY:Newark Collegiate Academy at Academy of the Holy Angels (Varsity 
+ Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 1:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105529748@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270102T140000
@@ -50747,7 +50962,7 @@ SUMMARY:Verona High School at Glen Rock High School (Varsity Boys Boys Ic
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 8:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42244:7818370@super-essex-conference
+UID:ds:42244:7684998@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270104T154500
 DTEND;TZID=America/New_York:20270104T174500
@@ -50919,6 +51134,14 @@ SUMMARY:Seton Hall Prep at Saint Augustine Prep School (Varsity Boys Boys
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 3:05 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105019814@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270105T154500
+DTEND;TZID=America/New_York:20270105T174500
+SUMMARY:Nutley High School vs TBD (Varsity Girls Girls Bowling)
+DESCRIPTION:Varsity Girls Girls Bowling - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104521566@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T154500
@@ -50944,15 +51167,6 @@ DTEND;TZID=America/New_York:20270105T174500
 SUMMARY:Bloomfield High School at Nutley High School (Varsity Boys Boys B
  owling)
 DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105019814@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270105T154500
-DTEND;TZID=America/New_York:20270105T174500
-SUMMARY:Nutley High School vs Bloomfield High School (Varsity Girls Girls
-  Bowling)
-DESCRIPTION:Varsity Girls Girls Bowling - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104677048@super-essex-conference
@@ -51350,6 +51564,14 @@ DTEND;TZID=America/New_York:20270105T183000
 SUMMARY:Montclair Kimberley Academy vs Morristown-Beard School (Middle Sc
  hool Coed Coed Ice Hockey)
 DESCRIPTION:Middle School Coed Coed Ice Hockey - Home - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105937439@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270105T164500
+DTEND;TZID=America/New_York:20270105T184500
+SUMMARY:Millburn High School at TBD (Varsity Girls Girls Ice Hockey)
+DESCRIPTION:Varsity Girls Girls Ice Hockey - Away - 4:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105613938@super-essex-conference
@@ -51991,6 +52213,14 @@ SUMMARY:Montclair High School vs Ridgewood High School (Junior Varsity Bo
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105937467@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270106T164500
+DTEND;TZID=America/New_York:20270106T184500
+SUMMARY:Millburn High School at TBD (Varsity Girls Girls Ice Hockey)
+DESCRIPTION:Varsity Girls Girls Ice Hockey - Away - 4:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105102519@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270106T170000
@@ -52168,6 +52398,15 @@ DTEND;TZID=America/New_York:20270106T210000
 SUMMARY:Nutley High School at Saint Benedict's Prep (Varsity Boys Boys Wr
  estling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 7:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105945335@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270106T194500
+DTEND;TZID=America/New_York:20270106T214500
+SUMMARY:Columbia High School at Millburn High School (Varsity Girls Girls
+  Swimming)
+DESCRIPTION:Varsity Girls Girls Swimming - Away - 7:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104576043@super-essex-conference
@@ -53155,6 +53394,15 @@ SUMMARY:Livingston High School vs West Orange High School (Varsity Boys B
 DESCRIPTION:Varsity Boys Boys Swimming - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105945430@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270108T153000
+DTEND;TZID=America/New_York:20270108T173000
+SUMMARY:Millburn High School at Montclair High School (Varsity Girls Girl
+ s Swimming)
+DESCRIPTION:Varsity Girls Girls Swimming - Away - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104574466@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270108T153000
@@ -53234,6 +53482,15 @@ DTEND;TZID=America/New_York:20270108T180000
 SUMMARY:West Essex High School vs Kinnelon High School (Middle School Gir
  ls Girls Basketball)
 DESCRIPTION:Middle School Girls Girls Basketball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104281826@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270108T161500
+DTEND;TZID=America/New_York:20270108T181500
+SUMMARY:East Side High School vs West Essex High School (Varsity Boys Boy
+ s Swimming)
+DESCRIPTION:Varsity Boys Boys Swimming - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103094259@super-essex-conference
@@ -53391,9 +53648,9 @@ UID:arb:104059130@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270108T183000
 DTEND;TZID=America/New_York:20270108T203000
-SUMMARY:James Caldwell High School vs Governor Livingston High School (Va
- rsity Boys Boys Ice Hockey)
-DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 6:30 PM
+SUMMARY:James Caldwell High School at Livingston High School (Varsity Boy
+ s Boys Ice Hockey)
+DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105342691@super-essex-conference
@@ -53439,15 +53696,6 @@ DTEND;TZID=America/New_York:20270108T210000
 SUMMARY:Montclair Kimberley Academy at Newark Academy (Varsity Boys Boys 
  Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104281826@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270108T200000
-DTEND;TZID=America/New_York:20270108T220000
-SUMMARY:East Side High School at West Essex High School (Varsity Boys Boy
- s Swimming)
-DESCRIPTION:Varsity Boys Boys Swimming - Away - 8:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104492707@super-essex-conference
@@ -53498,8 +53746,10 @@ UID:arb:102187257@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T090000
 DTEND;TZID=America/New_York:20270109T110000
-SUMMARY:West Essex High School vs TBD (Varsity Boys Boys Wrestling)
+SUMMARY:[Canceled] West Essex High School vs TBD (Varsity Boys Boys Wrest
+ ling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 9:00 AM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102611630@super-essex-conference
@@ -53537,6 +53787,15 @@ DTEND;TZID=America/New_York:20270109T110000
 SUMMARY:Livingston High School at Parsippany Hills High School (Varsity B
  oys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105936717@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270109T090000
+DTEND;TZID=America/New_York:20270109T110000
+SUMMARY:Mount Saint Dominic Academy at Garfield High School (Varsity Girl
+ s Girls Track & Field - Indoor)
+DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105565765@super-essex-conference
@@ -54092,6 +54351,15 @@ SUMMARY:Newark Lab High School vs West Side High School (Varsity Girls Gi
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 12:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:100568129@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270109T123000
+DTEND;TZID=America/New_York:20270109T143000
+SUMMARY:Science Park High School vs West Caldwell Tech (Varsity Girls Gir
+ ls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 12:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105529800@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T123000
@@ -54245,15 +54513,6 @@ DTEND;TZID=America/New_York:20270109T150000
 SUMMARY:Saint Benedict's Prep vs James Caldwell High School (Varsity Boys
   Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 1:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:100568129@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270109T130000
-DTEND;TZID=America/New_York:20270109T150000
-SUMMARY:Science Park High School vs West Caldwell Tech (Varsity Girls Gir
- ls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104793375@super-essex-conference
@@ -54527,6 +54786,15 @@ SUMMARY:West Caldwell Tech at Bergen County Technical High School (Varsit
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:30 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105936737@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270111T120000
+DTEND;TZID=America/New_York:20270111T140000
+SUMMARY:Mount Saint Dominic Academy vs TBD (Varsity Girls Girls Track & F
+ ield - Indoor)
+DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Home - 12:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104505217@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270111T153000
@@ -54567,25 +54835,27 @@ UID:arb:104233148@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270111T160000
 DTEND;TZID=America/New_York:20270111T180000
-SUMMARY:Belleville High School at TBD (Varsity Coed Track & Field - Indoo
- r)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Away - 4:00 PM
+SUMMARY:Belleville High School at TBD (Varsity Coed Coed Track & Field - 
+ Indoor)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105478099@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270111T160000
 DTEND;TZID=America/New_York:20270111T180000
-SUMMARY:Montclair High School at TBD (Varsity Coed Track & Field - Indoor)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Away - 4:00 PM
+SUMMARY:Montclair High School at TBD (Varsity Coed Coed Track & Field - I
+ ndoor)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104252899@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270111T160000
 DTEND;TZID=America/New_York:20270111T180000
-SUMMARY:Nutley High School at TBD (Varsity Coed Track & Field - Indoor)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Away - 4:00 PM
+SUMMARY:Nutley High School at TBD (Varsity Coed Coed Track & Field - Indo
+ or)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105692392@super-essex-conference
@@ -54750,6 +55020,14 @@ DTEND;TZID=America/New_York:20270111T203500
 SUMMARY:Verona High School at Cranford High School (Varsity Boys Boys Ice
   Hockey)
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 6:35 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105937493@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270111T194500
+DTEND;TZID=America/New_York:20270111T214500
+SUMMARY:Millburn High School at TBD (Varsity Girls Girls Ice Hockey)
+DESCRIPTION:Varsity Girls Girls Ice Hockey - Away - 7:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104059149@super-essex-conference
@@ -55045,6 +55323,15 @@ DTEND;TZID=America/New_York:20270112T180000
 SUMMARY:Malcolm X Shabazz High School at Montclair High School (Freshman 
  Boys Boys Basketball)
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105945490@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270112T160000
+DTEND;TZID=America/New_York:20270112T180000
+SUMMARY:Millburn High School at West Orange High School (Varsity Girls Gi
+ rls Swimming)
+DESCRIPTION:Varsity Girls Girls Swimming - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105172934@super-essex-conference
@@ -55829,25 +56116,36 @@ UID:arb:104233319@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270113T160000
 DTEND;TZID=America/New_York:20270113T180000
-SUMMARY:Belleville High School at TBD (Varsity Coed Track & Field - Indoo
- r)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Away - 4:00 PM
+SUMMARY:Belleville High School at TBD (Varsity Coed Coed Track & Field - 
+ Indoor)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105478122@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270113T160000
 DTEND;TZID=America/New_York:20270113T180000
-SUMMARY:Montclair High School vs TBD (Varsity Coed Track & Field - Indoor)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Home - 4:00 PM
+SUMMARY:Montclair High School vs TBD (Varsity Coed Coed Track & Field - I
+ ndoor)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105936780@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270113T160000
+DTEND;TZID=America/New_York:20270113T180000
+SUMMARY:Mount Saint Dominic Academy vs TBD (Varsity Girls Girls Track & F
+ ield - Indoor)
+DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104252949@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270113T160000
 DTEND;TZID=America/New_York:20270113T180000
-SUMMARY:Nutley High School at TBD (Varsity Coed Track & Field - Indoor)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Away - 4:00 PM
+SUMMARY:Nutley High School at TBD (Varsity Coed Coed Track & Field - Indo
+ or)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105692846@super-essex-conference
@@ -57087,6 +57385,14 @@ DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105937512@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270114T191500
+DTEND;TZID=America/New_York:20270114T211500
+SUMMARY:Millburn High School at TBD (Varsity Girls Girls Ice Hockey)
+DESCRIPTION:Varsity Girls Girls Ice Hockey - Away - 7:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105537082@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T203000
@@ -57180,9 +57486,9 @@ UID:arb:104634655@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270115T163000
 DTEND;TZID=America/New_York:20270115T183000
-SUMMARY:Belleville High School at TBD (Varsity Coed Track & Field - Indoo
- r)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Away - 4:30 PM
+SUMMARY:Belleville High School at TBD (Varsity Coed Coed Track & Field - 
+ Indoor)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104342113@super-essex-conference
@@ -57344,6 +57650,15 @@ SUMMARY:Bard Early College vs Eagle Academy (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105945525@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270115T194500
+DTEND;TZID=America/New_York:20270115T214500
+SUMMARY:Livingston High School at Millburn High School (Varsity Girls Gir
+ ls Swimming)
+DESCRIPTION:Varsity Girls Girls Swimming - Away - 7:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104576090@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270115T194500
@@ -57402,8 +57717,9 @@ UID:arb:104253057@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270116T090000
 DTEND;TZID=America/New_York:20270116T110000
-SUMMARY:Nutley High School at TBD (Varsity Coed Track & Field - Indoor)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Away - 9:00 AM
+SUMMARY:Nutley High School at TBD (Varsity Coed Coed Track & Field - Indo
+ or)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100906726@super-essex-conference
@@ -57752,6 +58068,15 @@ SUMMARY:Malcolm X Shabazz High School at Hillside High School (Varsity Gi
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105947973@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270116T113000
+DTEND;TZID=America/New_York:20270116T133000
+SUMMARY:Montclair Kimberley Academy vs Science Park High School (Junior V
+ arsity Girls Girls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 11:30 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:100549465@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270116T113000
@@ -58042,6 +58367,15 @@ SUMMARY:Newark School of Global Studies vs Bard Early College (Varsity Gi
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105564439@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270116T160000
+DTEND;TZID=America/New_York:20270116T180000
+SUMMARY:Newark Collegiate Academy vs Kearny High School (Varsity Boys Boy
+ s Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105158984@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270116T174500
@@ -58078,21 +58412,13 @@ SUMMARY:Golda Och Academy vs Joseph Kushner Hebrew Academy (Varsity Boys
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 8:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105564439@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
-SUMMARY:Newark Collegiate Academy vs Kearny High School (Varsity Boys Boy
- s Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105486461@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270117T083000
 DTEND;TZID=America/New_York:20270117T103000
-SUMMARY:Montclair High School vs TBD (Varsity Coed Track & Field - Indoor)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Home - 8:30 AM
+SUMMARY:Montclair High School vs TBD (Varsity Coed Coed Track & Field - I
+ ndoor)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Home - 8:30 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104154323@super-essex-conference
@@ -58130,6 +58456,15 @@ DTEND;TZID=America/New_York:20270117T201500
 SUMMARY:Nutley High School at Morris Catholic High School (Varsity Boys B
  oys Ice Hockey)
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 6:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105935298@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270117T183000
+DTEND;TZID=America/New_York:20270117T203000
+SUMMARY:West Essex High School at Saint Peter's Prep High School (Junior 
+ Varsity Boys Boys Ice Hockey)
+DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104492738@super-essex-conference
@@ -58227,6 +58562,14 @@ DTEND;TZID=America/New_York:20270118T150000
 SUMMARY:East Orange Campus High School at Orange High School (Varsity Gir
  ls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 1:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105940452@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270118T140000
+DTEND;TZID=America/New_York:20270118T160000
+SUMMARY:Millburn High School at TBD (Varsity Girls Girls Ice Hockey)
+DESCRIPTION:Varsity Girls Girls Ice Hockey - Away - 2:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104415636@super-essex-conference
@@ -58354,21 +58697,21 @@ SUMMARY:Nutley High School vs TBD (Varsity Boys Boys Bowling)
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 2:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105911927@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270119T150000
-DTEND;TZID=America/New_York:20270119T170000
-SUMMARY:Technology High School at Middle Township High School (Varsity Co
- ed Esports)
-DESCRIPTION:Varsity Coed Esports - Away - 3:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:104082346@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T151500
 DTEND;TZID=America/New_York:20270119T171500
 SUMMARY:Newark Academy vs Oratory Prep School (7/8th Boys Basketball)
 DESCRIPTION:7/8th Boys Basketball - Home - 3:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105945631@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270119T153000
+DTEND;TZID=America/New_York:20270119T173000
+SUMMARY:Montclair Kimberley Academy vs Kent Place School (7/8th Girls Bas
+ ketball)
+DESCRIPTION:7/8th Girls Basketball - Home - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104197458@super-essex-conference
@@ -58378,6 +58721,15 @@ DTEND;TZID=America/New_York:20270119T173000
 SUMMARY:Newark Academy vs Far Hills Country Day School (Middle School Gir
  ls Girls Volleyball)
 DESCRIPTION:Middle School Girls Girls Volleyball - Home - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105911927@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270119T153000
+DTEND;TZID=America/New_York:20270119T173000
+SUMMARY:Technology High School at Middle Township High School (Varsity Co
+ ed Esports)
+DESCRIPTION:Varsity Coed Esports - Away - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100564236@super-essex-conference
@@ -58738,7 +59090,7 @@ SUMMARY:West Side High School vs West Caldwell Tech (Varsity Girls Girls
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42244:7566534@super-essex-conference
+UID:ds:42244:7818751@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T160000
 DTEND;TZID=America/New_York:20270119T180000
@@ -58778,9 +59130,9 @@ UID:arb:104870170@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T163000
 DTEND;TZID=America/New_York:20270119T183000
-SUMMARY:Belleville High School at TBD (Varsity Coed Track & Field - Indoo
- r)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Away - 4:30 PM
+SUMMARY:Belleville High School at TBD (Varsity Coed Coed Track & Field - 
+ Indoor)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100553679@super-essex-conference
@@ -58870,6 +59222,15 @@ DTEND;TZID=America/New_York:20270119T191500
 SUMMARY:Arts High School vs Seton Hall Prep (Junior Varsity Boys Boys Bas
  ketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105945645@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270119T171500
+DTEND;TZID=America/New_York:20270119T191500
+SUMMARY:Montclair Kimberley Academy vs Kent Place School (7/8th Girls Bas
+ ketball)
+DESCRIPTION:7/8th Girls Basketball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100564397@super-essex-conference
@@ -59358,9 +59719,9 @@ UID:arb:104233351@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T160000
 DTEND;TZID=America/New_York:20270120T180000
-SUMMARY:Belleville High School at TBD (Varsity Coed Track & Field - Indoo
- r)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Away - 4:00 PM
+SUMMARY:Belleville High School at TBD (Varsity Coed Coed Track & Field - 
+ Indoor)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105494336@super-essex-conference
@@ -59371,20 +59732,39 @@ SUMMARY:Cedar Grove High School at TBD (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105940650@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270120T160000
+DTEND;TZID=America/New_York:20270120T180000
+SUMMARY:Millburn High School at TBD (Varsity Girls Girls Ice Hockey)
+DESCRIPTION:Varsity Girls Girls Ice Hockey - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105478133@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T160000
 DTEND;TZID=America/New_York:20270120T180000
-SUMMARY:Montclair High School vs TBD (Varsity Coed Track & Field - Indoor)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Home - 4:00 PM
+SUMMARY:Montclair High School vs TBD (Varsity Coed Coed Track & Field - I
+ ndoor)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105936788@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270120T160000
+DTEND;TZID=America/New_York:20270120T180000
+SUMMARY:Mount Saint Dominic Academy vs TBD (Varsity Girls Girls Track & F
+ ield - Indoor)
+DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104253308@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T160000
 DTEND;TZID=America/New_York:20270120T180000
-SUMMARY:Nutley High School at TBD (Varsity Coed Track & Field - Indoor)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Away - 4:00 PM
+SUMMARY:Nutley High School at TBD (Varsity Coed Coed Track & Field - Indo
+ or)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105692992@super-essex-conference
@@ -59612,6 +59992,14 @@ DTSTART;TZID=America/New_York:20270121T160000
 DTEND;TZID=America/New_York:20270121T180000
 SUMMARY:Cedar Grove High School at TBD (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105940730@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270121T160000
+DTEND;TZID=America/New_York:20270121T180000
+SUMMARY:Millburn High School at TBD (Varsity Girls Girls Ice Hockey)
+DESCRIPTION:Varsity Girls Girls Ice Hockey - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100564079@super-essex-conference
@@ -60494,6 +60882,15 @@ DTEND;TZID=America/New_York:20270122T183000
 SUMMARY:Malcolm X Shabazz High School vs Saint Vincent Academy (Varsity G
  irls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105948951@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270122T163000
+DTEND;TZID=America/New_York:20270122T183000
+SUMMARY:Montclair Kimberley Academy at Newark Academy (Varsity Boys Boys 
+ Fencing)
+DESCRIPTION:Varsity Boys Boys Fencing - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104582436@super-essex-conference
@@ -61462,8 +61859,8 @@ UID:arb:105158993@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270123T193000
 DTEND;TZID=America/New_York:20270123T213000
-SUMMARY:West Essex High School vs Passaic County Tech Institute (Junior V
- arsity Boys Boys Ice Hockey)
+SUMMARY:West Essex High School vs Westfield High School (Junior Varsity B
+ oys Boys Ice Hockey)
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 7:30 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -61501,6 +61898,14 @@ DTEND;TZID=America/New_York:20270124T180000
 SUMMARY:Nutley High School at Lakeland Regional High School (Varsity Boys
   Boys Ice Hockey)
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105940784@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270124T180000
+DTEND;TZID=America/New_York:20270124T200000
+SUMMARY:Millburn High School at TBD (Varsity Girls Girls Ice Hockey)
+DESCRIPTION:Varsity Girls Girls Ice Hockey - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103094017@super-essex-conference
@@ -61560,8 +61965,9 @@ UID:arb:105200712@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270125T160000
 DTEND;TZID=America/New_York:20270125T180000
-SUMMARY:Nutley High School at TBD (Varsity Coed Track & Field - Indoor)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Away - 4:00 PM
+SUMMARY:Nutley High School at TBD (Varsity Coed Coed Track & Field - Indo
+ or)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105624864@super-essex-conference
@@ -61861,6 +62267,15 @@ SUMMARY:West Essex High School at Rutherford High School (Varsity Boys Bo
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105945546@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270125T194500
+DTEND;TZID=America/New_York:20270125T214500
+SUMMARY:Millburn High School vs Saint Benedict's Prep (Varsity Girls Girl
+ s Swimming)
+DESCRIPTION:Varsity Girls Girls Swimming - Home - 7:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104972696@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270125T194500
@@ -61919,8 +62334,9 @@ UID:arb:105200725@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T160000
 DTEND;TZID=America/New_York:20270126T180000
-SUMMARY:Nutley High School at TBD (Varsity Coed Track & Field - Indoor)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Away - 4:00 PM
+SUMMARY:Nutley High School at TBD (Varsity Coed Coed Track & Field - Indo
+ or)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100563133@super-essex-conference
@@ -62256,7 +62672,7 @@ SUMMARY:Weequahic High School vs Newark School of Global Studies (Varsity
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42244:7818917@super-essex-conference
+UID:ds:42244:7566538@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T160000
 DTEND;TZID=America/New_York:20270126T180000
@@ -63393,6 +63809,15 @@ SUMMARY:West Orange High School at Chatham High School (Varsity Girls Gir
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105945570@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270128T194500
+DTEND;TZID=America/New_York:20270128T214500
+SUMMARY:Millburn High School vs Newark Academy (Varsity Girls Girls Swimm
+ ing)
+DESCRIPTION:Varsity Girls Girls Swimming - Home - 7:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104576108@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T194500
@@ -63840,6 +64265,15 @@ SUMMARY:Livingston High School at Millburn High School (Varsity Boys Boys
 DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:50 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105936815@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270201T160000
+DTEND;TZID=America/New_York:20270201T180000
+SUMMARY:Mount Saint Dominic Academy vs TBD (Varsity Girls Girls Track & F
+ ield - Indoor)
+DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:103554228@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270201T160000
@@ -63871,8 +64305,9 @@ UID:arb:105200845@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270201T163000
 DTEND;TZID=America/New_York:20270201T183000
-SUMMARY:Nutley High School at TBD (Varsity Coed Track & Field - Indoor)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Away - 4:30 PM
+SUMMARY:Nutley High School at TBD (Varsity Coed Coed Track & Field - Indo
+ or)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105269777@super-essex-conference
@@ -64058,8 +64493,9 @@ UID:arb:105478215@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270202T160000
 DTEND;TZID=America/New_York:20270202T180000
-SUMMARY:Montclair High School vs TBD (Varsity Coed Track & Field - Indoor)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Home - 4:00 PM
+SUMMARY:Montclair High School vs TBD (Varsity Coed Coed Track & Field - I
+ ndoor)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100569741@super-essex-conference
@@ -64384,9 +64820,9 @@ UID:arb:104870445@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270202T163000
 DTEND;TZID=America/New_York:20270202T183000
-SUMMARY:Belleville High School at TBD (Varsity Coed Track & Field - Indoo
- r)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Away - 4:30 PM
+SUMMARY:Belleville High School at TBD (Varsity Coed Coed Track & Field - 
+ Indoor)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105625056@super-essex-conference
@@ -66380,6 +66816,15 @@ SUMMARY:Cedar Grove High School at TBD (Varsity Girls Competitive Cheerle
 DESCRIPTION:Varsity Girls Competitive Cheerleading - Away
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105936822@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270208T160000
+DTEND;TZID=America/New_York:20270208T180000
+SUMMARY:Mount Saint Dominic Academy vs TBD (Varsity Girls Girls Track & F
+ ield - Indoor)
+DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104807300@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270208T160000
@@ -66558,6 +67003,14 @@ DTEND;TZID=America/New_York:20270208T210000
 SUMMARY:Livingston High School at West Side High School (Varsity Boys Boy
  s Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105940848@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270209T130000
+DTEND;TZID=America/New_York:20270209T150000
+SUMMARY:Millburn High School at TBD (Varsity Girls Girls Ice Hockey)
+DESCRIPTION:Varsity Girls Girls Ice Hockey - Away - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105371356@super-essex-conference
@@ -67334,8 +67787,9 @@ UID:arb:104253366@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270210T163000
 DTEND;TZID=America/New_York:20270210T183000
-SUMMARY:Nutley High School at TBD (Varsity Coed Track & Field - Indoor)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Away - 4:30 PM
+SUMMARY:Nutley High School at TBD (Varsity Coed Coed Track & Field - Indo
+ or)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:42244:7752509@super-essex-conference
@@ -67394,8 +67848,9 @@ UID:arb:105478232@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270211T160000
 DTEND;TZID=America/New_York:20270211T180000
-SUMMARY:Montclair High School at TBD (Varsity Coed Track & Field - Indoor)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Away - 4:00 PM
+SUMMARY:Montclair High School at TBD (Varsity Coed Coed Track & Field - I
+ ndoor)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100568164@super-essex-conference
@@ -68161,6 +68616,14 @@ SUMMARY:West Orange High School at James Caldwell High School (Varsity Gi
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105940875@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270212T130000
+DTEND;TZID=America/New_York:20270212T150000
+SUMMARY:Millburn High School at TBD (Varsity Girls Girls Ice Hockey)
+DESCRIPTION:Varsity Girls Girls Ice Hockey - Away - 1:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104857146@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270212T160000
@@ -68641,15 +69104,6 @@ SUMMARY:Newark Academy vs Rutgers Prep School (7/8th Boys Wrestling)
 DESCRIPTION:7/8th Boys Wrestling - Home - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:100540328@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270216T160000
-DTEND;TZID=America/New_York:20270216T180000
-SUMMARY:Bloomfield High School at Columbia High School (Freshman Boys Boy
- s Basketball)
-DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:104899373@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270216T160000
@@ -68666,6 +69120,15 @@ DTEND;TZID=America/New_York:20270216T180000
 SUMMARY:Cedar Grove High School vs Henry P. Becton Regional High School (
  Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:101433198@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270216T160000
+DTEND;TZID=America/New_York:20270216T180000
+SUMMARY:Columbia High School vs Bloomfield High School (Freshman Boys Boy
+ s Basketball)
+DESCRIPTION:Freshman Boys Boys Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100566894@super-essex-conference
@@ -68911,15 +69374,6 @@ SUMMARY:Technology High School vs Empowerment Academy Charter School (Jun
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:101467147@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270216T190000
-DTEND;TZID=America/New_York:20270216T210000
-SUMMARY:Columbia High School vs Bloomfield High School (Varsity Boys Boys
-  Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105288351@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270216T190000
@@ -68947,6 +69401,23 @@ SUMMARY:West Essex High School vs Rutherford High School (Varsity Girls G
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105940931@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270217T160000
+DTEND;TZID=America/New_York:20270217T180000
+SUMMARY:Millburn High School at TBD (Varsity Girls Girls Ice Hockey)
+DESCRIPTION:Varsity Girls Girls Ice Hockey - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105937029@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270217T160000
+DTEND;TZID=America/New_York:20270217T180000
+SUMMARY:Mount Saint Dominic Academy vs TBD (Varsity Girls Girls Track & F
+ ield - Indoor)
+DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104703233@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270217T160000
@@ -68954,6 +69425,15 @@ DTEND;TZID=America/New_York:20270217T180000
 SUMMARY:Belleville High School at Kinnelon High School (7/8th Girls Volle
  yball)
 DESCRIPTION:7/8th Girls Volleyball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:100540328@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270217T160000
+DTEND;TZID=America/New_York:20270217T180000
+SUMMARY:Bloomfield High School at Columbia High School (Freshman Boys Boy
+ s Basketball)
+DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105693784@super-essex-conference
@@ -69168,6 +69648,14 @@ DTEND;TZID=America/New_York:20270218T181500
 SUMMARY:Montclair Kimberley Academy at The Pingry School (Varsity Boys Bo
  ys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105940976@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270218T163000
+DTEND;TZID=America/New_York:20270218T183000
+SUMMARY:Millburn High School at TBD (Varsity Girls Girls Ice Hockey)
+DESCRIPTION:Varsity Girls Girls Ice Hockey - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103882872@super-essex-conference
@@ -69440,6 +69928,15 @@ DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 4:00 PM
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105937082@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270219T163000
+DTEND;TZID=America/New_York:20270219T183000
+SUMMARY:Mount Saint Dominic Academy vs TBD (Varsity Girls Girls Track & F
+ ield - Indoor)
+DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Home - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105159397@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270219T163000
@@ -69488,8 +69985,9 @@ UID:arb:105478257@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270220T090000
 DTEND;TZID=America/New_York:20270220T110000
-SUMMARY:Montclair High School at TBD (Varsity Coed Track & Field - Indoor)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Away - 9:00 AM
+SUMMARY:Montclair High School at TBD (Varsity Coed Coed Track & Field - I
+ ndoor)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102741588@super-essex-conference
@@ -69505,9 +70003,9 @@ UID:arb:104756481@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270220T100000
 DTEND;TZID=America/New_York:20270220T120000
-SUMMARY:Belleville High School at TBD (Varsity Coed Track & Field - Indoo
- r)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Away - 10:00 AM
+SUMMARY:Belleville High School at TBD (Varsity Coed Coed Track & Field - 
+ Indoor)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105693493@super-essex-conference
@@ -69620,8 +70118,9 @@ UID:arb:104253400@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270221T100000
 DTEND;TZID=America/New_York:20270221T120000
-SUMMARY:Nutley High School at TBD (Varsity Coed Track & Field - Indoor)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Away - 10:00 AM
+SUMMARY:Nutley High School at TBD (Varsity Coed Coed Track & Field - Indo
+ or)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104933697@super-essex-conference
@@ -69716,8 +70215,9 @@ UID:arb:105486570@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270227T083000
 DTEND;TZID=America/New_York:20270227T103000
-SUMMARY:Montclair High School vs TBD (Varsity Coed Track & Field - Indoor)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Home - 8:30 AM
+SUMMARY:Montclair High School vs TBD (Varsity Coed Coed Track & Field - I
+ ndoor)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Home - 8:30 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103170435@super-essex-conference
@@ -69742,8 +70242,9 @@ UID:arb:105478357@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270302T160000
 DTEND;TZID=America/New_York:20270302T180000
-SUMMARY:Montclair High School vs TBD (Varsity Coed Track & Field - Indoor)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Home - 4:00 PM
+SUMMARY:Montclair High School vs TBD (Varsity Coed Coed Track & Field - I
+ ndoor)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104703253@super-essex-conference
@@ -69768,16 +70269,18 @@ UID:arb:105478374@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270307T100000
 DTEND;TZID=America/New_York:20270307T120000
-SUMMARY:Montclair High School at TBD (Varsity Coed Track & Field - Indoor)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Away - 10:00 AM
+SUMMARY:Montclair High School at TBD (Varsity Coed Coed Track & Field - I
+ ndoor)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104253490@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270307T100000
 DTEND;TZID=America/New_York:20270307T120000
-SUMMARY:Nutley High School vs TBD (Varsity Coed Track & Field - Indoor)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Home - 10:00 AM
+SUMMARY:Nutley High School vs TBD (Varsity Coed Coed Track & Field - Indo
+ or)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105638006@super-essex-conference
@@ -69789,20 +70292,31 @@ SUMMARY:Verona High School at TBD (Varsity Boys Boys Track & Field - Outd
 DESCRIPTION:Varsity Boys Boys Track & Field - Outdoor - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105937094@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270307T103000
+DTEND;TZID=America/New_York:20270307T123000
+SUMMARY:Mount Saint Dominic Academy vs TBD (Varsity Girls Girls Track & F
+ ield - Indoor)
+DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Home - 10:30 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105478398@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270311T080000
 DTEND;TZID=America/New_York:20270311T100000
-SUMMARY:Montclair High School at TBD (Varsity Coed Track & Field - Indoor)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Away - 8:00 AM
+SUMMARY:Montclair High School at TBD (Varsity Coed Coed Track & Field - I
+ ndoor)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 8:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104253647@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270311T160000
 DTEND;TZID=America/New_York:20270311T180000
-SUMMARY:Nutley High School at TBD (Varsity Coed Track & Field - Indoor)
-DESCRIPTION:Varsity Coed Track & Field - Indoor - Away - 4:00 PM
+SUMMARY:Nutley High School at TBD (Varsity Coed Coed Track & Field - Indo
+ or)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105138307@super-essex-conference
@@ -70171,6 +70685,15 @@ SUMMARY:Glen Ridge High School at Saint Joseph High School - Metuchen (Va
 DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105940991@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270320T100000
+DTEND;TZID=America/New_York:20270320T120000
+SUMMARY:James Caldwell High School vs Vernon Township High School (Varsit
+ y Girls Softball)
+DESCRIPTION:Varsity Girls Softball - Home - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105843509@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270320T110000
@@ -70323,6 +70846,15 @@ SUMMARY:Bloomfield High School vs Wayne Hills High School (Junior Varsity
 DESCRIPTION:Junior Varsity Boys Baseball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105941003@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270323T160000
+DTEND;TZID=America/New_York:20270323T180000
+SUMMARY:James Caldwell High School vs Academy of the Holy Angels (Varsity
+  Girls Softball)
+DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105046983@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270323T160000
@@ -70449,6 +70981,14 @@ SUMMARY:Bard Early College at Newark Tech (Varsity Boys Boys Volleyball)
 DESCRIPTION:Varsity Boys Boys Volleyball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105940663@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270324T160000
+DTEND;TZID=America/New_York:20270324T180000
+SUMMARY:Barringer High School vs Payne Tech (Varsity Girls Softball)
+DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:102474948@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270324T160000
@@ -70554,6 +71094,15 @@ DTEND;TZID=America/New_York:20270324T181500
 SUMMARY:Bloomfield High School vs Lyndhurst High School (Freshman Boys Ba
  seball)
 DESCRIPTION:Freshman Boys Baseball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105941019@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270324T161500
+DTEND;TZID=America/New_York:20270324T181500
+SUMMARY:James Caldwell High School vs Morris Hills High School (Varsity G
+ irls Softball)
+DESCRIPTION:Varsity Girls Softball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104017730@super-essex-conference
@@ -72182,13 +72731,13 @@ SUMMARY:Arts High School vs American History High School (Varsity Girls S
 DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:102583196@super-essex-conference
+UID:arb:105940694@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270401T160000
 DTEND;TZID=America/New_York:20270401T180000
-SUMMARY:Barringer High School at Irvington High School (Varsity Girls Sof
+SUMMARY:Barringer High School vs Irvington High School (Varsity Girls Sof
  tball)
-DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
+DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102568005@super-essex-conference
@@ -72292,6 +72841,15 @@ DTSTART;TZID=America/New_York:20270401T160000
 DTEND;TZID=America/New_York:20270401T180000
 SUMMARY:Golda Och Academy vs Weequahic High School (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105941046@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270401T160000
+DTEND;TZID=America/New_York:20270401T180000
+SUMMARY:James Caldwell High School vs Wayne Hills High School (Varsity Gi
+ rls Softball)
+DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103008896@super-essex-conference
@@ -73485,13 +74043,13 @@ SUMMARY:Arts High School at Golda Och Academy (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:102582791@super-essex-conference
+UID:arb:105940711@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270406T160000
 DTEND;TZID=America/New_York:20270406T180000
-SUMMARY:Barringer High School at Saint Vincent Academy (Varsity Girls Sof
+SUMMARY:Barringer High School vs Saint Vincent Academy (Varsity Girls Sof
  tball)
-DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
+DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102585282@super-essex-conference
@@ -75560,6 +76118,15 @@ DTSTART;TZID=America/New_York:20270413T160000
 DTEND;TZID=America/New_York:20270413T180000
 SUMMARY:Cedar Grove High School vs TBD (Junior Varsity Girls Softball)
 DESCRIPTION:Junior Varsity Girls Softball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105940736@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270413T160000
+DTEND;TZID=America/New_York:20270413T180000
+SUMMARY:Barringer High School vs Saint Vincent Academy (Varsity Girls Sof
+ tball)
+DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102583113@super-essex-conference
@@ -77686,6 +78253,15 @@ SUMMARY:Golda Och Academy vs Payne Tech (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105941078@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270423T160000
+DTEND;TZID=America/New_York:20270423T180000
+SUMMARY:James Caldwell High School vs Newark Academy (Varsity Girls Softb
+ all)
+DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:102570301@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270423T160000
@@ -77793,6 +78369,15 @@ SUMMARY:Nutley High School at River Dell Regional High School (Junior Var
 DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Away - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105939937@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270424T013100
+DTEND;TZID=America/New_York:20270424T033100
+SUMMARY:Columbia High School at Scotch Plains-Fanwood High School (Junior
+  Varsity Boys Boys Lacrosse)
+DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Away - 1:31 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105145252@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270424T080000
@@ -77828,13 +78413,13 @@ SUMMARY:Cedar Grove High School at Hackettstown High School (Varsity Boys
 DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104965658@super-essex-conference
+UID:arb:105941086@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270424T100000
 DTEND;TZID=America/New_York:20270424T120000
-SUMMARY:James Caldwell High School at New Providence High School (Varsity
+SUMMARY:James Caldwell High School vs New Providence High School (Varsity
   Girls Softball)
-DESCRIPTION:Varsity Girls Softball - Away - 10:00 AM
+DESCRIPTION:Varsity Girls Softball - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105836994@super-essex-conference
@@ -77970,6 +78555,15 @@ DTEND;TZID=America/New_York:20270424T190000
 SUMMARY:Mount Saint Dominic Academy vs Hamilton High School East (Steiner
  t) (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Home - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105939936@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Columbia High School at Scotch Plains-Fanwood High School (Varsit
+ y Boys Boys Lacrosse)
+DESCRIPTION:Varsity Boys Boys Lacrosse - Away
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102634406@super-essex-conference
@@ -79331,6 +79925,15 @@ SUMMARY:Central High School vs East Side High School (Varsity Boys Baseba
 DESCRIPTION:Varsity Boys Baseball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105941105@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270503T160000
+DTEND;TZID=America/New_York:20270503T180000
+SUMMARY:Columbia High School at James Caldwell High School (Varsity Girls
+  Softball)
+DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:102570241@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270503T160000
@@ -80075,6 +80678,15 @@ SUMMARY:Cedar Grove High School at Hanover Park High School (Varsity Girl
 DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105941126@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270506T160000
+DTEND;TZID=America/New_York:20270506T180000
+SUMMARY:James Caldwell High School vs Westfield High School (Varsity Girl
+ s Softball)
+DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105020004@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270506T161500
@@ -80477,12 +81089,12 @@ SUMMARY:Bard Early College at Belleville High School (Varsity Girls Softb
 DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:102583768@super-essex-conference
+UID:arb:105940781@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270510T160000
 DTEND;TZID=America/New_York:20270510T180000
-SUMMARY:Barringer High School at Newark Tech (Varsity Girls Softball)
-DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
+SUMMARY:Barringer High School vs Newark Tech (Varsity Girls Softball)
+DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102569904@super-essex-conference
@@ -80823,6 +81435,15 @@ SUMMARY:Irvington High School vs Montclair High School (Varsity Boys Boys
 DESCRIPTION:Varsity Boys Boys Volleyball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105941143@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270512T160000
+DTEND;TZID=America/New_York:20270512T180000
+SUMMARY:James Caldwell High School vs Pequannock Township High School (Va
+ rsity Girls Softball)
+DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:102404983@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270512T160000
@@ -81062,6 +81683,15 @@ DTEND;TZID=America/New_York:20270513T180000
 SUMMARY:Weequahic High School vs American History High School (Varsity Gi
  rls Softball)
 DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105935664@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270513T163000
+DTEND;TZID=America/New_York:20270513T183000
+SUMMARY:Belleville High School at Teaneck High School (Varsity Girls Soft
+ ball)
+DESCRIPTION:Varsity Girls Softball - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103008720@super-essex-conference
@@ -81848,6 +82478,15 @@ SUMMARY:Cedar Grove High School vs Hoboken High School (Varsity Girls Sof
 DESCRIPTION:Varsity Girls Softball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105941152@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270519T161500
+DTEND;TZID=America/New_York:20270519T181500
+SUMMARY:James Caldwell High School vs Pope John XXIII High School (Varsit
+ y Girls Softball)
+DESCRIPTION:Varsity Girls Softball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105897200@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270519T163000
@@ -81873,6 +82512,15 @@ DTEND;TZID=America/New_York:20270520T180000
 SUMMARY:Belleville High School at Nutley High School (Varsity Boys Baseba
  ll)
 DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105941665@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270520T161500
+DTEND;TZID=America/New_York:20270520T181500
+SUMMARY:James Caldwell High School vs West Milford Township High School (
+ Varsity Girls Softball)
+DESCRIPTION:Varsity Girls Softball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104297650@super-essex-conference
@@ -81944,6 +82592,15 @@ DTEND;TZID=America/New_York:20270521T200000
 SUMMARY:Newark Academy at Cranford High School (Junior Varsity Boys Boys 
  Lacrosse)
 DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Away - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105941163@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270522T100000
+DTEND;TZID=America/New_York:20270522T120000
+SUMMARY:James Caldwell High School vs Immaculata High School (Varsity Gir
+ ls Softball)
+DESCRIPTION:Varsity Girls Softball - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105145786@super-essex-conference

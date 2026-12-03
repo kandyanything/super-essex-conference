@@ -43,11 +43,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:104231442@super-essex-conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261204T160000
-DTEND;TZID=America/New_York:20261204T180000
+DTSTART;TZID=America/New_York:20261204T203000
+DTEND;TZID=America/New_York:20261204T223000
 SUMMARY:West Essex High School at West Orange High School (Varsity Boys B
  oys Swimming)
-DESCRIPTION:Varsity Boys Boys Swimming - Away - 4:00 PM
+DESCRIPTION:Varsity Boys Boys Swimming - Away - 8:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104281711@super-essex-conference
@@ -356,6 +356,15 @@ SUMMARY:Montclair Kimberley Academy at Seton Hall Prep (Varsity Boys Boys
 DESCRIPTION:Varsity Boys Boys Swimming - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:104281826@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270108T161500
+DTEND;TZID=America/New_York:20270108T181500
+SUMMARY:East Side High School vs West Essex High School (Varsity Boys Boy
+ s Swimming)
+DESCRIPTION:Varsity Boys Boys Swimming - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104221085@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270108T183000
@@ -363,15 +372,6 @@ DTEND;TZID=America/New_York:20270108T203000
 SUMMARY:Saint Benedict's Prep at James Caldwell High School (Varsity Boys
   Boys Swimming)
 DESCRIPTION:Varsity Boys Boys Swimming - Away - 6:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104281826@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270108T200000
-DTEND;TZID=America/New_York:20270108T220000
-SUMMARY:East Side High School at West Essex High School (Varsity Boys Boy
- s Swimming)
-DESCRIPTION:Varsity Boys Boys Swimming - Away - 8:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104457227@super-essex-conference

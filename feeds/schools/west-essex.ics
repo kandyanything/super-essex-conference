@@ -3523,15 +3523,6 @@ SUMMARY:James Caldwell High School at Ramapo High School (Varsity Boys Bo
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 4:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104231442@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261204T160000
-DTEND;TZID=America/New_York:20261204T180000
-SUMMARY:West Essex High School at West Orange High School (Varsity Boys B
- oys Swimming)
-DESCRIPTION:Varsity Boys Boys Swimming - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:101126195@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261204T160000
@@ -3557,6 +3548,15 @@ DTEND;TZID=America/New_York:20261204T223000
 SUMMARY:James Caldwell High School vs Governor Livingston High School (Va
  rsity Boys Boys Ice Hockey)
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 8:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104231442@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261204T203000
+DTEND;TZID=America/New_York:20261204T223000
+SUMMARY:West Essex High School at West Orange High School (Varsity Boys B
+ oys Swimming)
+DESCRIPTION:Varsity Boys Boys Swimming - Away - 8:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105900240@super-essex-conference
@@ -4357,6 +4357,15 @@ SUMMARY:West Essex High School vs Kinnelon High School (Middle School Gir
 DESCRIPTION:Middle School Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:104281826@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270108T161500
+DTEND;TZID=America/New_York:20270108T181500
+SUMMARY:East Side High School vs West Essex High School (Varsity Boys Boy
+ s Swimming)
+DESCRIPTION:Varsity Boys Boys Swimming - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:102072284@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270108T180000
@@ -4370,9 +4379,9 @@ UID:arb:104059130@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270108T183000
 DTEND;TZID=America/New_York:20270108T203000
-SUMMARY:James Caldwell High School vs Governor Livingston High School (Va
- rsity Boys Boys Ice Hockey)
-DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 6:30 PM
+SUMMARY:James Caldwell High School at Livingston High School (Varsity Boy
+ s Boys Ice Hockey)
+DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105342691@super-essex-conference
@@ -4393,21 +4402,14 @@ SUMMARY:Montclair Kimberley Academy at West Essex High School (Varsity Bo
 DESCRIPTION:Varsity Boys Boys Fencing - Away - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104281826@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270108T200000
-DTEND;TZID=America/New_York:20270108T220000
-SUMMARY:East Side High School at West Essex High School (Varsity Boys Boy
- s Swimming)
-DESCRIPTION:Varsity Boys Boys Swimming - Away - 8:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:102187257@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T090000
 DTEND;TZID=America/New_York:20270109T110000
-SUMMARY:West Essex High School vs TBD (Varsity Boys Boys Wrestling)
+SUMMARY:[Canceled] West Essex High School vs TBD (Varsity Boys Boys Wrest
+ ling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 9:00 AM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100549285@super-essex-conference
@@ -4707,6 +4709,15 @@ SUMMARY:West Essex High School vs Passaic County Tech Institute (Junior V
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105935298@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270117T183000
+DTEND;TZID=America/New_York:20270117T203000
+SUMMARY:West Essex High School at Saint Peter's Prep High School (Junior 
+ Varsity Boys Boys Ice Hockey)
+DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Away - 6:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104091746@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270118T161500
@@ -4938,8 +4949,8 @@ UID:arb:105158993@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270123T193000
 DTEND;TZID=America/New_York:20270123T213000
-SUMMARY:West Essex High School vs Passaic County Tech Institute (Junior V
- arsity Boys Boys Ice Hockey)
+SUMMARY:West Essex High School vs Westfield High School (Junior Varsity B
+ oys Boys Ice Hockey)
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 7:30 PM
 END:VEVENT
 BEGIN:VEVENT
