@@ -41779,6 +41779,15 @@ SUMMARY:East Orange Campus High School vs Irvington High School (Varsity
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:104763189@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261207T160000
+DTEND;TZID=America/New_York:20261207T180000
+SUMMARY:Montclair High School at De Paul Catholic High School (Junior Var
+ sity Boys Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104763183@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261207T160000
@@ -42013,13 +42022,13 @@ SUMMARY:Malcolm X Shabazz High School vs Newark School of Data Science (J
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104763189@super-essex-conference
+UID:arb:104763196@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261207T173000
 DTEND;TZID=America/New_York:20261207T193000
-SUMMARY:Montclair High School at De Paul Catholic High School (Junior Var
- sity Boys Boys Basketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
+SUMMARY:Montclair High School at De Paul Catholic High School (Varsity Bo
+ ys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104626756@super-essex-conference
@@ -42128,15 +42137,6 @@ DTEND;TZID=America/New_York:20261207T210000
 SUMMARY:Malcolm X Shabazz High School vs Newark School of Data Science (V
  arsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104763196@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261207T190000
-DTEND;TZID=America/New_York:20261207T210000
-SUMMARY:Montclair High School at De Paul Catholic High School (Varsity Bo
- ys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105506495@super-essex-conference
@@ -49465,7 +49465,7 @@ SUMMARY:West Essex High School at West Orange High School (Junior Varsity
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43483:7655844@super-essex-conference
+UID:ds:43483:7818318@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T173000
 DTEND;TZID=America/New_York:20261222T193000
@@ -52844,7 +52844,7 @@ SUMMARY:West Essex High School at Bayonne High School (Varsity Boys Boys
 DESCRIPTION:Varsity Boys Boys Fencing - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43483:7818452@super-essex-conference
+UID:ds:43483:7626784@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T160000
 DTEND;TZID=America/New_York:20270107T180000
@@ -53238,7 +53238,7 @@ SUMMARY:Payne Tech vs Saint Benedict's Prep (Junior Varsity Boys Boys Bas
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43483:7694624@super-essex-conference
+UID:ds:43483:7818479@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T173000
 DTEND;TZID=America/New_York:20270107T193000
@@ -54612,7 +54612,7 @@ SUMMARY:Verona High School at James Caldwell High School (Varsity Girls G
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43483:7818538@super-essex-conference
+UID:ds:43483:7566492@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T130000
 DTEND;TZID=America/New_York:20270109T150000
@@ -56547,7 +56547,7 @@ SUMMARY:Newark Academy vs Morristown-Beard School (7/8th Girls Basketball)
 DESCRIPTION:7/8th Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42244:7685035@super-essex-conference
+UID:ds:42244:7818652@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T154500
 DTEND;TZID=America/New_York:20270114T174500
@@ -58057,7 +58057,7 @@ SUMMARY:Orange High School at Saint Benedict's Prep (Varsity Girls Girls
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42244:7818718@super-essex-conference
+UID:ds:42244:7747905@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270116T110000
 DTEND;TZID=America/New_York:20270116T130000
@@ -59196,7 +59196,7 @@ SUMMARY:West Side High School vs West Caldwell Tech (Varsity Girls Girls
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42244:7566534@super-essex-conference
+UID:ds:42244:7818751@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T160000
 DTEND;TZID=America/New_York:20270119T180000
