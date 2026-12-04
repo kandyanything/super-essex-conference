@@ -2126,6 +2126,15 @@ SUMMARY:Cedar Grove High School vs Whippany Park High School (Varsity Boy
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105236728@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261210T160000
+DTEND;TZID=America/New_York:20261210T180000
+SUMMARY:Cedar Grove High School at Kearny High School (Freshman Boys Boys
+  Basketball)
+DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104899464@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261210T160000
@@ -2144,22 +2153,13 @@ SUMMARY:Cedar Grove High School at Kearny High School (Varsity Boys Boys
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105236728@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261210T163000
-DTEND;TZID=America/New_York:20261210T183000
-SUMMARY:Cedar Grove High School at Kearny High School (Freshman Boys Boys
-  Basketball)
-DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:102072225@super-essex-conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261211T180000
-DTEND;TZID=America/New_York:20261211T200000
+DTSTART;TZID=America/New_York:20261211T164500
+DTEND;TZID=America/New_York:20261211T184500
 SUMMARY:Cedar Grove High School vs West Essex High School (Varsity Boys B
  oys Wrestling)
-DESCRIPTION:Varsity Boys Boys Wrestling - Home - 6:00 PM
+DESCRIPTION:Varsity Boys Boys Wrestling - Home - 4:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104746102@super-essex-conference
@@ -2259,15 +2259,6 @@ DTEND;TZID=America/New_York:20261217T193000
 SUMMARY:Cedar Grove High School at Montclair Kimberley Academy (Junior Va
  rsity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:102411286@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261217T180000
-DTEND;TZID=America/New_York:20261217T200000
-SUMMARY:Cedar Grove High School at Paterson Arts & Science Charter School
-  (Varsity Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104899473@super-essex-conference
@@ -2641,7 +2632,7 @@ SUMMARY:Cedar Grove High School vs East Side High School (Varsity Girls G
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43483:7818653@super-essex-conference
+UID:ds:43483:7519636@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T160000
 DTEND;TZID=America/New_York:20270114T180000
@@ -3745,6 +3736,15 @@ DTEND;TZID=America/New_York:20270429T181500
 SUMMARY:Cedar Grove High School at Whippany Park High School (Varsity Boy
  s Baseball)
 DESCRIPTION:Varsity Boys Baseball - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105971315@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270429T163000
+DTEND;TZID=America/New_York:20270429T183000
+SUMMARY:Cedar Grove High School vs Kittatinny Regional High School (Varsi
+ ty Girls Girls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102634425@super-essex-conference

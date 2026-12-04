@@ -3705,11 +3705,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:102072225@super-essex-conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261211T180000
-DTEND;TZID=America/New_York:20261211T200000
+DTSTART;TZID=America/New_York:20261211T164500
+DTEND;TZID=America/New_York:20261211T184500
 SUMMARY:Cedar Grove High School vs West Essex High School (Varsity Boys B
  oys Wrestling)
-DESCRIPTION:Varsity Boys Boys Wrestling - Home - 6:00 PM
+DESCRIPTION:Varsity Boys Boys Wrestling - Home - 4:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104088596@super-essex-conference
@@ -4348,6 +4348,15 @@ SUMMARY:Newark Academy at West Essex High School (Junior Varsity Girls Gi
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105961251@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270108T160000
+DTEND;TZID=America/New_York:20270108T180000
+SUMMARY:West Essex High School at Hanover Park High School (Freshman Boys
+  Boys Basketball)
+DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104266506@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270108T160000
@@ -4878,6 +4887,15 @@ DTEND;TZID=America/New_York:20270121T193000
 SUMMARY:Science Park High School vs West Essex High School (Junior Varsit
  y Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105959628@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270121T203000
+DTEND;TZID=America/New_York:20270121T223000
+SUMMARY:Verona High School at West Essex High School (Varsity Boys Boys S
+ wimming)
+DESCRIPTION:Varsity Boys Boys Swimming - Away - 8:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103678801@super-essex-conference

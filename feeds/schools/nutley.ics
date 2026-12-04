@@ -2353,6 +2353,14 @@ SUMMARY:Montclair Kimberley Academy vs Nutley High School (Varsity Boys B
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105959358@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261202T190000
+DTEND;TZID=America/New_York:20261202T210000
+SUMMARY:Nutley High School vs TBD (Varsity Boys Boys Wrestling)
+DESCRIPTION:Varsity Boys Boys Wrestling - Home - 7:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105464174@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261203T040000
@@ -2818,7 +2826,7 @@ SUMMARY:Nutley High School at TBD (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43483:7658875@super-essex-conference
+UID:ds:43483:7818280@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T133000
 DTEND;TZID=America/New_York:20261219T153000
@@ -4515,6 +4523,15 @@ DTEND;TZID=America/New_York:20270401T180000
 SUMMARY:Nutley High School at Saint Benedict's Prep (Varsity Boys Basebal
  l)
 DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105973114@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270401T170000
+DTEND;TZID=America/New_York:20270401T190000
+SUMMARY:Nutley High School at River Dell Regional High School (Varsity Gi
+ rls Flag Football)
+DESCRIPTION:Varsity Girls Flag Football - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102569840@super-essex-conference
