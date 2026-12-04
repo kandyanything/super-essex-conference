@@ -27,9 +27,19 @@ UID:arb:105953325@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261210T183000
 DTEND;TZID=America/New_York:20261210T203000
-SUMMARY:Livingston High School vs Newark Academy (Varsity Boys Boys Fenci
- ng)
+SUMMARY:[Canceled] Livingston High School vs Newark Academy (Varsity Boys
+  Boys Fencing)
 DESCRIPTION:Varsity Boys Boys Fencing - Home - 6:30 PM
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105990826@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261211T180000
+DTEND;TZID=America/New_York:20261211T200000
+SUMMARY:Livingston High School at Newark Academy (Varsity Boys Boys Fenci
+ ng)
+DESCRIPTION:Varsity Boys Boys Fencing - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104136205@super-essex-conference

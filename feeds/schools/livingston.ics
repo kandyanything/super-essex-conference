@@ -3040,18 +3040,20 @@ UID:arb:105953335@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261210T183000
 DTEND;TZID=America/New_York:20261210T203000
-SUMMARY:Livingston High School vs Newark Academy (Varsity Girls Girls Fen
- cing)
+SUMMARY:[Canceled] Livingston High School vs Newark Academy (Varsity Girl
+ s Girls Fencing)
 DESCRIPTION:Varsity Girls Girls Fencing - Home - 6:30 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105953325@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261210T183000
 DTEND;TZID=America/New_York:20261210T203000
-SUMMARY:Livingston High School vs Newark Academy (Varsity Boys Boys Fenci
- ng)
+SUMMARY:[Canceled] Livingston High School vs Newark Academy (Varsity Boys
+  Boys Fencing)
 DESCRIPTION:Varsity Boys Boys Fencing - Home - 6:30 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105121219@super-essex-conference
@@ -3079,6 +3081,24 @@ DTEND;TZID=America/New_York:20261211T193000
 SUMMARY:Livingston High School vs Passaic High School (Junior Varsity Gir
  ls Girls Basketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105990859@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261211T180000
+DTEND;TZID=America/New_York:20261211T200000
+SUMMARY:Livingston High School at Newark Academy (Varsity Girls Girls Fen
+ cing)
+DESCRIPTION:Varsity Girls Girls Fencing - Away - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105990826@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261211T180000
+DTEND;TZID=America/New_York:20261211T200000
+SUMMARY:Livingston High School at Newark Academy (Varsity Boys Boys Fenci
+ ng)
+DESCRIPTION:Varsity Boys Boys Fencing - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102733918@super-essex-conference
