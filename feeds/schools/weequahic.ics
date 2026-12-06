@@ -741,13 +741,23 @@ SUMMARY:Weequahic High School vs North Plainfield School District (Varsit
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106007388@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261208T163000
+DTEND;TZID=America/New_York:20261208T183000
+SUMMARY:Weequahic High School vs College Achieve Paterson Charter School 
+ (Varsity Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105490486@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261208T163000
 DTEND;TZID=America/New_York:20261208T183000
-SUMMARY:Weequahic High School vs Lincoln High School (Freshman Boys Boys 
- Basketball)
+SUMMARY:[Canceled] Weequahic High School vs Lincoln High School (Freshman
+  Boys Boys Basketball)
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 4:30 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105092369@super-essex-conference
@@ -1015,18 +1025,20 @@ UID:arb:100568500@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T130000
 DTEND;TZID=America/New_York:20270109T150000
-SUMMARY:Irvington High School at Weequahic High School (Varsity Girls Gir
- ls Basketball)
+SUMMARY:[Canceled] Irvington High School at Weequahic High School (Varsit
+ y Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 1:00 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100568541@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T143000
 DTEND;TZID=America/New_York:20270109T163000
-SUMMARY:Irvington High School at Weequahic High School (Junior Varsity Gi
- rls Girls Basketball)
+SUMMARY:[Canceled] Irvington High School at Weequahic High School (Junior
+  Varsity Girls Girls Basketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 2:30 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104241295@super-essex-conference
@@ -1105,9 +1117,10 @@ UID:arb:105092214@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T173000
 DTEND;TZID=America/New_York:20270114T193000
-SUMMARY:Weequahic High School vs TBD (Junior Varsity Girls Girls Basketba
- ll)
+SUMMARY:[Canceled] Weequahic High School vs TBD (Junior Varsity Girls Gir
+ ls Basketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:30 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100553220@super-essex-conference
@@ -1357,8 +1370,10 @@ UID:arb:105092414@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270209T160000
 DTEND;TZID=America/New_York:20270209T180000
-SUMMARY:Weequahic High School vs TBD (Freshman Boys Boys Basketball)
-DESCRIPTION:Freshman Boys Boys Basketball - Home - 4:00 PM
+SUMMARY:[Canceled] Bard Early College at Weequahic High School (Freshman 
+ Boys Boys Basketball)
+DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:00 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100568520@super-essex-conference
@@ -1368,15 +1383,6 @@ DTEND;TZID=America/New_York:20270209T180000
 SUMMARY:Bard Early College at Weequahic High School (Varsity Girls Girls 
  Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:100553539@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270209T160000
-DTEND;TZID=America/New_York:20270209T180000
-SUMMARY:Bard Early College vs Weequahic High School (Freshman Boys Boys B
- asketball)
-DESCRIPTION:Freshman Boys Boys Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100568555@super-essex-conference
