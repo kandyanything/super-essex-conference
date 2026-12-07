@@ -310,15 +310,6 @@ SUMMARY:James Caldwell High School vs Glen Rock High School (Junior Varsi
 DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Home - 12:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104331550@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270406T123000
-DTEND;TZID=America/New_York:20270406T143000
-SUMMARY:Montclair High School at West Morris Central High School (Junior 
- Varsity Boys Boys Lacrosse)
-DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Away - 12:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105843660@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270406T163000
@@ -335,6 +326,15 @@ DTEND;TZID=America/New_York:20270406T200000
 SUMMARY:James Caldwell High School vs Pope John XXIII High School (Junior
   Varsity Boys Boys Lacrosse)
 DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104331550@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270406T180000
+DTEND;TZID=America/New_York:20270406T200000
+SUMMARY:Montclair High School at West Morris Central High School (Junior 
+ Varsity Boys Boys Lacrosse)
+DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103984123@super-essex-conference

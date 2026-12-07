@@ -3007,8 +3007,7 @@ UID:arb:105070313@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:Nutley High School at Kearny High School (Varsity Boys Boys Baske
- tball)
+SUMMARY:Nutley High School at TBD (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away
 END:VEVENT
 BEGIN:VEVENT
@@ -3511,6 +3510,15 @@ DTEND;TZID=America/New_York:20270116T110000
 SUMMARY:Nutley High School at TBD (Varsity Coed Coed Track & Field - Indo
  or)
 DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106013262@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270116T090000
+DTEND;TZID=America/New_York:20270116T110000
+SUMMARY:Nutley High School at Perth Amboy High School (Junior Varsity Boy
+ s Boys Wrestling)
+DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105757960@super-essex-conference

@@ -3674,24 +3674,6 @@ SUMMARY:Montclair High School at Scotch Plains-Fanwood High School (Junio
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105284757@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261210T183000
-DTEND;TZID=America/New_York:20261210T203000
-SUMMARY:Montclair High School vs West Essex High School (Varsity Girls Gi
- rls Fencing)
-DESCRIPTION:Varsity Girls Girls Fencing - Home - 6:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105284754@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261210T183000
-DTEND;TZID=America/New_York:20261210T203000
-SUMMARY:Montclair High School vs West Essex High School (Varsity Boys Boy
- s Fencing)
-DESCRIPTION:Varsity Boys Boys Fencing - Home - 6:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:104873026@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261210T190000
@@ -3717,6 +3699,33 @@ DTEND;TZID=America/New_York:20261211T200000
 SUMMARY:Belleville High School at Montclair High School (Varsity Boys Boy
  s Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105284757@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261211T183000
+DTEND;TZID=America/New_York:20261211T203000
+SUMMARY:Montclair High School vs West Essex High School (Varsity Girls Gi
+ rls Fencing)
+DESCRIPTION:Varsity Girls Girls Fencing - Home - 6:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105284754@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261211T183000
+DTEND;TZID=America/New_York:20261211T203000
+SUMMARY:Montclair High School vs West Essex High School (Varsity Boys Boy
+ s Fencing)
+DESCRIPTION:Varsity Boys Boys Fencing - Home - 6:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106014163@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261212T143000
+DTEND;TZID=America/New_York:20261212T163000
+SUMMARY:Montclair High School at John F. Kennedy High School - Paterson (
+ Varsity Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 2:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105477972@super-essex-conference
@@ -5650,11 +5659,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:104331550@super-essex-conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270406T123000
-DTEND;TZID=America/New_York:20270406T143000
+DTSTART;TZID=America/New_York:20270406T180000
+DTEND;TZID=America/New_York:20270406T200000
 SUMMARY:Montclair High School at West Morris Central High School (Junior 
  Varsity Boys Boys Lacrosse)
-DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Away - 12:30 PM
+DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102466634@super-essex-conference
