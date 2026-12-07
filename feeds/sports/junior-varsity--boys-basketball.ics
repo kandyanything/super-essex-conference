@@ -34,11 +34,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:105624788@super-essex-conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261207T173000
-DTEND;TZID=America/New_York:20261207T193000
+DTSTART;TZID=America/New_York:20261207T161500
+DTEND;TZID=America/New_York:20261207T181500
 SUMMARY:Bard Early College vs Barringer High School (Junior Varsity Boys 
  Boys Basketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105484681@super-essex-conference
@@ -996,9 +996,9 @@ UID:arb:100548865@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T173000
 DTEND;TZID=America/New_York:20261222T193000
-SUMMARY:Montclair High School vs Newark Collegiate Academy (Junior Varsit
+SUMMARY:Montclair High School at Newark Collegiate Academy (Junior Varsit
  y Boys Boys Basketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100551563@super-essex-conference
@@ -1545,9 +1545,10 @@ UID:arb:100537130@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T103000
 DTEND;TZID=America/New_York:20270109T123000
-SUMMARY:East Side High School at Newark Tech (Junior Varsity Boys Boys Ba
- sketball)
+SUMMARY:[Canceled] East Side High School at Newark Tech (Junior Varsity B
+ oys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 10:30 AM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100549981@super-essex-conference

@@ -2316,20 +2316,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:105990859@super-essex-conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261211T180000
-DTEND;TZID=America/New_York:20261211T200000
+DTSTART;TZID=America/New_York:20261211T181500
+DTEND;TZID=America/New_York:20261211T201500
 SUMMARY:Livingston High School at Newark Academy (Varsity Girls Girls Fen
  cing)
-DESCRIPTION:Varsity Girls Girls Fencing - Away - 6:00 PM
+DESCRIPTION:Varsity Girls Girls Fencing - Away - 6:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105990826@super-essex-conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261211T180000
-DTEND;TZID=America/New_York:20261211T200000
+DTSTART;TZID=America/New_York:20261211T181500
+DTEND;TZID=America/New_York:20261211T201500
 SUMMARY:Livingston High School at Newark Academy (Varsity Boys Boys Fenci
  ng)
-DESCRIPTION:Varsity Boys Boys Fencing - Away - 6:00 PM
+DESCRIPTION:Varsity Boys Boys Fencing - Away - 6:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103675801@super-essex-conference
@@ -2805,6 +2805,24 @@ SUMMARY:Newark Academy at Kent Place School (Middle School Girls Girls Vo
 DESCRIPTION:Middle School Girls Girls Volleyball - Away - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106028143@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270111T160000
+DTEND;TZID=America/New_York:20270111T180000
+SUMMARY:Montclair Kimberley Academy at Newark Academy (Varsity Girls Girl
+ s Fencing)
+DESCRIPTION:Varsity Girls Girls Fencing - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105948951@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270111T160000
+DTEND;TZID=America/New_York:20270111T180000
+SUMMARY:Montclair Kimberley Academy at Newark Academy (Varsity Boys Boys 
+ Fencing)
+DESCRIPTION:Varsity Boys Boys Fencing - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105620913@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270111T170000
@@ -3191,15 +3209,6 @@ SUMMARY:Newark Academy vs James Caldwell High School (Varsity Coed Coed S
 DESCRIPTION:Varsity Coed Coed Swimming - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105948951@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270122T163000
-DTEND;TZID=America/New_York:20270122T183000
-SUMMARY:Montclair Kimberley Academy at Newark Academy (Varsity Boys Boys 
- Fencing)
-DESCRIPTION:Varsity Boys Boys Fencing - Away - 4:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:103031288@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270123T090000
@@ -3473,6 +3482,15 @@ DTSTART;TZID=America/New_York:20270203T154500
 DTEND;TZID=America/New_York:20270203T174500
 SUMMARY:Newark Academy vs Rutgers Prep School (7/8th Boys Wrestling)
 DESCRIPTION:7/8th Boys Wrestling - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106024583@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270204T153000
+DTEND;TZID=America/New_York:20270204T173000
+SUMMARY:Newark Academy at Gill St. Bernard's School (Middle School Girls 
+ Girls Volleyball)
+DESCRIPTION:Middle School Girls Girls Volleyball - Away - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104641241@super-essex-conference
