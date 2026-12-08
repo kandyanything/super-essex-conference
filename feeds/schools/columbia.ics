@@ -2960,6 +2960,15 @@ SUMMARY:Columbia High School vs Villa Walsh Academy (Junior Varsity Girls
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:103169972@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261212T194500
+DTEND;TZID=America/New_York:20261212T214500
+SUMMARY:Bloomfield High School at Nutley High School (Varsity Boys Boys I
+ ce Hockey)
+DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 7:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105988374@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;VALUE=DATE:20261212
@@ -3820,9 +3829,8 @@ UID:arb:105988636@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:Belleville High School vs Columbia High School (Junior Varsity Bo
- ys Boys Wrestling)
-DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home
+SUMMARY:Columbia High School at TBD (Junior Varsity Boys Boys Wrestling)
+DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105988497@super-essex-conference
@@ -4671,6 +4679,15 @@ SUMMARY:West Essex High School vs Columbia High School (Junior Varsity Bo
 DESCRIPTION:Junior Varsity Boys Baseball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106046693@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270416T160000
+DTEND;TZID=America/New_York:20270416T180000
+SUMMARY:Columbia High School at Cranford High School (Freshman Boys Baseb
+ all)
+DESCRIPTION:Freshman Boys Baseball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105653340@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270417T100000
@@ -4981,6 +4998,24 @@ DTEND;TZID=America/New_York:20270510T180000
 SUMMARY:Columbia High School vs Scotch Plains-Fanwood High School (Varsit
  y Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106046490@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270515T110000
+DTEND;TZID=America/New_York:20270515T130000
+SUMMARY:Columbia High School at Mendham High School (Junior Varsity Boys 
+ Baseball)
+DESCRIPTION:Junior Varsity Boys Baseball - Away - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106046467@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270515T110000
+DTEND;TZID=America/New_York:20270515T130000
+SUMMARY:Columbia High School at Mendham High School (Varsity Boys Basebal
+ l)
+DESCRIPTION:Varsity Boys Baseball - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102566739@super-essex-conference

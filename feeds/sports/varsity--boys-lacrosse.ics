@@ -642,11 +642,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:105563752@super-essex-conference
 DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270515
-DTEND;VALUE=DATE:20270516
+DTSTART;TZID=America/New_York:20270515T130000
+DTEND;TZID=America/New_York:20270515T150000
 SUMMARY:Seton Hall Prep vs Saint Augustine Prep School (Varsity Boys Boys
   Lacrosse)
-DESCRIPTION:Varsity Boys Boys Lacrosse - Home
+DESCRIPTION:Varsity Boys Boys Lacrosse - Home - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104226746@super-essex-conference
