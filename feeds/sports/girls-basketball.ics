@@ -915,15 +915,6 @@ SUMMARY:Saint Vincent Academy vs Great Oaks Legacy Charter High School (V
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105708700@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261214T161500
-DTEND;TZID=America/New_York:20261214T181500
-SUMMARY:Bloomfield High School at Park Ridge High School (Varsity Girls G
- irls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:100567601@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261214T161500
@@ -967,6 +958,15 @@ DTEND;TZID=America/New_York:20261214T194500
 SUMMARY:Newark Tech at American History High School (Junior Varsity Girls
   Girls Basketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105708700@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261214T180000
+DTEND;TZID=America/New_York:20261214T200000
+SUMMARY:Bloomfield High School vs Park Ridge High School (Varsity Girls G
+ irls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:43483:7638778@super-essex-conference
@@ -2286,14 +2286,6 @@ SUMMARY:Millburn High School vs Old Bridge High School (Varsity Girls Gir
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104344632@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261228T120000
-DTEND;TZID=America/New_York:20261228T140000
-SUMMARY:Livingston High School vs TBD (Varsity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 12:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105912424@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261228T120000
@@ -2301,6 +2293,15 @@ DTEND;TZID=America/New_York:20261228T140000
 SUMMARY:Mount Saint Dominic Academy vs TBD (Junior Varsity Girls Girls Ba
  sketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 12:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104344632@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261228T120000
+DTEND;TZID=America/New_York:20261228T140000
+SUMMARY:Montclair High School vs River Dell Regional High School (Varsity
+  Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 12:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105935117@super-essex-conference
@@ -2324,7 +2325,8 @@ UID:arb:104344640@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261228T133000
 DTEND;TZID=America/New_York:20261228T153000
-SUMMARY:Livingston High School vs TBD (Varsity Girls Girls Basketball)
+SUMMARY:Livingston High School vs Newark Collegiate Academy (Varsity Girl
+ s Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 1:30 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -3423,9 +3425,10 @@ UID:arb:100562996@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T113000
 DTEND;TZID=America/New_York:20270109T133000
-SUMMARY:Central High School vs Columbia High School (Junior Varsity Girls
-  Girls Basketball)
+SUMMARY:[Canceled] Central High School vs Columbia High School (Junior Va
+ rsity Girls Girls Basketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 11:30 AM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100563445@super-essex-conference
@@ -3551,9 +3554,10 @@ UID:arb:100562940@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T130000
 DTEND;TZID=America/New_York:20270109T150000
-SUMMARY:Central High School vs Columbia High School (Varsity Girls Girls 
- Basketball)
+SUMMARY:[Canceled] Central High School vs Columbia High School (Varsity G
+ irls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 1:00 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100568500@super-essex-conference
@@ -4440,7 +4444,7 @@ SUMMARY:Orange High School at Saint Benedict's Prep (Varsity Girls Girls
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42244:7747905@super-essex-conference
+UID:ds:42244:7818718@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270116T110000
 DTEND;TZID=America/New_York:20270116T130000
@@ -6232,6 +6236,15 @@ DTEND;TZID=America/New_York:20270202T180000
 SUMMARY:Livingston High School at Nutley High School (Varsity Girls Girls
   Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106035046@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270202T160000
+DTEND;TZID=America/New_York:20270202T180000
+SUMMARY:Millburn High School vs Morris Knolls High School (Freshman Girls
+  Girls Basketball)
+DESCRIPTION:Freshman Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100564917@super-essex-conference
