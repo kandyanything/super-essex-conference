@@ -25,20 +25,20 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:arb:106057341@super-essex-conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270325T160000
-DTEND;TZID=America/New_York:20270325T180000
+DTSTART;TZID=America/New_York:20270325T110000
+DTEND;TZID=America/New_York:20270325T130000
 SUMMARY:Newark Academy vs Somerville High School (Varsity Girls Girls Lac
  rosse)
-DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:00 PM
+DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:106057004@super-essex-conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270325T173000
-DTEND;TZID=America/New_York:20270325T193000
+DTSTART;TZID=America/New_York:20270325T123000
+DTEND;TZID=America/New_York:20270325T143000
 SUMMARY:Newark Academy vs Somerville High School (Junior Varsity Girls Gi
  rls Lacrosse)
-DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:30 PM
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 12:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105655115@super-essex-conference
@@ -201,5 +201,14 @@ DTEND;TZID=America/New_York:20270512T193000
 SUMMARY:Newark Academy vs Gill St. Bernard's School (Junior Varsity Girls
   Girls Lacrosse)
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106079719@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270513T160000
+DTEND;TZID=America/New_York:20270513T180000
+SUMMARY:Newark Academy vs Villa Walsh Academy (Varsity Girls Girls Lacros
+ se)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:00 PM
 END:VEVENT
 END:VCALENDAR

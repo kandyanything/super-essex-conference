@@ -23,6 +23,42 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:arb:106070823@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270322T162500
+DTEND;TZID=America/New_York:20270322T182500
+SUMMARY:West Essex High School at Montclair High School (Varsity Boys Boy
+ s Lacrosse)
+DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 4:25 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106070952@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270322T180000
+DTEND;TZID=America/New_York:20270322T200000
+SUMMARY:West Essex High School at Montclair High School (Junior Varsity B
+ oys Boys Lacrosse)
+DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Away - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106070833@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270325T163000
+DTEND;TZID=America/New_York:20270325T183000
+SUMMARY:Columbia High School at Montclair High School (Varsity Boys Boys 
+ Lacrosse)
+DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106070964@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270325T180000
+DTEND;TZID=America/New_York:20270325T200000
+SUMMARY:Columbia High School at Montclair High School (Junior Varsity Boy
+ s Boys Lacrosse)
+DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Away - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105591359@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270401T163000
@@ -75,5 +111,50 @@ DTEND;TZID=America/New_York:20270417T130000
 SUMMARY:Montclair High School at Ridgewood High School (Varsity Boys Boys
   Lacrosse)
 DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106070854@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270427T163000
+DTEND;TZID=America/New_York:20270427T183000
+SUMMARY:Seton Hall Prep at Montclair High School (Varsity Boys Boys Lacro
+ sse)
+DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106070981@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270427T180000
+DTEND;TZID=America/New_York:20270427T200000
+SUMMARY:Seton Hall Prep at Montclair High School (Junior Varsity Boys Boy
+ s Lacrosse)
+DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Away - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106070873@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270501T140000
+DTEND;TZID=America/New_York:20270501T160000
+SUMMARY:Seton Hall Prep at Montclair High School (Varsity Boys Boys Lacro
+ sse)
+DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 2:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106070923@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270520T163000
+DTEND;TZID=America/New_York:20270520T183000
+SUMMARY:Verona High School at Montclair High School (Varsity Boys Boys La
+ crosse)
+DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106071002@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270520T180000
+DTEND;TZID=America/New_York:20270520T200000
+SUMMARY:Verona High School at Montclair High School (Junior Varsity Boys 
+ Boys Lacrosse)
+DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Away - 6:00 PM
 END:VEVENT
 END:VCALENDAR

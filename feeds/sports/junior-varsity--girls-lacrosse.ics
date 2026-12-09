@@ -23,6 +23,23 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:arb:106075231@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270316T173000
+DTEND;TZID=America/New_York:20270316T193000
+SUMMARY:Verona High School vs TBD (Junior Varsity Girls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106075292@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270318T173000
+DTEND;TZID=America/New_York:20270318T193000
+SUMMARY:Verona High School vs Ramsey High School (Junior Varsity Girls Gi
+ rls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105652793@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270318T180000
@@ -38,6 +55,15 @@ DTSTART;TZID=America/New_York:20270318T180000
 DTEND;TZID=America/New_York:20270318T200000
 SUMMARY:West Essex High School vs Sparta High School (Junior Varsity Girl
  s Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106075315@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270322T180000
+DTEND;TZID=America/New_York:20270322T200000
+SUMMARY:Verona High School vs Wayne Hills High School (Junior Varsity Gir
+ ls Girls Lacrosse)
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -59,6 +85,24 @@ SUMMARY:West Essex High School vs Madison High School (Junior Varsity Gir
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106075330@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270324T180000
+DTEND;TZID=America/New_York:20270324T200000
+SUMMARY:Verona High School vs Glen Rock High School (Junior Varsity Girls
+  Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106057004@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270325T123000
+DTEND;TZID=America/New_York:20270325T143000
+SUMMARY:Newark Academy vs Somerville High School (Junior Varsity Girls Gi
+ rls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 12:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105646642@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270325T173000
@@ -68,13 +112,13 @@ SUMMARY:Glen Ridge High School at Chatham High School (Junior Varsity Gir
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:106057004@super-essex-conference
+UID:arb:106075362@super-essex-conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270325T173000
-DTEND;TZID=America/New_York:20270325T193000
-SUMMARY:Newark Academy vs Somerville High School (Junior Varsity Girls Gi
- rls Lacrosse)
-DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:30 PM
+DTSTART;TZID=America/New_York:20270326T180000
+DTEND;TZID=America/New_York:20270326T200000
+SUMMARY:Verona High School vs Pascack Valley High School (Junior Varsity 
+ Girls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105655211@super-essex-conference
@@ -212,6 +256,15 @@ SUMMARY:Cedar Grove High School vs Morris Hills High School (Junior Varsi
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106075416@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270412T173000
+DTEND;TZID=America/New_York:20270412T193000
+SUMMARY:Verona High School vs West Essex High School (Junior Varsity Girl
+ s Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105655233@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270412T173000
@@ -230,6 +283,15 @@ SUMMARY:Newark Academy at Morris Hills High School (Junior Varsity Girls
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106075426@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270414T173000
+DTEND;TZID=America/New_York:20270414T193000
+SUMMARY:Verona High School vs Madison High School (Junior Varsity Girls G
+ irls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105900335@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270415T171500
@@ -237,6 +299,15 @@ DTEND;TZID=America/New_York:20270415T191500
 SUMMARY:Mount Saint Dominic Academy at Morris Hills High School (Junior V
  arsity Girls Girls Lacrosse)
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106077486@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270416T180000
+DTEND;TZID=America/New_York:20270416T200000
+SUMMARY:West Essex High School at Montclair High School (Junior Varsity G
+ irls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105652932@super-essex-conference
@@ -284,6 +355,15 @@ SUMMARY:Mount Saint Dominic Academy at Jonathan Dayton High School (Junio
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106077660@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270420T173000
+DTEND;TZID=America/New_York:20270420T193000
+SUMMARY:Verona High School at Montclair High School (Junior Varsity Girls
+  Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:103724403@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270421T173000
@@ -320,12 +400,30 @@ SUMMARY:Columbia High School vs Scotch Plains-Fanwood High School (Junior
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 12:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106075433@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270424T180000
+DTEND;TZID=America/New_York:20270424T200000
+SUMMARY:Verona High School vs Cranford High School (Junior Varsity Girls 
+ Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:106057409@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270426T173000
 DTEND;TZID=America/New_York:20270426T193000
 SUMMARY:Newark Academy vs Jonathan Dayton High School (Junior Varsity Gir
  ls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106075448@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270427T173000
+DTEND;TZID=America/New_York:20270427T193000
+SUMMARY:Verona High School vs Mount Olive Township School District (Junio
+ r Varsity Girls Girls Lacrosse)
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -336,6 +434,15 @@ DTEND;TZID=America/New_York:20270427T200000
 SUMMARY:Columbia High School at James Caldwell High School (Junior Varsit
  y Girls Girls Lacrosse)
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106075457@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270429T173000
+DTEND;TZID=America/New_York:20270429T193000
+SUMMARY:Verona High School vs James Caldwell High School (Junior Varsity 
+ Girls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105898585@super-essex-conference
@@ -401,12 +508,30 @@ SUMMARY:Newark Academy vs Gill St. Bernard's School (Junior Varsity Girls
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106075466@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270513T180000
+DTEND;TZID=America/New_York:20270513T200000
+SUMMARY:Verona High School vs Montville Township High School (Junior Vars
+ ity Girls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105900382@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270517T173000
 DTEND;TZID=America/New_York:20270517T193000
 SUMMARY:Millburn High School at Morris Hills High School (Junior Varsity 
  Girls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106078041@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270518T173000
+DTEND;TZID=America/New_York:20270518T193000
+SUMMARY:Glen Ridge High School at Montclair High School (Junior Varsity G
+ irls Girls Lacrosse)
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -419,6 +544,15 @@ SUMMARY:Livingston High School at Morristown-Beard School (Junior Varsity
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106075471@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270519T180000
+DTEND;TZID=America/New_York:20270519T200000
+SUMMARY:Verona High School vs Kinnelon High School (Junior Varsity Girls 
+ Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:106039373@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270521T180000
@@ -426,5 +560,14 @@ DTEND;TZID=America/New_York:20270521T200000
 SUMMARY:Mount Saint Dominic Academy at Hackettstown High School (Junior V
  arsity Girls Girls Lacrosse)
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106075505@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270524T173000
+DTEND;TZID=America/New_York:20270524T193000
+SUMMARY:Livingston High School at Verona High School (Junior Varsity Girl
+ s Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:30 PM
 END:VEVENT
 END:VCALENDAR

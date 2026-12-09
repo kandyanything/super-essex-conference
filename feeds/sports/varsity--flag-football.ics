@@ -23,6 +23,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:arb:106069687@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270401T100000
+DTEND;TZID=America/New_York:20270401T120000
+SUMMARY:Newark Lab High School at Hoboken High School (Varsity Girls Flag
+  Football)
+DESCRIPTION:Varsity Girls Flag Football - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105973114@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270401T170000
@@ -138,6 +147,15 @@ DTEND;TZID=America/New_York:20270518T180000
 SUMMARY:Bloomfield High School vs Wayne Valley High School (Varsity Girls
   Flag Football)
 DESCRIPTION:Varsity Girls Flag Football - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106069705@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270518T163000
+DTEND;TZID=America/New_York:20270518T183000
+SUMMARY:Weequahic High School at Hoboken High School (Varsity Girls Flag 
+ Football)
+DESCRIPTION:Varsity Girls Flag Football - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105478016@super-essex-conference

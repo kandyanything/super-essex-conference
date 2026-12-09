@@ -3644,6 +3644,15 @@ SUMMARY:East Orange Campus High School vs West Orange High School (Varsit
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106076994@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270205T170000
+DTEND;TZID=America/New_York:20270205T190000
+SUMMARY:West Orange High School at Kearny High School (Junior Varsity Boy
+ s Boys Wrestling)
+DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104948098@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270205T190000
@@ -4352,6 +4361,24 @@ DTEND;TZID=America/New_York:20270510T180000
 SUMMARY:Nutley High School vs West Orange High School (Varsity Girls Soft
  ball)
 DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106069497@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270511T161500
+DTEND;TZID=America/New_York:20270511T181500
+SUMMARY:West Orange High School at Mountain Lakes High School (Junior Var
+ sity Boys Baseball)
+DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106069470@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270511T161500
+DTEND;TZID=America/New_York:20270511T181500
+SUMMARY:West Orange High School at Mountain Lakes High School (Varsity Bo
+ ys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:106017547@super-essex-conference
