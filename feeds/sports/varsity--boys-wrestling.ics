@@ -80,9 +80,10 @@ UID:arb:104517775@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261209T170000
 DTEND;TZID=America/New_York:20261209T190000
-SUMMARY:Barringer High School at East Orange Campus High School (Varsity 
- Boys Boys Wrestling)
+SUMMARY:[Canceled] Barringer High School at East Orange Campus High Schoo
+ l (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 5:00 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102615758@super-essex-conference
@@ -1482,6 +1483,15 @@ DTEND;TZID=America/New_York:20270127T190000
 SUMMARY:Newark Academy vs Governor Livingston High School (Varsity Boys B
  oys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106063444@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270127T173000
+DTEND;TZID=America/New_York:20270127T193000
+SUMMARY:East Orange Campus High School at Orange High School (Varsity Boy
+ s Boys Wrestling)
+DESCRIPTION:Varsity Boys Boys Wrestling - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103851222@super-essex-conference

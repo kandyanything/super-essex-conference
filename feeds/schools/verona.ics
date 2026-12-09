@@ -2395,15 +2395,6 @@ SUMMARY:Glen Ridge High School vs Verona High School (Varsity Girls Girls
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:101044022@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261210T160000
-DTEND;TZID=America/New_York:20261210T180000
-SUMMARY:Bloomfield High School vs Verona High School (Varsity Boys Boys T
- rack & Field - Outdoor)
-DESCRIPTION:Varsity Boys Boys Track & Field - Outdoor - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:106025405@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261210T160000
@@ -3907,6 +3898,14 @@ SUMMARY:Verona High School at TBD (Varsity Boys Boys Track & Field - Outd
 DESCRIPTION:Varsity Boys Boys Track & Field - Outdoor - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106058012@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270316T160000
+DTEND;TZID=America/New_York:20270316T180000
+SUMMARY:Verona High School vs TBD (Varsity Girls Girls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105046938@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270317T160000
@@ -3914,6 +3913,15 @@ DTEND;TZID=America/New_York:20270317T180000
 SUMMARY:Cedar Grove High School at Verona High School (Junior Varsity Boy
  s Baseball)
 DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106058023@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270318T160000
+DTEND;TZID=America/New_York:20270318T180000
+SUMMARY:Verona High School vs Ramsey High School (Varsity Girls Girls Lac
+ rosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105046944@super-essex-conference
