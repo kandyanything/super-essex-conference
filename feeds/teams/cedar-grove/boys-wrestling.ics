@@ -42,15 +42,6 @@ SUMMARY:Cedar Grove High School at Ramsey High School (Varsity Boys Boys
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:102578646@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261216T170000
-DTEND;TZID=America/New_York:20261216T190000
-SUMMARY:Cedar Grove High School at Verona High School (Varsity Boys Boys 
- Wrestling)
-DESCRIPTION:Varsity Boys Boys Wrestling - Away - 5:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:104508300@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261218T170000
@@ -67,6 +58,15 @@ DTEND;TZID=America/New_York:20261222T200000
 SUMMARY:Cedar Grove High School vs Montville Township High School (Varsit
  y Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:102578646@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261223T130000
+DTEND;TZID=America/New_York:20261223T150000
+SUMMARY:Cedar Grove High School at Verona High School (Varsity Boys Boys 
+ Wrestling)
+DESCRIPTION:Varsity Boys Boys Wrestling - Away - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104573833@super-essex-conference
