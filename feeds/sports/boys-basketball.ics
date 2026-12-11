@@ -1298,9 +1298,9 @@ UID:arb:104931418@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261212T100000
 DTEND;TZID=America/New_York:20261212T120000
-SUMMARY:[Canceled] Millburn High School at Verona High School (Freshman B
+SUMMARY:[Canceled] Verona High School vs Millburn High School (Freshman B
  oys Boys Basketball)
-DESCRIPTION:Freshman Boys Boys Basketball - Away - 10:00 AM
+DESCRIPTION:Freshman Boys Boys Basketball - Home - 10:00 AM
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
@@ -3900,6 +3900,14 @@ SUMMARY:West Orange High School at Delbarton School (Freshman Boys Boys B
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106108826@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261228T100000
+DTEND;TZID=America/New_York:20261228T120000
+SUMMARY:Millburn High School at TBD (Junior Varsity Boys Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104774368@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261228T100000
@@ -3936,12 +3944,12 @@ SUMMARY:Seton Hall Prep at Mendham High School (Junior Varsity Boys Boys
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 1:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105941174@super-essex-conference
+UID:arb:106108838@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261228T143000
 DTEND;TZID=America/New_York:20261228T163000
-SUMMARY:Millburn High School vs TBD (Varsity Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 2:30 PM
+SUMMARY:Millburn High School at TBD (Varsity Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 2:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:42244:7818347@super-essex-conference
@@ -5506,7 +5514,7 @@ SUMMARY:Technology High School at Kittatinny Regional High School (Varsit
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43483:7566492@super-essex-conference
+UID:ds:43483:7818538@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T130000
 DTEND;TZID=America/New_York:20270109T150000
@@ -6255,7 +6263,7 @@ SUMMARY:Science Park High School vs West Orange High School (Varsity Boys
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43483:7818653@super-essex-conference
+UID:ds:43483:7519636@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T160000
 DTEND;TZID=America/New_York:20270114T180000
@@ -7169,7 +7177,7 @@ SUMMARY:West Essex High School at West Orange High School (Freshman Boys
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42244:7566534@super-essex-conference
+UID:ds:42244:7818751@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T160000
 DTEND;TZID=America/New_York:20270119T180000
@@ -8699,7 +8707,7 @@ DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:00 PM
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42244:7566538@super-essex-conference
+UID:ds:42244:7818917@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T160000
 DTEND;TZID=America/New_York:20270126T180000

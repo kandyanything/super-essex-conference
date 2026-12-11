@@ -808,6 +808,15 @@ SUMMARY:East Side High School at Montclair Kimberley Academy (Varsity Gir
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:101725146@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261215T160000
+DTEND;TZID=America/New_York:20261215T180000
+SUMMARY:Newark Academy vs Cranford High School (Varsity Girls Girls Baske
+ tball)
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:106068219@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261215T160000
@@ -869,15 +878,6 @@ DTEND;TZID=America/New_York:20261215T183000
 SUMMARY:Golda Och Academy at Passaic Arts & Science Charter School (Varsi
  ty Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101725146@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261215T163000
-DTEND;TZID=America/New_York:20261215T183000
-SUMMARY:Newark Academy vs Cranford High School (Varsity Girls Girls Baske
- tball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104207281@super-essex-conference
@@ -1454,6 +1454,15 @@ DTEND;TZID=America/New_York:20261222T210000
 SUMMARY:Millburn High School vs Science Park High School (Varsity Girls G
  irls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 7:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106119252@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261223T140000
+DTEND;TZID=America/New_York:20261223T160000
+SUMMARY:Saint Benedict's Prep at Bound Brook High School (Varsity Girls G
+ irls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 2:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104496629@super-essex-conference
@@ -2828,7 +2837,7 @@ SUMMARY:Orange High School at Saint Benedict's Prep (Varsity Girls Girls
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42244:7818718@super-essex-conference
+UID:ds:42244:7747905@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270116T110000
 DTEND;TZID=America/New_York:20270116T130000
@@ -3484,7 +3493,7 @@ SUMMARY:Weequahic High School vs Secaucus High School (Varsity Girls Girl
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43483:7665009@super-essex-conference
+UID:ds:43483:7818896@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270123T133000
 DTEND;TZID=America/New_York:20270123T153000
@@ -4570,13 +4579,13 @@ SUMMARY:Cedar Grove High School vs Roselle Park High School (Varsity Girl
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104644125@super-essex-conference
+UID:arb:106121719@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270213T120000
 DTEND;TZID=America/New_York:20270213T140000
-SUMMARY:Livingston High School vs Randolph High School (Varsity Girls Gir
+SUMMARY:Livingston High School at Randolph High School (Varsity Girls Gir
  ls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 12:00 PM
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 12:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:42244:7747907@super-essex-conference
@@ -4748,6 +4757,14 @@ DTEND;TZID=America/New_York:20270218T180000
 SUMMARY:West Essex High School at Hanover Park High School (Varsity Girls
   Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:42244:7853923@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270218T160000
+DTEND;TZID=America/New_York:20270218T180000
+SUMMARY:West Caldwell Tech vs Payne Tech (Varsity Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103882872@super-essex-conference

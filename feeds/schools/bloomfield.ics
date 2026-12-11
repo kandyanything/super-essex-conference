@@ -3395,6 +3395,15 @@ SUMMARY:Bloomfield High School at West Orange High School (Varsity Girls
 DESCRIPTION:Varsity Girls Girls Wrestling - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106121885@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270107T150000
+DTEND;TZID=America/New_York:20270107T170000
+SUMMARY:Bloomfield High School at Wayne Valley High School (Unified Coed 
+ Basketball)
+DESCRIPTION:Unified Coed Basketball - Away - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:100563464@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T160000
@@ -5218,9 +5227,9 @@ UID:arb:102567917@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270426T160000
 DTEND;TZID=America/New_York:20270426T180000
-SUMMARY:Belleville High School vs Bloomfield High School (Varsity Boys Ba
+SUMMARY:Belleville High School at Bloomfield High School (Varsity Boys Ba
  seball)
-DESCRIPTION:Varsity Boys Baseball - Home - 4:00 PM
+DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102569879@super-essex-conference

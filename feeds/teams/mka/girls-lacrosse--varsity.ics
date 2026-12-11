@@ -33,6 +33,15 @@ SUMMARY:Montclair Kimberley Academy at Westfield High School (Varsity Gir
 DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106116025@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270406T160000
+DTEND;TZID=America/New_York:20270406T180000
+SUMMARY:Montclair Kimberley Academy at Oak Knoll School of the Holy Child
+  (Varsity Girls Girls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105761173@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270417T110000
@@ -49,5 +58,14 @@ DTEND;TZID=America/New_York:20270423T180000
 SUMMARY:Montclair Kimberley Academy at Sparta High School (Varsity Girls 
  Girls Lacrosse)
 DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106118647@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270501T100000
+DTEND;TZID=America/New_York:20270501T120000
+SUMMARY:Montclair Kimberley Academy at Glen Rock High School (Varsity Gir
+ ls Girls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 10:00 AM
 END:VEVENT
 END:VCALENDAR

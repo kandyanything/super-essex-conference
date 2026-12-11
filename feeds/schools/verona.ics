@@ -2489,9 +2489,9 @@ UID:arb:104931418@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261212T100000
 DTEND;TZID=America/New_York:20261212T120000
-SUMMARY:[Canceled] Millburn High School at Verona High School (Freshman B
+SUMMARY:[Canceled] Verona High School vs Millburn High School (Freshman B
  oys Boys Basketball)
-DESCRIPTION:Freshman Boys Boys Basketball - Away - 10:00 AM
+DESCRIPTION:Freshman Boys Boys Basketball - Home - 10:00 AM
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
@@ -4434,6 +4434,24 @@ SUMMARY:James Caldwell High School at Verona High School (Junior Varsity
 DESCRIPTION:Junior Varsity Boys Baseball - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106075003@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270424T100000
+DTEND;TZID=America/New_York:20270424T120000
+SUMMARY:Verona High School vs Cranford High School (Varsity Girls Girls L
+ acrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106075433@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270424T113000
+DTEND;TZID=America/New_York:20270424T133000
+SUMMARY:Verona High School vs Cranford High School (Junior Varsity Girls 
+ Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 11:30 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105047068@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270424T120000
@@ -4450,24 +4468,6 @@ DTEND;TZID=America/New_York:20270424T150000
 SUMMARY:Verona High School vs Henry P. Becton Regional High School (Varsi
  ty Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Home - 1:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:106075003@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270424T163000
-DTEND;TZID=America/New_York:20270424T183000
-SUMMARY:Verona High School vs Cranford High School (Varsity Girls Girls L
- acrosse)
-DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:106075433@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270424T180000
-DTEND;TZID=America/New_York:20270424T200000
-SUMMARY:Verona High School vs Cranford High School (Junior Varsity Girls 
- Girls Lacrosse)
-DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102582737@super-essex-conference
