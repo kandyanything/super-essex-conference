@@ -2026,15 +2026,6 @@ SUMMARY:Belleville High School at Newark Collegiate Academy (Varsity Boys
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:102611601@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Belleville High School at Newark Collegiate Academy (Varsity Boys
-  Boys Wrestling)
-DESCRIPTION:Varsity Boys Boys Wrestling - Away
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:100568593@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261217T160000
@@ -2078,6 +2069,15 @@ DTEND;TZID=America/New_York:20261218T180000
 SUMMARY:Belleville High School at TBD (Varsity Coed Coed Track & Field - 
  Indoor)
 DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106151138@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261218T170000
+DTEND;TZID=America/New_York:20261218T190000
+SUMMARY:Belleville High School at Kearny High School (Junior Varsity Boys
+  Boys Wrestling)
+DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100906645@super-essex-conference
@@ -2222,15 +2222,6 @@ DTEND;TZID=America/New_York:20261230T183000
 SUMMARY:Belleville High School at North Arlington High School (Varsity Bo
  ys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104042385@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:Belleville High School at Bloomfield High School (Junior Varsity 
- Boys Boys Wrestling)
-DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104521566@super-essex-conference

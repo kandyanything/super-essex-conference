@@ -106,6 +106,14 @@ SUMMARY:Golda Och Academy vs Technology High School (Junior Varsity Boys
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106152907@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261218T130000
+DTEND;TZID=America/New_York:20261218T150000
+SUMMARY:Golda Och Academy vs TBD (Varsity Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 1:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:103257851@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T163000
@@ -283,6 +291,25 @@ DTSTART;TZID=America/New_York:20270211T180000
 DTEND;TZID=America/New_York:20270211T200000
 SUMMARY:[Canceled] Eagle Academy vs Golda Och Academy (Junior Varsity Boy
  s Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 6:00 PM
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106147940@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270217T163000
+DTEND;TZID=America/New_York:20270217T183000
+SUMMARY:Golda Och Academy vs David Brearley High School (Varsity Boys Boy
+ s Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106147951@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270217T180000
+DTEND;TZID=America/New_York:20270217T200000
+SUMMARY:[Canceled] Golda Och Academy vs David Brearley High School (Junio
+ r Varsity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 6:00 PM
 STATUS:CANCELLED
 END:VEVENT

@@ -2717,9 +2717,9 @@ UID:arb:100564895@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261215T160000
 DTEND;TZID=America/New_York:20261215T180000
-SUMMARY:East Side High School at Montclair Kimberley Academy (Varsity Gir
+SUMMARY:East Side High School vs Montclair Kimberley Academy (Varsity Gir
  ls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105788742@super-essex-conference
@@ -2834,9 +2834,9 @@ UID:arb:100551511@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261217T160000
 DTEND;TZID=America/New_York:20261217T180000
-SUMMARY:Cedar Grove High School at Montclair Kimberley Academy (Varsity B
+SUMMARY:Cedar Grove High School vs Montclair Kimberley Academy (Varsity B
  oys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:00 PM
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104222953@super-essex-conference
@@ -2852,9 +2852,9 @@ UID:arb:100551558@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261217T173000
 DTEND;TZID=America/New_York:20261217T193000
-SUMMARY:Cedar Grove High School at Montclair Kimberley Academy (Junior Va
+SUMMARY:Cedar Grove High School vs Montclair Kimberley Academy (Junior Va
  rsity Boys Boys Basketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104429042@super-essex-conference
@@ -3080,6 +3080,15 @@ DTEND;TZID=America/New_York:20270107T193000
 SUMMARY:Cedar Grove High School at Montclair Kimberley Academy (Junior Va
  rsity Girls Girls Basketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106146100@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270107T173000
+DTEND;TZID=America/New_York:20270107T193000
+SUMMARY:Montclair Kimberley Academy vs THEODORE ROOSEVELT SCHOOL (7/8th G
+ irls Basketball)
+DESCRIPTION:7/8th Girls Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105700701@super-essex-conference
@@ -3332,15 +3341,6 @@ SUMMARY:Montclair Kimberley Academy at West Orange High School (Varsity B
 DESCRIPTION:Varsity Boys Boys Swimming - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:100564906@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270114T160000
-DTEND;TZID=America/New_York:20270114T180000
-SUMMARY:Montclair Kimberley Academy vs Newark Collegiate Academy (Varsity
-  Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:100551288@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T160000
@@ -3348,15 +3348,6 @@ DTEND;TZID=America/New_York:20270114T180000
 SUMMARY:Montclair Kimberley Academy at University High School (Varsity Bo
  ys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:100564945@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270114T173000
-DTEND;TZID=America/New_York:20270114T193000
-SUMMARY:Montclair Kimberley Academy vs Newark Collegiate Academy (Junior 
- Varsity Girls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100551327@super-essex-conference
@@ -3404,6 +3395,24 @@ SUMMARY:Montclair Kimberley Academy vs Delbarton School (7/8th Boys Baske
 DESCRIPTION:7/8th Boys Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:100564906@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270115T160000
+DTEND;TZID=America/New_York:20270115T180000
+SUMMARY:Montclair Kimberley Academy vs Newark Collegiate Academy (Varsity
+  Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:100564945@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270115T173000
+DTEND;TZID=America/New_York:20270115T193000
+SUMMARY:Montclair Kimberley Academy vs Newark Collegiate Academy (Junior 
+ Varsity Girls Girls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:101818822@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270116T100000
@@ -3449,15 +3458,6 @@ SUMMARY:Montclair Kimberley Academy vs Kent Place School (7/8th Girls Bas
 DESCRIPTION:7/8th Girls Basketball - Home - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:100566916@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270119T160000
-DTEND;TZID=America/New_York:20270119T180000
-SUMMARY:East Side High School vs Montclair Kimberley Academy (Varsity Gir
- ls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:100551525@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T160000
@@ -3492,6 +3492,15 @@ DTEND;TZID=America/New_York:20270119T193000
 SUMMARY:Montclair Kimberley Academy vs Verona High School (Junior Varsity
   Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:100566916@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270119T190000
+DTEND;TZID=America/New_York:20270119T210000
+SUMMARY:East Side High School at Montclair Kimberley Academy (Varsity Gir
+ ls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105412649@super-essex-conference
@@ -3570,9 +3579,10 @@ UID:arb:100551922@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T173000
 DTEND;TZID=America/New_York:20270121T193000
-SUMMARY:Cedar Grove High School vs Montclair Kimberley Academy (Junior Va
- rsity Boys Boys Basketball)
+SUMMARY:[Canceled] Cedar Grove High School vs Montclair Kimberley Academy
+  (Junior Varsity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100564950@super-essex-conference
@@ -3889,6 +3899,15 @@ DTEND;TZID=America/New_York:20270204T180000
 SUMMARY:Montclair Kimberley Academy vs Saint Benedict's Prep (Varsity Boy
  s Boys Fencing)
 DESCRIPTION:Varsity Boys Boys Fencing - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106155779@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270204T161500
+DTEND;TZID=America/New_York:20270204T181500
+SUMMARY:Montclair Kimberley Academy vs Cranford High School (Junior Varsi
+ ty Boys Boys Ice Hockey)
+DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104005562@super-essex-conference

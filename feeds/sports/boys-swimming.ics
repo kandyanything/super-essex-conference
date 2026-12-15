@@ -212,15 +212,6 @@ SUMMARY:Saint Benedict's Prep vs West Essex High School (Varsity Boys Boy
 DESCRIPTION:Varsity Boys Boys Swimming - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104973158@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261217T203000
-DTEND;TZID=America/New_York:20261217T223000
-SUMMARY:Bloomfield High School at Verona High School (Varsity Boys Boys S
- wimming)
-DESCRIPTION:Varsity Boys Boys Swimming - Away - 8:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:104231511@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261218T160000
@@ -667,6 +658,15 @@ DTEND;TZID=America/New_York:20270128T221500
 SUMMARY:Columbia High School vs West Essex High School (Varsity Boys Boys
   Swimming)
 DESCRIPTION:Varsity Boys Boys Swimming - Home - 8:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104973158@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270128T203000
+DTEND;TZID=America/New_York:20270128T223000
+SUMMARY:Bloomfield High School at Verona High School (Varsity Boys Boys S
+ wimming)
+DESCRIPTION:Varsity Boys Boys Swimming - Away - 8:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104231627@super-essex-conference

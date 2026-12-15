@@ -2611,15 +2611,6 @@ SUMMARY:Verona High School vs Newark School of Global Studies (Junior Var
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104973158@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261217T203000
-DTEND;TZID=America/New_York:20261217T223000
-SUMMARY:Bloomfield High School at Verona High School (Varsity Boys Boys S
- wimming)
-DESCRIPTION:Varsity Boys Boys Swimming - Away - 8:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105692071@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261218T160000
@@ -3608,6 +3599,15 @@ DTEND;TZID=America/New_York:20270128T180000
 SUMMARY:Verona High School vs River Dell Regional High School (Freshman B
  oys Boys Basketball)
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104973158@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270128T203000
+DTEND;TZID=America/New_York:20270128T223000
+SUMMARY:Bloomfield High School at Verona High School (Varsity Boys Boys S
+ wimming)
+DESCRIPTION:Varsity Boys Boys Swimming - Away - 8:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105515929@super-essex-conference
