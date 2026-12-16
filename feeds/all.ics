@@ -43741,7 +43741,7 @@ SUMMARY:West Essex High School at North Arlington High School (Varsity Bo
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43483:7818063@super-essex-conference
+UID:ds:43483:7638362@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261210T173000
 DTEND;TZID=America/New_York:20261210T193000
@@ -48484,9 +48484,10 @@ UID:arb:105815404@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T113000
 DTEND;TZID=America/New_York:20261219T133000
-SUMMARY:Barringer High School at Malcolm X Shabazz High School (Varsity G
- irls Girls Basketball)
+SUMMARY:[Canceled] Barringer High School at Malcolm X Shabazz High School
+  (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 11:30 AM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100553602@super-essex-conference
@@ -48561,14 +48562,13 @@ SUMMARY:Livingston High School at Verona High School (Junior Varsity Girl
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104241271@super-essex-conference
+UID:arb:106188809@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T113000
 DTEND;TZID=America/New_York:20261219T133000
-SUMMARY:[Canceled] Malcolm X Shabazz High School vs North Star Academy (J
- unior Varsity Boys Boys Basketball)
+SUMMARY:Malcolm X Shabazz High School vs North Star Academy (Junior Varsi
+ ty Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 11:30 AM
-STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100539831@super-essex-conference
@@ -50311,14 +50311,6 @@ SUMMARY:Mount Saint Dominic Academy vs TBD (Varsity Girls Girls Track & F
 DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105102000@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261223T150000
-DTEND;TZID=America/New_York:20261223T170000
-SUMMARY:West Orange High School vs TBD (Varsity Boys Boys Wrestling)
-DESCRIPTION:Varsity Boys Boys Wrestling - Home - 3:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105140053@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261223T150000
@@ -50406,6 +50398,15 @@ DTEND;TZID=America/New_York:20261223T170000
 SUMMARY:University High School vs Newark School of Data Science (Varsity 
  Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105102000@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261223T150000
+DTEND;TZID=America/New_York:20261223T170000
+SUMMARY:West Orange High School vs Columbia High School (Varsity Boys Boy
+ s Wrestling)
+DESCRIPTION:Varsity Boys Boys Wrestling - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105140301@super-essex-conference
@@ -50617,6 +50618,33 @@ DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106188878@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261226T103000
+DTEND;TZID=America/New_York:20261226T123000
+SUMMARY:Newark Collegiate Academy vs TBD (Junior Varsity Boys Boys Basket
+ ball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 10:30 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106188880@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261226T120000
+DTEND;TZID=America/New_York:20261226T140000
+SUMMARY:Newark Collegiate Academy vs TBD (Junior Varsity Boys Boys Basket
+ ball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 12:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106188881@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261226T133000
+DTEND;TZID=America/New_York:20261226T153000
+SUMMARY:Newark Collegiate Academy vs TBD (Junior Varsity Boys Boys Basket
+ ball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 1:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105708472@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261226T140000
@@ -50624,6 +50652,15 @@ DTEND;TZID=America/New_York:20261226T160000
 SUMMARY:Orange High School at Passaic County Tech Institute (Varsity Boys
   Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 2:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106188883@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261226T150000
+DTEND;TZID=America/New_York:20261226T170000
+SUMMARY:Newark Collegiate Academy vs TBD (Junior Varsity Boys Boys Basket
+ ball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104023481@super-essex-conference
@@ -50915,6 +50952,15 @@ SUMMARY:Millburn High School vs Jonathan Dayton High School (Freshman Boy
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106188885@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261228T103000
+DTEND;TZID=America/New_York:20261228T123000
+SUMMARY:Newark Collegiate Academy vs TBD (Junior Varsity Boys Boys Basket
+ ball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 10:30 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104156860@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261228T103000
@@ -50959,6 +51005,15 @@ SUMMARY:Mount Saint Dominic Academy vs TBD (Junior Varsity Girls Girls Ba
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 12:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106188886@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261228T120000
+DTEND;TZID=America/New_York:20261228T140000
+SUMMARY:Newark Collegiate Academy vs TBD (Junior Varsity Boys Boys Basket
+ ball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 12:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104344632@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261228T120000
@@ -50994,6 +51049,15 @@ SUMMARY:Newark Tech vs Orange High School (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106188904@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261228T133000
+DTEND;TZID=America/New_York:20261228T153000
+SUMMARY:Newark Collegiate Academy vs TBD (Junior Varsity Boys Boys Basket
+ ball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 1:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104344640@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261228T133000
@@ -51027,6 +51091,15 @@ DTSTART;TZID=America/New_York:20261228T143000
 DTEND;TZID=America/New_York:20261228T163000
 SUMMARY:Millburn High School at TBD (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 2:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106188908@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261228T150000
+DTEND;TZID=America/New_York:20261228T170000
+SUMMARY:Newark Collegiate Academy vs TBD (Junior Varsity Boys Boys Basket
+ ball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105985535@super-essex-conference
@@ -51118,6 +51191,15 @@ SUMMARY:Millburn High School vs Verona High School (Freshman Boys Boys Ba
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106188951@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261229T103000
+DTEND;TZID=America/New_York:20261229T123000
+SUMMARY:Newark Collegiate Academy vs TBD (Junior Varsity Boys Boys Basket
+ ball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 10:30 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:102748912@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261229T103000
@@ -51150,6 +51232,15 @@ DTEND;TZID=America/New_York:20261229T133000
 SUMMARY:Glen Ridge High School vs Linden High School (Varsity Girls Girls
   Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 11:30 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106188941@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261229T120000
+DTEND;TZID=America/New_York:20261229T140000
+SUMMARY:Newark Collegiate Academy vs TBD (Junior Varsity Boys Boys Basket
+ ball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 12:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105912392@super-essex-conference
@@ -51187,6 +51278,15 @@ SUMMARY:Bloomfield High School vs Passaic Valley High School (Varsity Boy
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106188920@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261229T133000
+DTEND;TZID=America/New_York:20261229T153000
+SUMMARY:Newark Collegiate Academy vs TBD (Junior Varsity Boys Boys Basket
+ ball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 1:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:102553179@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261229T133000
@@ -51203,6 +51303,15 @@ DTEND;TZID=America/New_York:20261229T163000
 SUMMARY:Glen Ridge High School vs Ocean Township High School (Varsity Boy
  s Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 2:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106188913@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261229T150000
+DTEND;TZID=America/New_York:20261229T170000
+SUMMARY:Newark Collegiate Academy vs TBD (Junior Varsity Boys Boys Basket
+ ball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102553177@super-essex-conference
@@ -51715,7 +51824,7 @@ SUMMARY:Verona High School at Glen Rock High School (Varsity Boys Boys Ic
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 8:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42244:7818370@super-essex-conference
+UID:ds:42244:7684998@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270104T154500
 DTEND;TZID=America/New_York:20270104T174500
@@ -53278,7 +53387,7 @@ SUMMARY:Newark Academy vs Rutgers Prep School (7/8th Boys Basketball)
 DESCRIPTION:7/8th Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42244:7818439@super-essex-conference
+UID:ds:42244:7667485@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T154500
 DTEND;TZID=America/New_York:20270107T174500
@@ -55435,7 +55544,7 @@ SUMMARY:Verona High School at James Caldwell High School (Varsity Girls G
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43483:7818538@super-essex-conference
+UID:ds:43483:7566492@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T130000
 DTEND;TZID=America/New_York:20270109T150000
@@ -57414,7 +57523,7 @@ SUMMARY:Newark Academy vs Morristown-Beard School (7/8th Girls Basketball)
 DESCRIPTION:7/8th Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42244:7818652@super-essex-conference
+UID:ds:42244:7685035@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T154500
 DTEND;TZID=America/New_York:20270114T174500
@@ -57764,7 +57873,7 @@ SUMMARY:West Orange High School vs James Caldwell High School (Varsity Gi
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43483:7818653@super-essex-conference
+UID:ds:43483:7519636@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T160000
 DTEND;TZID=America/New_York:20270114T180000
@@ -61721,7 +61830,7 @@ SUMMARY:Newark School of Global Studies vs Verona High School (Junior Var
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43483:7818847@super-essex-conference
+UID:ds:43483:7664947@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T173000
 DTEND;TZID=America/New_York:20270121T193000
@@ -65390,7 +65499,7 @@ SUMMARY:Cedar Grove High School vs New Providence High School (Varsity Bo
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42244:7819001@super-essex-conference
+UID:ds:42244:7747906@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270130T100000
 DTEND;TZID=America/New_York:20270130T120000
@@ -84844,6 +84953,24 @@ DTEND;TZID=America/New_York:20270514T180000
 SUMMARY:West Essex High School vs Dover High School (Middle School Girls 
  Softball)
 DESCRIPTION:Middle School Girls Softball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106185328@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270514T161500
+DTEND;TZID=America/New_York:20270514T181500
+SUMMARY:West Essex High School at High Point Regional High School (Junior
+  Varsity Boys Baseball)
+DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106185297@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270514T161500
+DTEND;TZID=America/New_York:20270514T181500
+SUMMARY:West Essex High School at High Point Regional High School (Varsit
+ y Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:106174625@super-essex-conference

@@ -797,14 +797,6 @@ SUMMARY:East Orange Campus High School at Eastside High School - Paterson
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 2:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105102000@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261223T150000
-DTEND;TZID=America/New_York:20261223T170000
-SUMMARY:West Orange High School vs TBD (Varsity Boys Boys Wrestling)
-DESCRIPTION:Varsity Boys Boys Wrestling - Home - 3:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:102615927@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261223T150000
@@ -821,6 +813,15 @@ DTEND;TZID=America/New_York:20261223T170000
 SUMMARY:Orange High School at Union City High School (Varsity Boys Boys W
  restling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105102000@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261223T150000
+DTEND;TZID=America/New_York:20261223T170000
+SUMMARY:West Orange High School vs Columbia High School (Varsity Boys Boy
+ s Wrestling)
+DESCRIPTION:Varsity Boys Boys Wrestling - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104786168@super-essex-conference
