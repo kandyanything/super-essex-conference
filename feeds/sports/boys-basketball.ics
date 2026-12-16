@@ -1041,7 +1041,7 @@ SUMMARY:West Essex High School at North Arlington High School (Varsity Bo
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43483:7638362@super-essex-conference
+UID:ds:43483:7818063@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261210T173000
 DTEND;TZID=America/New_York:20261210T193000
@@ -1696,9 +1696,10 @@ UID:arb:105564810@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261215T160000
 DTEND;TZID=America/New_York:20261215T180000
-SUMMARY:Barringer High School vs Newark School of Architecture and Interi
- or Design (Freshman Boys Boys Basketball)
+SUMMARY:[Canceled] Barringer High School vs Newark School of Architecture
+  and Interior Design (Freshman Boys Boys Basketball)
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 4:00 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:106039904@super-essex-conference
@@ -3870,15 +3871,6 @@ SUMMARY:Arts High School vs TBD (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 1:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105038671@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261227T133000
-DTEND;TZID=America/New_York:20261227T153000
-SUMMARY:Malcolm X Shabazz High School vs TBD (Varsity Boys Boys Basketbal
- l)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 1:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:102553164@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261227T133000
@@ -3886,6 +3878,15 @@ DTEND;TZID=America/New_York:20261227T153000
 SUMMARY:Belleville High School at Weehawken High School (Varsity Boys Boy
  s Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 1:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105038671@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261227T133000
+DTEND;TZID=America/New_York:20261227T153000
+SUMMARY:Malcolm X Shabazz High School vs Science Park High School (Varsit
+ y Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 1:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104716109@super-essex-conference
@@ -4095,6 +4096,24 @@ DTEND;TZID=America/New_York:20261230T123000
 SUMMARY:Bloomfield High School vs Glen Ridge High School (Junior Varsity 
  Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 10:30 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106174514@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261230T130000
+DTEND;TZID=America/New_York:20261230T150000
+SUMMARY:West Side High School vs Marion P. Thomas Charter School (Varsity
+  Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 1:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106174521@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261230T143000
+DTEND;TZID=America/New_York:20261230T163000
+SUMMARY:West Side High School vs Marion P. Thomas Charter School (Junior 
+ Varsity Boys Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 2:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102553189@super-essex-conference
@@ -5572,7 +5591,7 @@ SUMMARY:Technology High School at Kittatinny Regional High School (Varsit
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43483:7566492@super-essex-conference
+UID:ds:43483:7818538@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T130000
 DTEND;TZID=America/New_York:20270109T150000

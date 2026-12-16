@@ -131,6 +131,15 @@ SUMMARY:Montclair Kimberley Academy at West Orange High School (Varsity G
 DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106178979@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270501T120000
+DTEND;TZID=America/New_York:20270501T140000
+SUMMARY:Montclair Kimberley Academy vs Red Bank Catholic High School (Var
+ sity Girls Softball)
+DESCRIPTION:Varsity Girls Softball - Home - 12:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:102569978@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270503T160000
@@ -146,6 +155,14 @@ DTSTART;TZID=America/New_York:20270510T160000
 DTEND;TZID=America/New_York:20270510T180000
 SUMMARY:Bloomfield High School vs Montclair Kimberley Academy (Varsity Gi
  rls Softball)
+DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106178993@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270514T160000
+DTEND;TZID=America/New_York:20270514T180000
+SUMMARY:Montclair Kimberley Academy vs Payne Tech (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
 END:VEVENT
 END:VCALENDAR

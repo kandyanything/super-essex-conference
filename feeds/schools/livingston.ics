@@ -3230,9 +3230,10 @@ UID:arb:103730486@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261215T203500
 DTEND;TZID=America/New_York:20261215T223500
-SUMMARY:Livingston High School at Scotch Plains-Fanwood High School (Vars
- ity Boys Boys Ice Hockey)
+SUMMARY:[Canceled] Livingston High School at Scotch Plains-Fanwood High S
+ chool (Varsity Boys Boys Ice Hockey)
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 8:35 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102734089@super-essex-conference
@@ -3316,6 +3317,15 @@ SUMMARY:Livingston High School at Clifton High School (Varsity Boys Boys
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105101869@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261218T170000
+DTEND;TZID=America/New_York:20261218T190000
+SUMMARY:Livingston High School at West Orange High School (Junior Varsity
+  Boys Boys Wrestling)
+DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105101906@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261218T180000
@@ -3323,15 +3333,6 @@ DTEND;TZID=America/New_York:20261218T200000
 SUMMARY:Livingston High School at West Orange High School (Varsity Boys B
  oys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 6:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105101869@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261218T180000
-DTEND;TZID=America/New_York:20261218T200000
-SUMMARY:Livingston High School at West Orange High School (Junior Varsity
-  Boys Boys Wrestling)
-DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100548991@super-essex-conference
@@ -3473,8 +3474,8 @@ UID:arb:103805831@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261223T161500
 DTEND;TZID=America/New_York:20261223T181500
-SUMMARY:Livingston High School vs Hanover Park High School (Varsity Boys 
- Boys Ice Hockey)
+SUMMARY:Livingston High School vs Coop - Hanover Park High School & Whipp
+ any Park High School (Varsity Boys Boys Ice Hockey)
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -4945,6 +4946,15 @@ DTEND;TZID=America/New_York:20270405T180000
 SUMMARY:Belleville High School at Livingston High School (Varsity Boys Bo
  ys Volleyball)
 DESCRIPTION:Varsity Boys Boys Volleyball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106174061@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270405T160000
+DTEND;TZID=America/New_York:20270405T180000
+SUMMARY:Livingston High School at West Essex High School (Freshman Boys B
+ aseball)
+DESCRIPTION:Freshman Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:106059023@super-essex-conference
