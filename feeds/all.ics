@@ -43741,7 +43741,7 @@ SUMMARY:West Essex High School at North Arlington High School (Varsity Bo
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43483:7638362@super-essex-conference
+UID:ds:43483:7818063@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261210T173000
 DTEND;TZID=America/New_York:20261210T193000
@@ -47329,9 +47329,10 @@ UID:arb:100563170@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261217T173000
 DTEND;TZID=America/New_York:20261217T193000
-SUMMARY:Arts High School vs Bloomfield High School (Junior Varsity Girls 
- Girls Basketball)
+SUMMARY:[Canceled] Arts High School vs Bloomfield High School (Junior Var
+ sity Girls Girls Basketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:30 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100568798@super-essex-conference
@@ -47578,6 +47579,15 @@ SUMMARY:James Caldwell High School at Pascack Valley High School (Varsity
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:103341363@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261217T180000
+DTEND;TZID=America/New_York:20261217T200000
+SUMMARY:Newark Lab High School at Hillside High School (Varsity Boys Boys
+  Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104767299@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261217T183000
@@ -47656,15 +47666,6 @@ DTSTART;TZID=America/New_York:20261217T190000
 DTEND;TZID=America/New_York:20261217T210000
 SUMMARY:Newark Collegiate Academy at West Side High School (Varsity Boys 
  Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:103341363@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261217T190000
-DTEND;TZID=America/New_York:20261217T210000
-SUMMARY:Newark Lab High School at Hillside High School (Varsity Boys Boys
-  Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -51164,6 +51165,15 @@ SUMMARY:Bloomfield High School vs River Dell Regional High School (Junior
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:104774376@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261229T090000
+DTEND;TZID=America/New_York:20261229T110000
+SUMMARY:Millburn High School vs Verona High School (Freshman Boys Boys Ba
+ sketball)
+DESCRIPTION:Freshman Boys Boys Basketball - Home - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:42244:7659345@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261229T093000
@@ -51180,15 +51190,6 @@ DTEND;TZID=America/New_York:20261229T120000
 SUMMARY:Bloomfield High School vs Secaucus High School (Varsity Girls Gir
  ls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 10:00 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104774376@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261229T100000
-DTEND;TZID=America/New_York:20261229T120000
-SUMMARY:Millburn High School vs Verona High School (Freshman Boys Boys Ba
- sketball)
-DESCRIPTION:Freshman Boys Boys Basketball - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:106188951@super-essex-conference
@@ -51363,8 +51364,10 @@ UID:arb:103045028@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261229T200000
 DTEND;TZID=America/New_York:20261229T220000
-SUMMARY:Verona High School vs TBD (Varsity Boys Boys Ice Hockey)
+SUMMARY:[Canceled] Verona High School vs TBD (Varsity Boys Boys Ice Hocke
+ y)
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 8:00 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105941288@super-essex-conference
@@ -55544,7 +55547,7 @@ SUMMARY:Verona High School at James Caldwell High School (Varsity Girls G
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43483:7566492@super-essex-conference
+UID:ds:43483:7818538@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T130000
 DTEND;TZID=America/New_York:20270109T150000
@@ -57873,7 +57876,7 @@ SUMMARY:West Orange High School vs James Caldwell High School (Varsity Gi
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43483:7519636@super-essex-conference
+UID:ds:43483:7818653@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T160000
 DTEND;TZID=America/New_York:20270114T180000
@@ -59553,6 +59556,15 @@ DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Columbia High School at TBD (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106189950@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Montclair High School at Hackensack High School (Varsity Boys Boy
+ s Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105486461@super-essex-conference
@@ -61442,7 +61454,7 @@ SUMMARY:Verona High School at West Essex High School (Freshman Boys Boys
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42244:7567445@super-essex-conference
+UID:ds:42244:7818814@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T160000
 DTEND;TZID=America/New_York:20270121T180000
@@ -62992,7 +63004,7 @@ SUMMARY:Saint Benedict's Prep at Lawrenceville Prep (Varsity Boys Boys Fe
 DESCRIPTION:Varsity Boys Boys Fencing - Away - 1:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43483:7665009@super-essex-conference
+UID:ds:43483:7818896@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270123T133000
 DTEND;TZID=America/New_York:20270123T153000
@@ -65017,6 +65029,15 @@ SUMMARY:Nutley High School at Dumont High School (Varsity Boys Boys Bowli
 DESCRIPTION:Varsity Boys Boys Bowling - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106196380@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270128T163000
+DTEND;TZID=America/New_York:20270128T183000
+SUMMARY:Columbia High School at The Franklin School (Varsity Coed Coed Fe
+ ncing)
+DESCRIPTION:Varsity Coed Coed Fencing - Away - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105888694@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T163000
@@ -65409,6 +65430,15 @@ SUMMARY:Nutley High School vs TBD (Varsity Boys Boys Ice Hockey)
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 8:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106191054@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270129T201500
+DTEND;TZID=America/New_York:20270129T221500
+SUMMARY:Nutley High School at Kearny High School (Junior Varsity Coed Coe
+ d Ice Hockey)
+DESCRIPTION:Junior Varsity Coed Coed Ice Hockey - Away - 8:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:101276055@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270130T083000
@@ -65767,6 +65797,15 @@ DTEND;TZID=America/New_York:20270201T203000
 SUMMARY:Millburn High School vs Montclair High School (Varsity Boys Boys 
  Fencing)
 DESCRIPTION:Varsity Boys Boys Fencing - Home - 6:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106191062@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270201T183000
+DTEND;TZID=America/New_York:20270201T203000
+SUMMARY:Nutley High School at Kearny High School (Junior Varsity Coed Coe
+ d Ice Hockey)
+DESCRIPTION:Junior Varsity Coed Coed Ice Hockey - Away - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103904028@super-essex-conference
@@ -70668,6 +70707,14 @@ SUMMARY:Newark Academy vs Rutgers Prep School (7/8th Boys Wrestling)
 DESCRIPTION:7/8th Boys Wrestling - Home - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106191128@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270216T154500
+DTEND;TZID=America/New_York:20270216T174500
+SUMMARY:Newark Academy vs TBD (Middle School Coed Coed Fencing)
+DESCRIPTION:Middle School Coed Coed Fencing - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104899373@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270216T160000
@@ -71963,6 +72010,15 @@ DTEND;TZID=America/New_York:20270302T180000
 SUMMARY:Belleville High School vs Kinnelon High School (7/8th Girls Volle
  yball)
 DESCRIPTION:7/8th Girls Volleyball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106194086@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270303T150000
+DTEND;TZID=America/New_York:20270303T170000
+SUMMARY:Bloomfield High School at Clifton High School (Unified Coed Baske
+ tball)
+DESCRIPTION:Unified Coed Basketball - Away - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102862779@super-essex-conference
@@ -85143,21 +85199,11 @@ SUMMARY:Newark Academy vs New Providence High School (Varsity Boys Boys L
 DESCRIPTION:Varsity Boys Boys Lacrosse - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:103222938@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270515T110000
-DTEND;TZID=America/New_York:20270515T130000
-SUMMARY:Bloomfield High School at Mountain Lakes High School (Varsity Gir
- ls Softball)
-DESCRIPTION:Varsity Girls Softball - Away - 11:00 AM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:106046490@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270515T110000
 DTEND;TZID=America/New_York:20270515T130000
-SUMMARY:Columbia High School at Mendham High School (Junior Varsity Boys 
- Baseball)
+SUMMARY:Columbia High School at TBD (Junior Varsity Boys Baseball)
 DESCRIPTION:Junior Varsity Boys Baseball - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
@@ -85165,9 +85211,17 @@ UID:arb:106046467@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270515T110000
 DTEND;TZID=America/New_York:20270515T130000
-SUMMARY:Columbia High School at Mendham High School (Varsity Boys Basebal
- l)
+SUMMARY:Columbia High School at TBD (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Away - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:103222938@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270515T110000
+DTEND;TZID=America/New_York:20270515T130000
+SUMMARY:Bloomfield High School at Mountain Lakes High School (Varsity Gir
+ ls Softball)
+DESCRIPTION:Varsity Girls Softball - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102988427@super-essex-conference

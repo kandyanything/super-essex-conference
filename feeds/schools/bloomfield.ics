@@ -2950,9 +2950,10 @@ UID:arb:100563170@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261217T173000
 DTEND;TZID=America/New_York:20261217T193000
-SUMMARY:Arts High School vs Bloomfield High School (Junior Varsity Girls 
- Girls Basketball)
+SUMMARY:[Canceled] Arts High School vs Bloomfield High School (Junior Var
+ sity Girls Girls Basketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:30 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100549094@super-essex-conference
@@ -4590,6 +4591,15 @@ DTEND;TZID=America/New_York:20270227T120000
 SUMMARY:Bloomfield High School at Atlantic City High School (Varsity Boys
   Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106194086@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270303T150000
+DTEND;TZID=America/New_York:20270303T170000
+SUMMARY:Bloomfield High School at Clifton High School (Unified Coed Baske
+ tball)
+DESCRIPTION:Unified Coed Basketball - Away - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104104424@super-essex-conference

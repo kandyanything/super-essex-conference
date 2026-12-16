@@ -32,6 +32,15 @@ SUMMARY:Newark Academy vs Governor Livingston High School (Varsity Coed C
 DESCRIPTION:Varsity Coed Coed Fencing - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106196380@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270128T163000
+DTEND;TZID=America/New_York:20270128T183000
+SUMMARY:Columbia High School at The Franklin School (Varsity Coed Coed Fe
+ ncing)
+DESCRIPTION:Varsity Coed Coed Fencing - Away - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:102089752@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270201T183000
@@ -48,5 +57,13 @@ DTEND;TZID=America/New_York:20270203T203000
 SUMMARY:Columbia High School at Governor Livingston High School (Varsity 
  Coed Coed Fencing)
 DESCRIPTION:Varsity Coed Coed Fencing - Away - 6:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106191128@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270216T154500
+DTEND;TZID=America/New_York:20270216T174500
+SUMMARY:Newark Academy vs TBD (Middle School Coed Coed Fencing)
+DESCRIPTION:Middle School Coed Coed Fencing - Home - 3:45 PM
 END:VEVENT
 END:VCALENDAR
