@@ -132,6 +132,24 @@ SUMMARY:James Caldwell High School vs Pope John XXIII High School (Junior
 DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106201126@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270410T110000
+DTEND;TZID=America/New_York:20270410T130000
+SUMMARY:James Caldwell High School at Montclair Kimberley Academy (Varsit
+ y Boys Boys Lacrosse)
+DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106201164@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270410T123000
+DTEND;TZID=America/New_York:20270410T143000
+SUMMARY:James Caldwell High School at Montclair Kimberley Academy (Junior
+  Varsity Boys Boys Lacrosse)
+DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Away - 12:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105843566@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270412T163000
@@ -238,6 +256,15 @@ DTEND;TZID=America/New_York:20270503T183000
 SUMMARY:James Caldwell High School vs Scotch Plains-Fanwood High School (
  Freshman Boys Boys Lacrosse)
 DESCRIPTION:Freshman Boys Boys Lacrosse - Home - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106203229@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270507T163000
+DTEND;TZID=America/New_York:20270507T183000
+SUMMARY:James Caldwell High School at West Morris Central High School (Fr
+ eshman Boys Boys Lacrosse)
+DESCRIPTION:Freshman Boys Boys Lacrosse - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104755060@super-essex-conference
