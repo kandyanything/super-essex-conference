@@ -219,6 +219,15 @@ SUMMARY:Bloomfield High School vs Hoboken High School (Junior Varsity Boy
 DESCRIPTION:Junior Varsity Boys Baseball - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106209999@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270320T100000
+DTEND;TZID=America/New_York:20270320T120000
+SUMMARY:Malcolm X Shabazz High School at Pequannock Township High School 
+ (Varsity Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105046944@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270320T110000
@@ -1197,6 +1206,15 @@ DTSTART;TZID=America/New_York:20270408T171500
 DTEND;TZID=America/New_York:20270408T191500
 SUMMARY:North Star Academy at Linden High School (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Away - 5:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106211322@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270409T160000
+DTEND;TZID=America/New_York:20270409T180000
+SUMMARY:Columbia High School at Pequannock Township High School (Freshman
+  Boys Baseball)
+DESCRIPTION:Freshman Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:106176021@super-essex-conference
