@@ -24,6 +24,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:arb:106239444@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270330T160000
+DTEND;TZID=America/New_York:20270330T180000
+SUMMARY:Montclair Kimberley Academy vs Kent Place School (Varsity Girls G
+ irls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:106082007@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270401T163000
@@ -60,6 +69,15 @@ SUMMARY:Montclair Kimberley Academy at Immaculate Heart Academy (Varsity
 DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106239472@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270415T160000
+DTEND;TZID=America/New_York:20270415T180000
+SUMMARY:Montclair Kimberley Academy vs Morris Knolls High School (Varsity
+  Girls Girls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105761173@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270417T110000
@@ -67,6 +85,15 @@ DTEND;TZID=America/New_York:20270417T130000
 SUMMARY:Montclair Kimberley Academy at James Caldwell High School (Varsit
  y Girls Girls Lacrosse)
 DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106239484@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270420T160000
+DTEND;TZID=America/New_York:20270420T180000
+SUMMARY:Montclair Kimberley Academy vs Ridgewood High School (Varsity Gir
+ ls Girls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105654059@super-essex-conference
@@ -78,6 +105,24 @@ SUMMARY:Montclair Kimberley Academy at Sparta High School (Varsity Girls
 DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106239506@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270424T150000
+DTEND;TZID=America/New_York:20270424T170000
+SUMMARY:Montclair Kimberley Academy vs Montclair High School (Varsity Gir
+ ls Girls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106239514@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270427T160000
+DTEND;TZID=America/New_York:20270427T180000
+SUMMARY:Glen Ridge High School at Montclair Kimberley Academy (Varsity Gi
+ rls Girls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:106118647@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270501T100000
@@ -85,5 +130,14 @@ DTEND;TZID=America/New_York:20270501T120000
 SUMMARY:Montclair Kimberley Academy at Glen Rock High School (Varsity Gir
  ls Girls Lacrosse)
 DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106239528@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270517T160000
+DTEND;TZID=America/New_York:20270517T180000
+SUMMARY:Montclair Kimberley Academy vs West Essex High School (Varsity Gi
+ rls Girls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:00 PM
 END:VEVENT
 END:VCALENDAR

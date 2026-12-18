@@ -114,9 +114,10 @@ UID:arb:105021974@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261218T170000
 DTEND;TZID=America/New_York:20261218T190000
-SUMMARY:Columbia High School at Irvington High School (Varsity Girls Girl
- s Wrestling)
+SUMMARY:[Canceled] Columbia High School at Irvington High School (Varsity
+  Girls Girls Wrestling)
 DESCRIPTION:Varsity Girls Girls Wrestling - Away - 5:00 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:106079395@super-essex-conference
@@ -336,6 +337,15 @@ DTEND;TZID=America/New_York:20270111T200000
 SUMMARY:West Orange High School vs East Brunswick High School (Varsity Gi
  rls Girls Wrestling)
 DESCRIPTION:Varsity Girls Girls Wrestling - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106239060@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270112T170000
+DTEND;TZID=America/New_York:20270112T190000
+SUMMARY:West Orange High School at Linden High School (Varsity Girls Girl
+ s Wrestling)
+DESCRIPTION:Varsity Girls Girls Wrestling - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105788942@super-essex-conference
