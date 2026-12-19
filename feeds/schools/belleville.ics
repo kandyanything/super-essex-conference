@@ -2763,7 +2763,7 @@ SUMMARY:Belleville High School at Cedar Grove High School (Varsity Boys B
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43483:7818896@super-essex-conference
+UID:ds:43483:7665009@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270123T133000
 DTEND;TZID=America/New_York:20270123T153000
@@ -3135,9 +3135,10 @@ UID:arb:104857146@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270212T160000
 DTEND;TZID=America/New_York:20270212T180000
-SUMMARY:Barringer High School vs Belleville High School (Freshman Boys Bo
- ys Basketball)
+SUMMARY:[Canceled] Barringer High School vs Belleville High School (Fresh
+ man Boys Boys Basketball)
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 4:00 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103843499@super-essex-conference
@@ -3147,6 +3148,15 @@ DTEND;TZID=America/New_York:20270212T181500
 SUMMARY:Belleville High School vs Bergenfield High School (Varsity Girls 
  Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106246662@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270212T173000
+DTEND;TZID=America/New_York:20270212T193000
+SUMMARY:Barringer High School vs Belleville High School (Junior Varsity B
+ oys Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103843511@super-essex-conference
