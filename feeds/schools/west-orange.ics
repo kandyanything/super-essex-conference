@@ -181,27 +181,27 @@ UID:arb:103202717@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260828T120000
 DTEND;TZID=America/New_York:20260828T140000
-SUMMARY:West Orange High School vs Nutley High School (Varsity Girls Girl
+SUMMARY:Nutley High School at West Orange High School (Varsity Girls Girl
  s Volleyball)
-DESCRIPTION:Varsity Girls Girls Volleyball - Home - 12:00 PM
+DESCRIPTION:Varsity Girls Girls Volleyball - Away - 12:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103202637@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260828T120000
 DTEND;TZID=America/New_York:20260828T140000
-SUMMARY:West Orange High School vs Nutley High School (Junior Varsity Gir
+SUMMARY:Nutley High School at West Orange High School (Junior Varsity Gir
  ls Girls Volleyball)
-DESCRIPTION:Junior Varsity Girls Girls Volleyball - Home - 12:00 PM
+DESCRIPTION:Junior Varsity Girls Girls Volleyball - Away - 12:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103202533@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260828T120000
 DTEND;TZID=America/New_York:20260828T140000
-SUMMARY:West Orange High School vs Nutley High School (Freshman Girls Gir
+SUMMARY:Nutley High School at West Orange High School (Freshman Girls Gir
  ls Volleyball)
-DESCRIPTION:Freshman Girls Girls Volleyball - Home - 12:00 PM
+DESCRIPTION:Freshman Girls Girls Volleyball - Away - 12:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101207967@super-essex-conference
@@ -478,18 +478,18 @@ UID:arb:103552276@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260909T160000
 DTEND;TZID=America/New_York:20260909T180000
-SUMMARY:West Orange High School at Nutley High School (Freshman Girls Gir
+SUMMARY:Nutley High School vs West Orange High School (Freshman Girls Gir
  ls Volleyball)
-DESCRIPTION:Freshman Girls Girls Volleyball - Away - 4:00 PM
+DESCRIPTION:Freshman Girls Girls Volleyball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:99101467@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260909T160000
 DTEND;TZID=America/New_York:20260909T180000
-SUMMARY:West Orange High School at Nutley High School (Varsity Girls Girl
+SUMMARY:Nutley High School vs West Orange High School (Varsity Girls Girl
  s Volleyball)
-DESCRIPTION:Varsity Girls Girls Volleyball - Away - 4:00 PM
+DESCRIPTION:Varsity Girls Girls Volleyball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102072911@super-essex-conference
@@ -505,9 +505,9 @@ UID:arb:99101475@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260909T171500
 DTEND;TZID=America/New_York:20260909T191500
-SUMMARY:West Orange High School at Nutley High School (Junior Varsity Gir
+SUMMARY:Nutley High School vs West Orange High School (Junior Varsity Gir
  ls Girls Volleyball)
-DESCRIPTION:Junior Varsity Girls Girls Volleyball - Away - 5:15 PM
+DESCRIPTION:Junior Varsity Girls Girls Volleyball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100631750@super-essex-conference
@@ -717,6 +717,15 @@ SUMMARY:Bloomfield High School at West Orange High School (Junior Varsity
 DESCRIPTION:Junior Varsity Girls Girls Volleyball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:99273966@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260916T160000
+DTEND;TZID=America/New_York:20260916T180000
+SUMMARY:Nutley High School vs West Orange High School (Varsity Girls Girl
+ s Tennis)
+DESCRIPTION:Varsity Girls Girls Tennis - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:102073068@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260916T160000
@@ -742,15 +751,6 @@ DTEND;TZID=America/New_York:20260916T180000
 SUMMARY:Seton Hall Prep vs West Orange High School (Varsity Boys Boys Soc
  cer)
 DESCRIPTION:Varsity Boys Boys Soccer - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:99273966@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260916T160000
-DTEND;TZID=America/New_York:20260916T180000
-SUMMARY:West Orange High School at Nutley High School (Varsity Girls Girl
- s Tennis)
-DESCRIPTION:Varsity Girls Girls Tennis - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:99092162@super-essex-conference
@@ -1284,18 +1284,18 @@ UID:arb:102178085@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260930T160000
 DTEND;TZID=America/New_York:20260930T180000
-SUMMARY:West Orange High School vs Nutley High School (Freshman Girls Gir
+SUMMARY:Nutley High School at West Orange High School (Freshman Girls Gir
  ls Volleyball)
-DESCRIPTION:Freshman Girls Girls Volleyball - Home - 4:00 PM
+DESCRIPTION:Freshman Girls Girls Volleyball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:99092193@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260930T160000
 DTEND;TZID=America/New_York:20260930T180000
-SUMMARY:West Orange High School vs Nutley High School (Junior Varsity Gir
+SUMMARY:Nutley High School at West Orange High School (Junior Varsity Gir
  ls Girls Volleyball)
-DESCRIPTION:Junior Varsity Girls Girls Volleyball - Home - 4:00 PM
+DESCRIPTION:Junior Varsity Girls Girls Volleyball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102072944@super-essex-conference
@@ -1311,9 +1311,9 @@ UID:arb:99092200@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260930T171500
 DTEND;TZID=America/New_York:20260930T191500
-SUMMARY:West Orange High School vs Nutley High School (Varsity Girls Girl
+SUMMARY:Nutley High School at West Orange High School (Varsity Girls Girl
  s Volleyball)
-DESCRIPTION:Varsity Girls Girls Volleyball - Home - 5:15 PM
+DESCRIPTION:Varsity Girls Girls Volleyball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100631819@super-essex-conference
@@ -1491,9 +1491,9 @@ UID:arb:102441555@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261006T160000
 DTEND;TZID=America/New_York:20261006T180000
-SUMMARY:[Canceled] West Orange High School vs Nutley High School (Junior 
+SUMMARY:[Canceled] Nutley High School at West Orange High School (Junior 
  Varsity Girls Girls Soccer)
-DESCRIPTION:Junior Varsity Girls Girls Soccer - Home - 4:00 PM
+DESCRIPTION:Junior Varsity Girls Girls Soccer - Away - 4:00 PM
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
@@ -1501,9 +1501,9 @@ UID:arb:102441388@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261006T160000
 DTEND;TZID=America/New_York:20261006T180000
-SUMMARY:West Orange High School vs Nutley High School (Varsity Girls Girl
+SUMMARY:Nutley High School at West Orange High School (Varsity Girls Girl
  s Soccer)
-DESCRIPTION:Varsity Girls Girls Soccer - Home - 4:00 PM
+DESCRIPTION:Varsity Girls Girls Soccer - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:99104400@super-essex-conference
@@ -1519,9 +1519,9 @@ UID:arb:103848531@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261007T160000
 DTEND;TZID=America/New_York:20261007T180000
-SUMMARY:West Orange High School at Nutley High School (Junior Varsity Gir
+SUMMARY:Nutley High School vs West Orange High School (Junior Varsity Gir
  ls Girls Soccer)
-DESCRIPTION:Junior Varsity Girls Girls Soccer - Away - 4:00 PM
+DESCRIPTION:Junior Varsity Girls Girls Soccer - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:99104415@super-essex-conference
@@ -1642,6 +1642,15 @@ SUMMARY:Glen Ridge High School vs West Orange High School (Varsity Girls
 DESCRIPTION:Varsity Girls Girls Soccer - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:102073010@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261012T160000
+DTEND;TZID=America/New_York:20261012T180000
+SUMMARY:Nutley High School at West Orange High School (Junior Varsity Boy
+ s Boys Soccer)
+DESCRIPTION:Junior Varsity Boys Boys Soccer - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104552306@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261012T160000
@@ -1651,22 +1660,13 @@ SUMMARY:West Essex High School at West Orange High School (Junior Varsity
 DESCRIPTION:Junior Varsity Boys Football - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:102073010@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261012T160000
-DTEND;TZID=America/New_York:20261012T180000
-SUMMARY:West Orange High School vs Nutley High School (Junior Varsity Boy
- s Boys Soccer)
-DESCRIPTION:Junior Varsity Boys Boys Soccer - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:102068646@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261012T180000
 DTEND;TZID=America/New_York:20261012T200000
-SUMMARY:West Orange High School vs Nutley High School (Varsity Boys Boys 
+SUMMARY:Nutley High School at West Orange High School (Varsity Boys Boys 
  Soccer)
-DESCRIPTION:Varsity Boys Boys Soccer - Home - 6:00 PM
+DESCRIPTION:Varsity Boys Boys Soccer - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:99092213@super-essex-conference
@@ -2488,9 +2488,9 @@ UID:arb:103804800@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T161500
 DTEND;TZID=America/New_York:20261219T181500
-SUMMARY:West Orange High School at Nutley High School (Varsity Boys Boys 
+SUMMARY:Nutley High School vs West Orange High School (Varsity Boys Boys 
  Ice Hockey)
-DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 4:15 PM
+DESCRIPTION:Varsity Boys Boys Ice Hockey - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105883944@super-essex-conference
@@ -4121,6 +4121,24 @@ SUMMARY:Montclair High School at West Orange High School (Junior Varsity
 DESCRIPTION:Junior Varsity Boys Boys Volleyball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:102569755@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270412T160000
+DTEND;TZID=America/New_York:20270412T180000
+SUMMARY:Nutley High School at West Orange High School (Varsity Girls Soft
+ ball)
+DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:102566612@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270412T160000
+DTEND;TZID=America/New_York:20270412T180000
+SUMMARY:Nutley High School at West Orange High School (Varsity Boys Baseb
+ all)
+DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105655145@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270412T160000
@@ -4128,24 +4146,6 @@ DTEND;TZID=America/New_York:20270412T180000
 SUMMARY:West Orange High School at Arthur L. Johnson High School (Varsity
   Girls Girls Lacrosse)
 DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:102569755@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270412T160000
-DTEND;TZID=America/New_York:20270412T180000
-SUMMARY:West Orange High School vs Nutley High School (Varsity Girls Soft
- ball)
-DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:102566612@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270412T160000
-DTEND;TZID=America/New_York:20270412T180000
-SUMMARY:West Orange High School vs Nutley High School (Varsity Boys Baseb
- all)
-DESCRIPTION:Varsity Boys Baseball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102466444@super-essex-conference
@@ -4179,9 +4179,9 @@ UID:arb:102566467@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270414T160000
 DTEND;TZID=America/New_York:20270414T180000
-SUMMARY:West Orange High School at Nutley High School (Varsity Boys Baseb
+SUMMARY:Nutley High School vs West Orange High School (Varsity Boys Baseb
  all)
-DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
+DESCRIPTION:Varsity Boys Baseball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105896400@super-essex-conference
@@ -4412,9 +4412,9 @@ UID:arb:102569606@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270510T160000
 DTEND;TZID=America/New_York:20270510T180000
-SUMMARY:West Orange High School at Nutley High School (Varsity Girls Soft
+SUMMARY:Nutley High School vs West Orange High School (Varsity Girls Soft
  ball)
-DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
+DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:106069497@super-essex-conference

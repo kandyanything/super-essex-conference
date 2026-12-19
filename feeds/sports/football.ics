@@ -147,6 +147,14 @@ SUMMARY:Millburn High School vs Arthur L. Johnson High School (Varsity Bo
 DESCRIPTION:Varsity Boys Football - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:98884455@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260818T100000
+DTEND;TZID=America/New_York:20260818T120000
+SUMMARY:Nutley High School at Clifton High School (Varsity Boys Football)
+DESCRIPTION:Varsity Boys Football - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:101603217@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260818T140000
@@ -226,6 +234,16 @@ DTEND;TZID=America/New_York:20260820T170000
 SUMMARY:Seton Hall Prep vs Paramus Catholic High School (Varsity Boys Foo
  tball)
 DESCRIPTION:Varsity Boys Football - Home - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:103305128@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260820T180000
+DTEND;TZID=America/New_York:20260820T200000
+SUMMARY:[Canceled] Nutley High School vs Hasbrouck Heights High School (V
+ arsity Boys Football)
+DESCRIPTION:Varsity Boys Football - Home - 6:00 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102448830@super-essex-conference
@@ -469,6 +487,15 @@ SUMMARY:Columbia High School vs Hillside High School (Varsity Boys Footba
 DESCRIPTION:Varsity Boys Football - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:100033915@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260828T180000
+DTEND;TZID=America/New_York:20260828T200000
+SUMMARY:Nutley High School at Pascack Valley High School (Varsity Boys Fo
+ otball)
+DESCRIPTION:Varsity Boys Football - Away - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:99665022@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260828T180000
@@ -584,6 +611,15 @@ DTEND;TZID=America/New_York:20260829T113000
 SUMMARY:East Orange Campus High School at Piscataway High School (Freshma
  n Boys Football)
 DESCRIPTION:Freshman Boys Football - Away - 9:30 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:100309324@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260829T093000
+DTEND;TZID=America/New_York:20260829T113000
+SUMMARY:Nutley High School vs Pascack Valley High School (Junior Varsity 
+ Boys Football)
+DESCRIPTION:Junior Varsity Boys Football - Home - 9:30 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101196079@super-essex-conference
@@ -860,8 +896,8 @@ UID:arb:99310867@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260904T190000
 DTEND;TZID=America/New_York:20260904T210000
-SUMMARY:Orange High School vs Nutley High School (Varsity Boys Football)
-DESCRIPTION:Varsity Boys Football - Home - 7:00 PM
+SUMMARY:Nutley High School at Orange High School (Varsity Boys Football)
+DESCRIPTION:Varsity Boys Football - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101471867@super-essex-conference
@@ -913,9 +949,9 @@ UID:arb:100309517@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260905T090000
 DTEND;TZID=America/New_York:20260905T110000
-SUMMARY:Orange High School at Nutley High School (Junior Varsity Boys Foo
+SUMMARY:Nutley High School vs Orange High School (Junior Varsity Boys Foo
  tball)
-DESCRIPTION:Junior Varsity Boys Football - Away - 9:00 AM
+DESCRIPTION:Junior Varsity Boys Football - Home - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:99665593@super-essex-conference
@@ -1121,9 +1157,9 @@ UID:arb:100309204@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260910T183000
 DTEND;TZID=America/New_York:20260910T203000
-SUMMARY:Weequahic High School at Nutley High School (Varsity Boys Footbal
+SUMMARY:Nutley High School vs Weequahic High School (Varsity Boys Footbal
  l)
-DESCRIPTION:Varsity Boys Football - Away - 6:30 PM
+DESCRIPTION:Varsity Boys Football - Home - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:99528896@super-essex-conference
@@ -1231,6 +1267,15 @@ DTEND;TZID=America/New_York:20260912T110000
 SUMMARY:Seton Hall Prep vs Bergen Catholic High School (Freshman Boys Foo
  tball)
 DESCRIPTION:Freshman Boys Football - Home - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:99646061@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260912T093000
+DTEND;TZID=America/New_York:20260912T113000
+SUMMARY:Nutley High School at Northern Highlands Regional High School (Fr
+ eshman Boys Football)
+DESCRIPTION:Freshman Boys Football - Away - 9:30 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100534770@super-essex-conference
@@ -1481,6 +1526,15 @@ SUMMARY:Malcolm X Shabazz High School vs West Orange High School (Varsity
 DESCRIPTION:Varsity Boys Football - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:100309208@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260918T190000
+DTEND;TZID=America/New_York:20260918T210000
+SUMMARY:Nutley High School vs Wayne Hills High School (Varsity Boys Footb
+ all)
+DESCRIPTION:Varsity Boys Football - Home - 7:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:98884539@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260919T090000
@@ -1523,6 +1577,25 @@ DTSTART;TZID=America/New_York:20260919T090000
 DTEND;TZID=America/New_York:20260919T110000
 SUMMARY:Malcolm X Shabazz High School at West Orange High School (Freshma
  n Boys Football)
+DESCRIPTION:Freshman Boys Football - Away - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:103551527@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260919T090000
+DTEND;TZID=America/New_York:20260919T110000
+SUMMARY:[Canceled] Nutley High School vs Wayne Hills High School (Junior 
+ Varsity Boys Football)
+DESCRIPTION:Junior Varsity Boys Football - Home - 9:00 AM
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:100155910@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260919T090000
+DTEND;TZID=America/New_York:20260919T110000
+SUMMARY:Nutley High School at Wayne Hills High School (Freshman Boys Foot
+ ball)
 DESCRIPTION:Freshman Boys Football - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
@@ -1889,6 +1962,15 @@ DESCRIPTION:Freshman Boys Football - Away - 9:00 AM
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:103881922@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260926T090000
+DTEND;TZID=America/New_York:20260926T110000
+SUMMARY:Nutley High School at Lyndhurst High School (Freshman Boys Footba
+ ll)
+DESCRIPTION:Freshman Boys Football - Away - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:100384839@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260926T100000
@@ -2153,6 +2235,15 @@ SUMMARY:Bloomfield High School vs West Orange High School (Varsity Boys F
 DESCRIPTION:Varsity Boys Football - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:99666539@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261002T183000
+DTEND;TZID=America/New_York:20261002T203000
+SUMMARY:Nutley High School at Wayne Valley High School (Varsity Boys Foot
+ ball)
+DESCRIPTION:Varsity Boys Football - Away - 6:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:99231531@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261002T183000
@@ -2241,6 +2332,15 @@ DTEND;TZID=America/New_York:20261003T110000
 SUMMARY:Montclair High School at Clifton High School (Freshman Boys Footb
  all)
 DESCRIPTION:Freshman Boys Football - Away - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:100309526@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261003T090000
+DTEND;TZID=America/New_York:20261003T110000
+SUMMARY:Nutley High School vs Wayne Valley High School (Junior Varsity Bo
+ ys Football)
+DESCRIPTION:Junior Varsity Boys Football - Home - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:99665604@super-essex-conference
@@ -3295,9 +3395,9 @@ UID:arb:104189522@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261022T180000
 DTEND;TZID=America/New_York:20261022T200000
-SUMMARY:West Essex High School at Nutley High School (Freshman Boys Footb
+SUMMARY:Nutley High School vs West Essex High School (Freshman Boys Footb
  all)
-DESCRIPTION:Freshman Boys Football - Away - 6:00 PM
+DESCRIPTION:Freshman Boys Football - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:99661954@super-essex-conference
@@ -3313,9 +3413,9 @@ UID:arb:99231540@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261023T183000
 DTEND;TZID=America/New_York:20261023T203000
-SUMMARY:West Essex High School vs Nutley High School (Varsity Boys Footba
+SUMMARY:Nutley High School at West Essex High School (Varsity Boys Footba
  ll)
-DESCRIPTION:Varsity Boys Football - Home - 6:30 PM
+DESCRIPTION:Varsity Boys Football - Away - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100195358@super-essex-conference
@@ -3409,6 +3509,16 @@ SUMMARY:Montclair High School vs West Orange High School (Freshman Boys F
 DESCRIPTION:Freshman Boys Football - Home - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:100309543@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261024T090000
+DTEND;TZID=America/New_York:20261024T110000
+SUMMARY:[Canceled] Nutley High School vs West Essex High School (Junior V
+ arsity Boys Football)
+DESCRIPTION:Junior Varsity Boys Football - Home - 9:00 AM
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:103220368@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261024T090000
@@ -3416,16 +3526,6 @@ DTEND;TZID=America/New_York:20261024T110000
 SUMMARY:West Essex High School at Passaic County Tech Institute (Freshman
   Boys Football)
 DESCRIPTION:Freshman Boys Football - Away - 9:00 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:100309543@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261024T090000
-DTEND;TZID=America/New_York:20261024T110000
-SUMMARY:[Canceled] West Essex High School at Nutley High School (Junior V
- arsity Boys Football)
-DESCRIPTION:Junior Varsity Boys Football - Away - 9:00 AM
-STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102787354@super-essex-conference
@@ -3611,6 +3711,14 @@ DTSTART;TZID=America/New_York:20261029T183000
 DTEND;TZID=America/New_York:20261029T203000
 SUMMARY:Columbia High School vs Lincoln High School (Varsity Boys Footbal
  l)
+DESCRIPTION:Varsity Boys Football - Home - 6:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104883719@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261029T183000
+DTEND;TZID=America/New_York:20261029T203000
+SUMMARY:Nutley High School vs Clifton High School (Varsity Boys Football)
 DESCRIPTION:Varsity Boys Football - Home - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT

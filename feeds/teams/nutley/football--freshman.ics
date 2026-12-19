@@ -23,6 +23,33 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:arb:99646061@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260912T093000
+DTEND;TZID=America/New_York:20260912T113000
+SUMMARY:Nutley High School at Northern Highlands Regional High School (Fr
+ eshman Boys Football)
+DESCRIPTION:Freshman Boys Football - Away - 9:30 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:100155910@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260919T090000
+DTEND;TZID=America/New_York:20260919T110000
+SUMMARY:Nutley High School at Wayne Hills High School (Freshman Boys Foot
+ ball)
+DESCRIPTION:Freshman Boys Football - Away - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:103881922@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260926T090000
+DTEND;TZID=America/New_York:20260926T110000
+SUMMARY:Nutley High School at Lyndhurst High School (Freshman Boys Footba
+ ll)
+DESCRIPTION:Freshman Boys Football - Away - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:100100601@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261017T090000
@@ -36,8 +63,8 @@ UID:arb:104189522@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261022T180000
 DTEND;TZID=America/New_York:20261022T200000
-SUMMARY:West Essex High School at Nutley High School (Freshman Boys Footb
+SUMMARY:Nutley High School vs West Essex High School (Freshman Boys Footb
  all)
-DESCRIPTION:Freshman Boys Football - Away - 6:00 PM
+DESCRIPTION:Freshman Boys Football - Home - 6:00 PM
 END:VEVENT
 END:VCALENDAR

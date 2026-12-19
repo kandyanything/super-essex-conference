@@ -24,13 +24,32 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:arb:100309324@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260829T093000
+DTEND;TZID=America/New_York:20260829T113000
+SUMMARY:Nutley High School vs Pascack Valley High School (Junior Varsity 
+ Boys Football)
+DESCRIPTION:Junior Varsity Boys Football - Home - 9:30 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:100309517@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260905T090000
 DTEND;TZID=America/New_York:20260905T110000
-SUMMARY:Orange High School at Nutley High School (Junior Varsity Boys Foo
+SUMMARY:Nutley High School vs Orange High School (Junior Varsity Boys Foo
  tball)
-DESCRIPTION:Junior Varsity Boys Football - Away - 9:00 AM
+DESCRIPTION:Junior Varsity Boys Football - Home - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:103551527@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260919T090000
+DTEND;TZID=America/New_York:20260919T110000
+SUMMARY:[Canceled] Nutley High School vs Wayne Hills High School (Junior 
+ Varsity Boys Football)
+DESCRIPTION:Junior Varsity Boys Football - Home - 9:00 AM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100121642@super-essex-conference
@@ -41,6 +60,15 @@ SUMMARY:[Canceled] Central High School vs Nutley High School (Junior Vars
  ity Boys Football)
 DESCRIPTION:Junior Varsity Boys Football - Home - 4:30 PM
 STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:100309526@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261003T090000
+DTEND;TZID=America/New_York:20261003T110000
+SUMMARY:Nutley High School vs Wayne Valley High School (Junior Varsity Bo
+ ys Football)
+DESCRIPTION:Junior Varsity Boys Football - Home - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100309538@super-essex-conference
@@ -66,9 +94,9 @@ UID:arb:100309543@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261024T090000
 DTEND;TZID=America/New_York:20261024T110000
-SUMMARY:[Canceled] West Essex High School at Nutley High School (Junior V
+SUMMARY:[Canceled] Nutley High School vs West Essex High School (Junior V
  arsity Boys Football)
-DESCRIPTION:Junior Varsity Boys Football - Away - 9:00 AM
+DESCRIPTION:Junior Varsity Boys Football - Home - 9:00 AM
 STATUS:CANCELLED
 END:VEVENT
 END:VCALENDAR
