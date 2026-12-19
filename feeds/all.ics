@@ -47827,7 +47827,7 @@ SUMMARY:West Essex High School vs Pope John XXIII High School (Middle Sch
 DESCRIPTION:Middle School Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43483:7699401@super-essex-conference
+UID:ds:43483:7818232@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261218T160000
 DTEND;TZID=America/New_York:20261218T180000
@@ -48815,7 +48815,7 @@ SUMMARY:Glen Ridge High School at Morristown High School (Varsity Girls G
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 1:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43483:7658875@super-essex-conference
+UID:ds:43483:7818280@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T133000
 DTEND;TZID=America/New_York:20261219T153000
@@ -49366,6 +49366,15 @@ SUMMARY:Cedar Grove High School at Hopatcong High School (Varsity Boys Bo
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106250686@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261221T180000
+DTEND;TZID=America/New_York:20261221T200000
+SUMMARY:Eagle Academy vs Newark School of Data Science (Junior Varsity Bo
+ ys Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105173353@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261221T180000
@@ -49434,9 +49443,10 @@ UID:arb:105525925@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T140000
 DTEND;TZID=America/New_York:20261222T160000
-SUMMARY:Saint Benedict's Prep vs Pioneer Academy (Varsity Girls Girls Bas
- ketball)
+SUMMARY:[Canceled] Saint Benedict's Prep vs Pioneer Academy (Varsity Girl
+ s Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 2:00 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105912931@super-essex-conference
@@ -55577,7 +55587,7 @@ SUMMARY:Verona High School at James Caldwell High School (Varsity Girls G
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43483:7566492@super-essex-conference
+UID:ds:43483:7818538@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T130000
 DTEND;TZID=America/New_York:20270109T150000
@@ -63144,7 +63154,7 @@ SUMMARY:Saint Benedict's Prep at Lawrenceville Prep (Varsity Boys Boys Fe
 DESCRIPTION:Varsity Boys Boys Fencing - Away - 1:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43483:7665009@super-essex-conference
+UID:ds:43483:7818896@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270123T133000
 DTEND;TZID=America/New_York:20270123T153000
