@@ -570,9 +570,9 @@ UID:arb:103900200@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261009T160000
 DTEND;TZID=America/New_York:20261009T180000
-SUMMARY:Nutley High School at West Essex High School (Junior Varsity Girl
+SUMMARY:West Essex High School vs Nutley High School (Junior Varsity Girl
  s Girls Volleyball)
-DESCRIPTION:Junior Varsity Girls Girls Volleyball - Away - 4:00 PM
+DESCRIPTION:Junior Varsity Girls Girls Volleyball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:99698427@super-essex-conference
@@ -584,21 +584,21 @@ SUMMARY:West Essex High School vs Passaic High School (Varsity Girls Girl
 DESCRIPTION:Varsity Girls Girls Volleyball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:99698488@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261009T170000
-DTEND;TZID=America/New_York:20261009T190000
-SUMMARY:Nutley High School at West Essex High School (Varsity Girls Girls
-  Volleyball)
-DESCRIPTION:Varsity Girls Girls Volleyball - Away - 5:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:104598284@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261009T170000
 DTEND;TZID=America/New_York:20261009T190000
 SUMMARY:West Essex High School vs Passaic High School (Varsity Girls Girl
  s Volleyball)
+DESCRIPTION:Varsity Girls Girls Volleyball - Home - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:99698488@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261009T170000
+DTEND;TZID=America/New_York:20261009T190000
+SUMMARY:West Essex High School vs Nutley High School (Varsity Girls Girls
+  Volleyball)
 DESCRIPTION:Varsity Girls Girls Volleyball - Home - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -615,9 +615,9 @@ UID:arb:104598448@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261009T180000
 DTEND;TZID=America/New_York:20261009T200000
-SUMMARY:Nutley High School at West Essex High School (Varsity Girls Girls
+SUMMARY:West Essex High School vs Nutley High School (Varsity Girls Girls
   Volleyball)
-DESCRIPTION:Varsity Girls Girls Volleyball - Away - 6:00 PM
+DESCRIPTION:Varsity Girls Girls Volleyball - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104689941@super-essex-conference
@@ -652,21 +652,21 @@ SUMMARY:West Essex High School vs TBD (Freshman Girls Girls Volleyball)
 DESCRIPTION:Freshman Girls Girls Volleyball - Home - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:103900363@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261010T090000
-DTEND;TZID=America/New_York:20261010T110000
-SUMMARY:Nutley High School at West Essex High School (Freshman Girls Girl
- s Volleyball)
-DESCRIPTION:Freshman Girls Girls Volleyball - Away - 9:00 AM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:104516759@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261010T090000
 DTEND;TZID=America/New_York:20261010T110000
 SUMMARY:West Essex High School vs Hoboken High School (Freshman Girls Gir
  ls Volleyball)
+DESCRIPTION:Freshman Girls Girls Volleyball - Home - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:103900363@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261010T090000
+DTEND;TZID=America/New_York:20261010T110000
+SUMMARY:West Essex High School vs Nutley High School (Freshman Girls Girl
+ s Volleyball)
 DESCRIPTION:Freshman Girls Girls Volleyball - Home - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT

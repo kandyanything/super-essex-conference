@@ -415,9 +415,9 @@ UID:arb:99273959@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260903T160000
 DTEND;TZID=America/New_York:20260903T180000
-SUMMARY:Nutley High School vs West Essex High School (Varsity Girls Girls
+SUMMARY:West Essex High School at Nutley High School (Varsity Girls Girls
   Tennis)
-DESCRIPTION:Varsity Girls Girls Tennis - Home - 4:00 PM
+DESCRIPTION:Varsity Girls Girls Tennis - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103367233@super-essex-conference
@@ -823,18 +823,18 @@ UID:arb:102430182@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260914T160000
 DTEND;TZID=America/New_York:20260914T180000
-SUMMARY:Nutley High School at West Essex High School (Junior Varsity Boys
+SUMMARY:West Essex High School vs Nutley High School (Junior Varsity Boys
   Boys Soccer)
-DESCRIPTION:Junior Varsity Boys Boys Soccer - Away - 4:00 PM
+DESCRIPTION:Junior Varsity Boys Boys Soccer - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102430123@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260914T160000
 DTEND;TZID=America/New_York:20260914T180000
-SUMMARY:Nutley High School at West Essex High School (Varsity Boys Boys S
+SUMMARY:West Essex High School vs Nutley High School (Varsity Boys Boys S
  occer)
-DESCRIPTION:Varsity Boys Boys Soccer - Away - 4:00 PM
+DESCRIPTION:Varsity Boys Boys Soccer - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101729341@super-essex-conference
@@ -2280,9 +2280,9 @@ UID:arb:103900200@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261009T160000
 DTEND;TZID=America/New_York:20261009T180000
-SUMMARY:Nutley High School at West Essex High School (Junior Varsity Girl
+SUMMARY:West Essex High School vs Nutley High School (Junior Varsity Girl
  s Girls Volleyball)
-DESCRIPTION:Junior Varsity Girls Girls Volleyball - Away - 4:00 PM
+DESCRIPTION:Junior Varsity Girls Girls Volleyball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101796697@super-essex-conference
@@ -2340,21 +2340,21 @@ SUMMARY:North Star Academy at West Essex High School (Varsity Boys Boys S
 DESCRIPTION:Varsity Boys Boys Soccer - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:99698488@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261009T170000
-DTEND;TZID=America/New_York:20261009T190000
-SUMMARY:Nutley High School at West Essex High School (Varsity Girls Girls
-  Volleyball)
-DESCRIPTION:Varsity Girls Girls Volleyball - Away - 5:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:104598284@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261009T170000
 DTEND;TZID=America/New_York:20261009T190000
 SUMMARY:West Essex High School vs Passaic High School (Varsity Girls Girl
  s Volleyball)
+DESCRIPTION:Varsity Girls Girls Volleyball - Home - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:99698488@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261009T170000
+DTEND;TZID=America/New_York:20261009T190000
+SUMMARY:West Essex High School vs Nutley High School (Varsity Girls Girls
+  Volleyball)
 DESCRIPTION:Varsity Girls Girls Volleyball - Home - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -2371,9 +2371,9 @@ UID:arb:104598448@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261009T180000
 DTEND;TZID=America/New_York:20261009T200000
-SUMMARY:Nutley High School at West Essex High School (Varsity Girls Girls
+SUMMARY:West Essex High School vs Nutley High School (Varsity Girls Girls
   Volleyball)
-DESCRIPTION:Varsity Girls Girls Volleyball - Away - 6:00 PM
+DESCRIPTION:Varsity Girls Girls Volleyball - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104689941@super-essex-conference
@@ -2418,21 +2418,21 @@ DESCRIPTION:Freshman Boys Football - Away - 9:00 AM
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:103900363@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261010T090000
-DTEND;TZID=America/New_York:20261010T110000
-SUMMARY:Nutley High School at West Essex High School (Freshman Girls Girl
- s Volleyball)
-DESCRIPTION:Freshman Girls Girls Volleyball - Away - 9:00 AM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:104516759@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261010T090000
 DTEND;TZID=America/New_York:20261010T110000
 SUMMARY:West Essex High School vs Hoboken High School (Freshman Girls Gir
  ls Volleyball)
+DESCRIPTION:Freshman Girls Girls Volleyball - Home - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:103900363@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261010T090000
+DTEND;TZID=America/New_York:20261010T110000
+SUMMARY:West Essex High School vs Nutley High School (Freshman Girls Girl
+ s Volleyball)
 DESCRIPTION:Freshman Girls Girls Volleyball - Home - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
@@ -3141,9 +3141,9 @@ UID:arb:104189522@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261022T180000
 DTEND;TZID=America/New_York:20261022T200000
-SUMMARY:Nutley High School vs West Essex High School (Freshman Boys Footb
+SUMMARY:West Essex High School at Nutley High School (Freshman Boys Footb
  all)
-DESCRIPTION:Freshman Boys Football - Home - 6:00 PM
+DESCRIPTION:Freshman Boys Football - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104880632@super-essex-conference
@@ -3167,19 +3167,9 @@ UID:arb:99231540@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261023T183000
 DTEND;TZID=America/New_York:20261023T203000
-SUMMARY:Nutley High School at West Essex High School (Varsity Boys Footba
+SUMMARY:West Essex High School vs Nutley High School (Varsity Boys Footba
  ll)
-DESCRIPTION:Varsity Boys Football - Away - 6:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:100309543@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261024T090000
-DTEND;TZID=America/New_York:20261024T110000
-SUMMARY:[Canceled] Nutley High School vs West Essex High School (Junior V
- arsity Boys Football)
-DESCRIPTION:Junior Varsity Boys Football - Home - 9:00 AM
-STATUS:CANCELLED
+DESCRIPTION:Varsity Boys Football - Home - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103220368@super-essex-conference
@@ -3189,6 +3179,16 @@ DTEND;TZID=America/New_York:20261024T110000
 SUMMARY:West Essex High School at Passaic County Tech Institute (Freshman
   Boys Football)
 DESCRIPTION:Freshman Boys Football - Away - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:100309543@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261024T090000
+DTEND;TZID=America/New_York:20261024T110000
+SUMMARY:[Canceled] West Essex High School at Nutley High School (Junior V
+ arsity Boys Football)
+DESCRIPTION:Junior Varsity Boys Football - Away - 9:00 AM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:98490265@super-essex-conference
@@ -4698,9 +4698,9 @@ UID:arb:102072312@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270113T180000
 DTEND;TZID=America/New_York:20270113T200000
-SUMMARY:Nutley High School vs West Essex High School (Varsity Boys Boys W
+SUMMARY:West Essex High School at Nutley High School (Varsity Boys Boys W
  restling)
-DESCRIPTION:Varsity Boys Boys Wrestling - Home - 6:00 PM
+DESCRIPTION:Varsity Boys Boys Wrestling - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100550374@super-essex-conference
@@ -5834,15 +5834,6 @@ SUMMARY:West Essex High School vs Madison High School (Junior Varsity Gir
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:102416331@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270324T160000
-DTEND;TZID=America/New_York:20270324T180000
-SUMMARY:Nutley High School vs West Essex High School (Varsity Boys Boys V
- olleyball)
-DESCRIPTION:Varsity Boys Boys Volleyball - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:106175030@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270324T160000
@@ -5861,13 +5852,22 @@ SUMMARY:West Essex High School vs Roxbury High School (Junior Varsity Boy
 DESCRIPTION:Junior Varsity Boys Baseball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:102416331@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270324T160000
+DTEND;TZID=America/New_York:20270324T180000
+SUMMARY:West Essex High School at Nutley High School (Varsity Boys Boys V
+ olleyball)
+DESCRIPTION:Varsity Boys Boys Volleyball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:102416343@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270324T171500
 DTEND;TZID=America/New_York:20270324T191500
-SUMMARY:Nutley High School vs West Essex High School (Junior Varsity Boys
+SUMMARY:West Essex High School at Nutley High School (Junior Varsity Boys
   Boys Volleyball)
-DESCRIPTION:Junior Varsity Boys Boys Volleyball - Home - 5:15 PM
+DESCRIPTION:Junior Varsity Boys Boys Volleyball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:106175096@super-essex-conference
@@ -6422,15 +6422,6 @@ SUMMARY:Livingston High School at West Essex High School (Varsity Girls S
 DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:102440892@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270412T160000
-DTEND;TZID=America/New_York:20270412T180000
-SUMMARY:Nutley High School at West Essex High School (Varsity Boys Boys V
- olleyball)
-DESCRIPTION:Varsity Boys Boys Volleyball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:106074907@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270412T160000
@@ -6458,6 +6449,15 @@ SUMMARY:West Essex High School at Columbia High School (Varsity Boys Base
 DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:102440892@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270412T160000
+DTEND;TZID=America/New_York:20270412T180000
+SUMMARY:West Essex High School vs Nutley High School (Varsity Boys Boys V
+ olleyball)
+DESCRIPTION:Varsity Boys Boys Volleyball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105843802@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270412T163000
@@ -6471,9 +6471,9 @@ UID:arb:102440901@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270412T171500
 DTEND;TZID=America/New_York:20270412T191500
-SUMMARY:Nutley High School at West Essex High School (Junior Varsity Boys
+SUMMARY:West Essex High School vs Nutley High School (Junior Varsity Boys
   Boys Volleyball)
-DESCRIPTION:Junior Varsity Boys Boys Volleyball - Away - 5:15 PM
+DESCRIPTION:Junior Varsity Boys Boys Volleyball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:106075416@super-essex-conference
@@ -7296,18 +7296,18 @@ UID:arb:106174192@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270518T160000
 DTEND;TZID=America/New_York:20270518T180000
-SUMMARY:Nutley High School at West Essex High School (Freshman Boys Baseb
+SUMMARY:West Essex High School vs Nutley High School (Freshman Boys Baseb
  all)
-DESCRIPTION:Freshman Boys Baseball - Away - 4:00 PM
+DESCRIPTION:Freshman Boys Baseball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102566547@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270518T160000
 DTEND;TZID=America/New_York:20270518T180000
-SUMMARY:Nutley High School vs West Essex High School (Varsity Boys Baseba
+SUMMARY:West Essex High School at Nutley High School (Varsity Boys Baseba
  ll)
-DESCRIPTION:Varsity Boys Baseball - Home - 4:00 PM
+DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105843574@super-essex-conference

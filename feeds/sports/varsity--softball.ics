@@ -1261,9 +1261,9 @@ UID:arb:102569755@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270412T160000
 DTEND;TZID=America/New_York:20270412T180000
-SUMMARY:Nutley High School at West Orange High School (Varsity Girls Soft
+SUMMARY:West Orange High School vs Nutley High School (Varsity Girls Soft
  ball)
-DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
+DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102583113@super-essex-conference
@@ -1697,14 +1697,6 @@ SUMMARY:Newark Tech at North Star Academy (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:102581009@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270419T160000
-DTEND;TZID=America/New_York:20270419T180000
-SUMMARY:Nutley High School at Verona High School (Varsity Girls Softball)
-DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:106099914@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270419T160000
@@ -1720,6 +1712,14 @@ DTSTART;TZID=America/New_York:20270419T160000
 DTEND;TZID=America/New_York:20270419T180000
 SUMMARY:Technology High School vs West Caldwell Tech (Varsity Girls Softb
  all)
+DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:102581009@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270419T160000
+DTEND;TZID=America/New_York:20270419T180000
+SUMMARY:Verona High School vs Nutley High School (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -2024,15 +2024,6 @@ SUMMARY:Cedar Grove High School vs Arthur L. Johnson High School (Varsity
 DESCRIPTION:Varsity Girls Softball - Home - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:103248796@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270424T110000
-DTEND;TZID=America/New_York:20270424T130000
-SUMMARY:Nutley High School vs Saint Mary High School (Varsity Girls Softb
- all)
-DESCRIPTION:Varsity Girls Softball - Home - 11:00 AM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:103248876@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270424T130000
@@ -2188,15 +2179,6 @@ DTSTART;TZID=America/New_York:20270426T160000
 DTEND;TZID=America/New_York:20270426T180000
 SUMMARY:Mount Saint Dominic Academy vs Montclair High School (Varsity Gir
  ls Softball)
-DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:102569593@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270426T160000
-DTEND;TZID=America/New_York:20270426T180000
-SUMMARY:Nutley High School vs Columbia High School (Varsity Girls Softbal
- l)
 DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -2771,15 +2753,6 @@ SUMMARY:North Star Academy vs University High School (Varsity Girls Softb
 DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:102569606@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270510T160000
-DTEND;TZID=America/New_York:20270510T180000
-SUMMARY:Nutley High School vs West Orange High School (Varsity Girls Soft
- ball)
-DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:102585084@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270510T160000
@@ -2787,6 +2760,15 @@ DTEND;TZID=America/New_York:20270510T180000
 SUMMARY:Science Park High School vs West Side High School (Varsity Girls 
  Softball)
 DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:102569606@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270510T160000
+DTEND;TZID=America/New_York:20270510T180000
+SUMMARY:West Orange High School at Nutley High School (Varsity Girls Soft
+ ball)
+DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105720617@super-essex-conference
@@ -2965,15 +2947,6 @@ DTEND;TZID=America/New_York:20270517T181500
 SUMMARY:James Caldwell High School at Scotch Plains-Fanwood High School (
  Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:103520148@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270519T160000
-DTEND;TZID=America/New_York:20270519T180000
-SUMMARY:Nutley High School vs Westfield High School (Varsity Girls Softba
- ll)
-DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104628014@super-essex-conference
