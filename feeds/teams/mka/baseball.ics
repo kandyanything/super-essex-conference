@@ -32,6 +32,15 @@ SUMMARY:Millburn High School at Montclair Kimberley Academy (Varsity Boys
 DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106257562@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270331T160000
+DTEND;TZID=America/New_York:20270331T180000
+SUMMARY:Montclair Kimberley Academy vs Governor Livingston High School (V
+ arsity Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:106017583@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270331T160000
@@ -149,12 +158,39 @@ SUMMARY:Montclair Kimberley Academy vs Verona High School (Varsity Boys B
 DESCRIPTION:Varsity Boys Baseball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106257535@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270429T160000
+DTEND;TZID=America/New_York:20270429T180000
+SUMMARY:Montclair Kimberley Academy vs Jonathan Dayton High School (Varsi
+ ty Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106257550@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270501T143000
+DTEND;TZID=America/New_York:20270501T163000
+SUMMARY:Montclair Kimberley Academy vs Morris Catholic High School (Varsi
+ ty Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Home - 2:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:102566898@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270503T160000
 DTEND;TZID=America/New_York:20270503T180000
 SUMMARY:Montclair Kimberley Academy at Verona High School (Varsity Boys B
  aseball)
+DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106257573@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270513T160000
+DTEND;TZID=America/New_York:20270513T180000
+SUMMARY:Livingston High School at Montclair Kimberley Academy (Varsity Bo
+ ys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -183,5 +219,13 @@ DTEND;TZID=America/New_York:20270518T180000
 SUMMARY:James Caldwell High School at Montclair Kimberley Academy (Varsit
  y Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106257725@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270520T160000
+DTEND;TZID=America/New_York:20270520T180000
+SUMMARY:Montclair Kimberley Academy vs Newark Tech (Varsity Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Home - 4:00 PM
 END:VEVENT
 END:VCALENDAR
