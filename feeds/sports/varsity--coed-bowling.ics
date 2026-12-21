@@ -23,15 +23,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ds:42244:7684854@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261130T154500
-DTEND;TZID=America/New_York:20261130T174500
-SUMMARY:West Caldwell Tech vs Livingston High School (Varsity Coed Coed B
- owling)
-DESCRIPTION:Varsity Coed Coed Bowling - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:104676712@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261201T160000
@@ -48,15 +39,6 @@ SUMMARY:Montclair High School vs TBD (Varsity Coed Coed Bowling)
 DESCRIPTION:Varsity Coed Coed Bowling - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42244:7684874@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261203T154500
-DTEND;TZID=America/New_York:20261203T174500
-SUMMARY:West Caldwell Tech vs Millburn High School (Varsity Coed Coed Bow
- ling)
-DESCRIPTION:Varsity Coed Coed Bowling - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105563809@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261204T160000
@@ -64,15 +46,6 @@ DTEND;TZID=America/New_York:20261204T180000
 SUMMARY:Nutley High School at Bergen Catholic High School (Varsity Coed C
  oed Bowling)
 DESCRIPTION:Varsity Coed Coed Bowling - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:42244:7818011@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261207T154500
-DTEND;TZID=America/New_York:20261207T174500
-SUMMARY:West Caldwell Tech vs West Orange High School (Varsity Coed Coed 
- Bowling)
-DESCRIPTION:Varsity Coed Coed Bowling - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104676770@super-essex-conference
@@ -92,23 +65,6 @@ SUMMARY:Montclair High School vs TBD (Varsity Coed Coed Bowling)
 DESCRIPTION:Varsity Coed Coed Bowling - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42244:7818054@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261210T154500
-DTEND;TZID=America/New_York:20261210T174500
-SUMMARY:West Caldwell Tech vs James Caldwell High School (Varsity Coed Co
- ed Bowling)
-DESCRIPTION:Varsity Coed Coed Bowling - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:42244:7667439@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261214T154500
-DTEND;TZID=America/New_York:20261214T174500
-SUMMARY:West Caldwell Tech at Seton Hall Prep (Varsity Coed Coed Bowling)
-DESCRIPTION:Varsity Coed Coed Bowling - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:104676791@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261215T160000
@@ -125,24 +81,6 @@ DTEND;TZID=America/New_York:20261216T180000
 SUMMARY:Montclair High School vs Nutley High School (Varsity Coed Coed Bo
  wling)
 DESCRIPTION:Varsity Coed Coed Bowling - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:42244:7818182@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261217T154500
-DTEND;TZID=America/New_York:20261217T174500
-SUMMARY:West Caldwell Tech vs Millburn High School (Varsity Coed Coed Bow
- ling)
-DESCRIPTION:Varsity Coed Coed Bowling - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:42244:7818287@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261221T154500
-DTEND;TZID=America/New_York:20261221T174500
-SUMMARY:West Caldwell Tech at Livingston High School (Varsity Coed Coed B
- owling)
-DESCRIPTION:Varsity Coed Coed Bowling - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104676895@super-essex-conference
@@ -172,15 +110,6 @@ SUMMARY:West Orange High School at Morris Knolls High School (Varsity Coe
 DESCRIPTION:Varsity Coed Coed Bowling - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42244:7684998@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270104T154500
-DTEND;TZID=America/New_York:20270104T174500
-SUMMARY:West Caldwell Tech vs James Caldwell High School (Varsity Coed Co
- ed Bowling)
-DESCRIPTION:Varsity Coed Coed Bowling - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:104677048@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T160000
@@ -207,23 +136,6 @@ SUMMARY:Seton Hall Prep at Morris Knolls High School (Varsity Coed Coed B
 DESCRIPTION:Varsity Coed Coed Bowling - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42244:7818439@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270107T154500
-DTEND;TZID=America/New_York:20270107T174500
-SUMMARY:West Caldwell Tech at Seton Hall Prep (Varsity Coed Coed Bowling)
-DESCRIPTION:Varsity Coed Coed Bowling - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:42244:7685003@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270111T154500
-DTEND;TZID=America/New_York:20270111T174500
-SUMMARY:West Caldwell Tech vs West Orange High School (Varsity Coed Coed 
- Bowling)
-DESCRIPTION:Varsity Coed Coed Bowling - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:104677395@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T160000
@@ -239,40 +151,6 @@ DTSTART;TZID=America/New_York:20270113T160000
 DTEND;TZID=America/New_York:20270113T180000
 SUMMARY:Montclair High School vs TBD (Varsity Coed Coed Bowling)
 DESCRIPTION:Varsity Coed Coed Bowling - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:42244:7818652@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270114T154500
-DTEND;TZID=America/New_York:20270114T174500
-SUMMARY:West Caldwell Tech vs Livingston High School (Varsity Coed Coed B
- owling)
-DESCRIPTION:Varsity Coed Coed Bowling - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:42244:7818806@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270121T113000
-DTEND;TZID=America/New_York:20270121T133000
-SUMMARY:West Caldwell Tech vs TBD (Varsity Coed Coed Bowling)
-DESCRIPTION:Varsity Coed Coed Bowling - Home - 11:30 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:42244:7818808@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270121T130000
-DTEND;TZID=America/New_York:20270121T150000
-SUMMARY:West Caldwell Tech vs TBD (Varsity Coed Coed Bowling)
-DESCRIPTION:Varsity Coed Coed Bowling - Home - 1:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:42244:7685041@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270125T154500
-DTEND;TZID=America/New_York:20270125T174500
-SUMMARY:West Caldwell Tech vs Millburn High School (Varsity Coed Coed Bow
- ling)
-DESCRIPTION:Varsity Coed Coed Bowling - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104677461@super-essex-conference
@@ -291,24 +169,6 @@ DTEND;TZID=America/New_York:20270127T180000
 SUMMARY:Montclair High School vs Nutley High School (Varsity Coed Coed Bo
  wling)
 DESCRIPTION:Varsity Coed Coed Bowling - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:42244:7818981@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270128T154500
-DTEND;TZID=America/New_York:20270128T174500
-SUMMARY:West Caldwell Tech vs West Orange High School (Varsity Coed Coed 
- Bowling)
-DESCRIPTION:Varsity Coed Coed Bowling - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:42244:7685076@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270201T154500
-DTEND;TZID=America/New_York:20270201T174500
-SUMMARY:West Caldwell Tech vs James Caldwell High School (Varsity Coed Co
- ed Bowling)
-DESCRIPTION:Varsity Coed Coed Bowling - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104677570@super-essex-conference
@@ -337,14 +197,6 @@ SUMMARY:Montclair High School vs TBD (Varsity Coed Coed Bowling)
 DESCRIPTION:Varsity Coed Coed Bowling - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42244:7667473@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270204T154500
-DTEND;TZID=America/New_York:20270204T174500
-SUMMARY:West Caldwell Tech at Seton Hall Prep (Varsity Coed Coed Bowling)
-DESCRIPTION:Varsity Coed Coed Bowling - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105141525@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270204T160000
@@ -352,13 +204,5 @@ DTEND;TZID=America/New_York:20270204T180000
 SUMMARY:Nutley High School at Morris Knolls High School (Varsity Coed Coe
  d Bowling)
 DESCRIPTION:Varsity Coed Coed Bowling - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:42244:7752529@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270211T034500
-DTEND;TZID=America/New_York:20270211T054500
-SUMMARY:West Caldwell Tech vs TBD (Varsity Coed Coed Bowling)
-DESCRIPTION:Varsity Coed Coed Bowling - Home - 3:45 AM
 END:VEVENT
 END:VCALENDAR
