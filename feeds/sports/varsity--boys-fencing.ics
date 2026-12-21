@@ -172,9 +172,10 @@ UID:arb:104823214@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261221T160000
 DTEND;TZID=America/New_York:20261221T180000
-SUMMARY:West Essex High School at Kinnelon High School (Varsity Boys Boys
-  Fencing)
+SUMMARY:[Canceled] West Essex High School at Kinnelon High School (Varsit
+ y Boys Boys Fencing)
 DESCRIPTION:Varsity Boys Boys Fencing - Away - 4:00 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105828180@super-essex-conference
@@ -595,7 +596,7 @@ UID:arb:105900259@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270127T163000
 DTEND;TZID=America/New_York:20270127T183000
-SUMMARY:Columbia High School vs Not Listed (Varsity Boys Boys Fencing)
+SUMMARY:Columbia High School vs Eagle Academy (Varsity Boys Boys Fencing)
 DESCRIPTION:Varsity Boys Boys Fencing - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -695,6 +696,15 @@ DTEND;TZID=America/New_York:20270204T180000
 SUMMARY:Montclair Kimberley Academy vs Saint Benedict's Prep (Varsity Boy
  s Boys Fencing)
 DESCRIPTION:Varsity Boys Boys Fencing - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106270787@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270204T183000
+DTEND;TZID=America/New_York:20270204T203000
+SUMMARY:Columbia High School vs Bayonne High School (Varsity Boys Boys Fe
+ ncing)
+DESCRIPTION:Varsity Boys Boys Fencing - Home - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105680086@super-essex-conference

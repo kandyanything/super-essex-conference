@@ -4113,18 +4113,20 @@ UID:arb:104823268@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261221T160000
 DTEND;TZID=America/New_York:20261221T180000
-SUMMARY:West Essex High School at Kinnelon High School (Varsity Girls Gir
- ls Fencing)
+SUMMARY:[Canceled] West Essex High School at Kinnelon High School (Varsit
+ y Girls Girls Fencing)
 DESCRIPTION:Varsity Girls Girls Fencing - Away - 4:00 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104823214@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261221T160000
 DTEND;TZID=America/New_York:20261221T180000
-SUMMARY:West Essex High School at Kinnelon High School (Varsity Boys Boys
-  Fencing)
+SUMMARY:[Canceled] West Essex High School at Kinnelon High School (Varsit
+ y Boys Boys Fencing)
 DESCRIPTION:Varsity Boys Boys Fencing - Away - 4:00 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100549758@super-essex-conference
@@ -7344,6 +7346,24 @@ DTEND;TZID=America/New_York:20270521T181500
 SUMMARY:West Essex High School vs Passaic County Tech Institute (Freshman
   Boys Baseball)
 DESCRIPTION:Freshman Boys Baseball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106274678@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270522T100000
+DTEND;TZID=America/New_York:20270522T120000
+SUMMARY:West Essex High School at Northern Highlands Regional High School
+  (Varsity Girls Girls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106274757@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270522T113000
+DTEND;TZID=America/New_York:20270522T133000
+SUMMARY:West Essex High School at Northern Highlands Regional High School
+  (Junior Varsity Girls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:106176177@super-essex-conference

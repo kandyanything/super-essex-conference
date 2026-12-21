@@ -3277,15 +3277,6 @@ SUMMARY:Columbia High School vs Chatham High School (Varsity Boys Boys Fe
 DESCRIPTION:Varsity Boys Boys Fencing - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:102995898@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261222T160000
-DTEND;TZID=America/New_York:20261222T180000
-SUMMARY:Columbia High School vs Chatham High School (Freshman Girls Girls
-  Basketball)
-DESCRIPTION:Freshman Girls Girls Basketball - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:104342124@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T170000
@@ -3315,9 +3306,9 @@ UID:arb:105102000@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261223T150000
 DTEND;TZID=America/New_York:20261223T170000
-SUMMARY:West Orange High School vs Columbia High School (Varsity Boys Boy
+SUMMARY:Columbia High School at West Orange High School (Varsity Boys Boy
  s Wrestling)
-DESCRIPTION:Varsity Boys Boys Wrestling - Home - 3:00 PM
+DESCRIPTION:Varsity Boys Boys Wrestling - Away - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105887763@super-essex-conference
@@ -3358,15 +3349,6 @@ DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105989525@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:Columbia High School at Fair Lawn High School (Junior Varsity Boy
- s Boys Wrestling)
-DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105989524@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;VALUE=DATE:20261228
@@ -3378,8 +3360,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:105988478@super-essex-conference
 DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
 SUMMARY:Columbia High School at Warren Hills Regional High School (Varsit
  y Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away
@@ -4145,7 +4127,7 @@ UID:arb:105900259@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270127T163000
 DTEND;TZID=America/New_York:20270127T183000
-SUMMARY:Columbia High School vs Not Listed (Varsity Boys Boys Fencing)
+SUMMARY:Columbia High School vs Eagle Academy (Varsity Boys Boys Fencing)
 DESCRIPTION:Varsity Boys Boys Fencing - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -4292,6 +4274,24 @@ DTEND;TZID=America/New_York:20270204T193000
 SUMMARY:Columbia High School vs Irvington High School (Junior Varsity Boy
  s Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106270794@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270204T183000
+DTEND;TZID=America/New_York:20270204T203000
+SUMMARY:Columbia High School vs Bayonne High School (Varsity Girls Girls 
+ Fencing)
+DESCRIPTION:Varsity Girls Girls Fencing - Home - 6:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106270787@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270204T183000
+DTEND;TZID=America/New_York:20270204T203000
+SUMMARY:Columbia High School vs Bayonne High School (Varsity Boys Boys Fe
+ ncing)
+DESCRIPTION:Varsity Boys Boys Fencing - Home - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105892945@super-essex-conference

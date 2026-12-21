@@ -164,9 +164,10 @@ UID:arb:104823268@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261221T160000
 DTEND;TZID=America/New_York:20261221T180000
-SUMMARY:West Essex High School at Kinnelon High School (Varsity Girls Gir
- ls Fencing)
+SUMMARY:[Canceled] West Essex High School at Kinnelon High School (Varsit
+ y Girls Girls Fencing)
 DESCRIPTION:Varsity Girls Girls Fencing - Away - 4:00 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105828191@super-essex-conference
@@ -663,6 +664,15 @@ DTEND;TZID=America/New_York:20270204T180000
 SUMMARY:Montclair Kimberley Academy vs Saint Benedict's Prep (Varsity Gir
  ls Girls Fencing)
 DESCRIPTION:Varsity Girls Girls Fencing - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106270794@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270204T183000
+DTEND;TZID=America/New_York:20270204T203000
+SUMMARY:Columbia High School vs Bayonne High School (Varsity Girls Girls 
+ Fencing)
+DESCRIPTION:Varsity Girls Girls Fencing - Home - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105680174@super-essex-conference
