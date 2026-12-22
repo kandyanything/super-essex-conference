@@ -49083,9 +49083,10 @@ UID:arb:105007088@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T163000
 DTEND;TZID=America/New_York:20261222T183000
-SUMMARY:Malcolm X Shabazz High School vs Newark School of Global Studies 
- (Varsity Girls Girls Basketball)
+SUMMARY:[Canceled] Malcolm X Shabazz High School vs Newark School of Glob
+ al Studies (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:30 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100567949@super-essex-conference
@@ -49320,14 +49321,6 @@ DTEND;TZID=America/New_York:20261222T194500
 SUMMARY:North Star Academy at Newark School of Global Studies (Junior Var
  sity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104342142@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261222T180000
-DTEND;TZID=America/New_York:20261222T200000
-SUMMARY:Columbia High School vs TBD (Junior Varsity Boys Boys Wrestling)
-DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102615911@super-essex-conference
@@ -49741,6 +49734,15 @@ SUMMARY:Cedar Grove High School at TBD (Varsity Boys Boys Ice Hockey)
 DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105887772@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261223T160000
+DTEND;TZID=America/New_York:20261223T180000
+SUMMARY:Columbia High School vs West Caldwell Tech (Varsity Boys Boys Bas
+ ketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105486809@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261223T160000
@@ -49867,15 +49869,6 @@ DTEND;TZID=America/New_York:20261223T202000
 SUMMARY:West Essex High School vs West Morris Central High School (Junior
   Varsity Boys Boys Ice Hockey)
 DESCRIPTION:Junior Varsity Boys Boys Ice Hockey - Home - 6:20 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105887772@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261223T190000
-DTEND;TZID=America/New_York:20261223T210000
-SUMMARY:Columbia High School vs West Caldwell Tech (Varsity Boys Boys Bas
- ketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102669143@super-essex-conference
@@ -53177,15 +53170,6 @@ SUMMARY:Barringer High School vs Irvington High School (Junior Varsity Gi
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:101482409@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270107T173000
-DTEND;TZID=America/New_York:20270107T193000
-SUMMARY:Belleville High School at West Caldwell Tech (Junior Varsity Girl
- s Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:100553346@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T173000
@@ -54076,14 +54060,13 @@ SUMMARY:Nutley High School vs Union High School (Varsity Boys Boys Wrestl
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104509019@super-essex-conference
+UID:arb:104515476@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T090000
 DTEND;TZID=America/New_York:20270109T110000
-SUMMARY:[Canceled] Nutley High School vs Dover High School (Varsity Boys 
- Boys Wrestling)
+SUMMARY:Nutley High School vs Dover High School (Varsity Boys Boys Wrestl
+ ing)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 9:00 AM
-STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104726000@super-essex-conference
@@ -63428,15 +63411,6 @@ DTEND;TZID=America/New_York:20270126T193000
 SUMMARY:Barringer High School vs Golda Och Academy (Junior Varsity Boys B
  oys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:102616814@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270126T173000
-DTEND;TZID=America/New_York:20270126T193000
-SUMMARY:Belleville High School at West Caldwell Tech (Junior Varsity Girl
- s Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100564417@super-essex-conference
@@ -74389,6 +74363,15 @@ SUMMARY:Newark Lab High School at Hoboken High School (Varsity Girls Flag
 DESCRIPTION:Varsity Girls Flag Football - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106287131@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270401T110000
+DTEND;TZID=America/New_York:20270401T130000
+SUMMARY:Central High School at American History High School (Varsity Girl
+ s Flag Football)
+DESCRIPTION:Varsity Girls Flag Football - Away - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:102586953@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270401T160000
@@ -76719,6 +76702,15 @@ SUMMARY:University High School vs West Side High School (Varsity Girls So
 DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106287133@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270408T160000
+DTEND;TZID=America/New_York:20270408T180000
+SUMMARY:Weequahic High School at American History High School (Varsity Gi
+ rls Flag Football)
+DESCRIPTION:Varsity Girls Flag Football - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105216687@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270408T161500
@@ -78847,6 +78839,15 @@ DTEND;TZID=America/New_York:20270415T180000
 SUMMARY:Mount Saint Dominic Academy at Morris Hills High School (Varsity 
  Girls Girls Lacrosse)
 DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106287136@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270415T160000
+DTEND;TZID=America/New_York:20270415T180000
+SUMMARY:Newark Collegiate Academy at American History High School (Varsit
+ y Girls Flag Football)
+DESCRIPTION:Varsity Girls Flag Football - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102586486@super-essex-conference
@@ -83188,6 +83189,15 @@ DTEND;TZID=America/New_York:20270504T180000
 SUMMARY:Technology High School at West Side High School (Varsity Girls So
  ftball)
 DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106287145@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270504T160000
+DTEND;TZID=America/New_York:20270504T180000
+SUMMARY:West Side High School at American History High School (Varsity Gi
+ rls Flag Football)
+DESCRIPTION:Varsity Girls Flag Football - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104297639@super-essex-conference
