@@ -50282,6 +50282,15 @@ SUMMARY:Newark Collegiate Academy vs TBD (Junior Varsity Boys Boys Basket
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 10:30 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106289827@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261228T103000
+DTEND;TZID=America/New_York:20261228T123000
+SUMMARY:Montclair High School at River Dell Regional High School (Junior 
+ Varsity Girls Girls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 10:30 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104156860@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261228T103000
@@ -50869,7 +50878,8 @@ UID:arb:104042385@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:Bloomfield High School vs TBD (Junior Varsity Boys Boys Wrestling)
+SUMMARY:Bloomfield High School vs Bayonne High School (Junior Varsity Boy
+ s Boys Wrestling)
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home
 END:VEVENT
 BEGIN:VEVENT
@@ -50889,6 +50899,24 @@ DTEND;TZID=America/New_York:20261231T143000
 SUMMARY:Bard Early College at Ridgefield Park Jr-Sr High School (Varsity 
  Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 12:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106301672@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270101T134500
+DTEND;TZID=America/New_York:20270101T154500
+SUMMARY:Malcolm X Shabazz High School at Teaneck High School (Varsity Boy
+ s Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 1:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106301679@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270101T153000
+DTEND;TZID=America/New_York:20270101T173000
+SUMMARY:Saint Benedict's Prep at Rutgers Prep School (Varsity Boys Boys B
+ asketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101772843@super-essex-conference
@@ -65446,6 +65474,15 @@ DTEND;TZID=America/New_York:20270202T180000
 SUMMARY:Saint Vincent Academy vs West Caldwell Tech (Varsity Girls Girls 
  Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104670833@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270202T160000
+DTEND;TZID=America/New_York:20270202T180000
+SUMMARY:Technology High School at Empowerment Academy Charter School (Fre
+ shman Boys Boys Basketball)
+DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100552061@super-essex-conference
