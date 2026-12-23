@@ -24,6 +24,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:arb:106293190@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270316T173000
+DTEND;TZID=America/New_York:20270316T193000
+SUMMARY:Livingston High School vs Montville Township High School (Junior 
+ Varsity Girls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105652793@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270318T180000
@@ -31,6 +40,42 @@ DTEND;TZID=America/New_York:20270318T200000
 SUMMARY:Livingston High School at Cranford High School (Junior Varsity Gi
  rls Girls Lacrosse)
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106293197@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270320T113000
+DTEND;TZID=America/New_York:20270320T133000
+SUMMARY:Livingston High School vs Hunterdon Central Reg. High School (Jun
+ ior Varsity Girls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 11:30 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106293202@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270325T173000
+DTEND;TZID=America/New_York:20270325T193000
+SUMMARY:Livingston High School vs Wayne Valley High School (Junior Varsit
+ y Girls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106293207@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270330T180000
+DTEND;TZID=America/New_York:20270330T200000
+SUMMARY:Livingston High School vs Ramapo High School (Junior Varsity Girl
+ s Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106293211@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270402T173000
+DTEND;TZID=America/New_York:20270402T193000
+SUMMARY:Livingston High School vs Mount Olive Township School District (J
+ unior Varsity Girls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:106059186@super-essex-conference
@@ -42,6 +87,42 @@ SUMMARY:Livingston High School at Immaculata High School (Junior Varsity
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106293215@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270412T173000
+DTEND;TZID=America/New_York:20270412T193000
+SUMMARY:Livingston High School vs Lakeland Regional High School (Junior V
+ arsity Girls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106293217@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270429T173000
+DTEND;TZID=America/New_York:20270429T193000
+SUMMARY:Livingston High School vs Villa Walsh Academy (Junior Varsity Gir
+ ls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106293220@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270504T173000
+DTEND;TZID=America/New_York:20270504T193000
+SUMMARY:Livingston High School vs Hackettstown High School (Junior Varsit
+ y Girls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106293223@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270506T163000
+DTEND;TZID=America/New_York:20270506T183000
+SUMMARY:Livingston High School vs Governor Livingston High School (Junior
+  Varsity Girls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105972104@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270518T174500
@@ -49,6 +130,15 @@ DTEND;TZID=America/New_York:20270518T194500
 SUMMARY:Livingston High School at Morristown-Beard School (Junior Varsity
   Girls Girls Lacrosse)
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106293229@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270521T173000
+DTEND;TZID=America/New_York:20270521T193000
+SUMMARY:Livingston High School vs Madison High School (Junior Varsity Gir
+ ls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:106075505@super-essex-conference
