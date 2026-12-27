@@ -37,6 +37,23 @@ jobs:
       - name: Fetch every school
         run: node scripts/build-schedule.js
 
+      # DigitalSports is read once a day at most. Record that straight away, so a
+      # failure further down cannot make the next run read it all over again.
+      - name: Save DigitalSports progress
+        if: always()
+        run: |
+          git config user.name  "sec-schedule-bot"
+          git config user.email "actions@github.com"
+          git add scripts/ds-cache.json
+          if git diff --cached --quiet; then echo "no DigitalSports pass this run"; exit 0; fi
+          git commit -q -m "DigitalSports: daily pass [skip ci]"
+          for attempt in 1 2 3; do
+            git push && exit 0
+            git fetch origin main
+            git rebase --autostash -X theirs origin/main || { git rebase --abort || true; }
+          done
+          exit 1
+
       # A build can succeed while returning far too little, if a source changes
       # shape or fails. Fail here rather than publishing a gutted calendar - the
       # next run three hours later will try again.
@@ -96,3 +113,7 @@ jobs:
         run: |
           echo "::error title=Social posts are not updating::The schedule published, but Facebook/Instagram could not be refreshed - see the 'Refresh social posts' step for why. Usual fix: make a new Page token and update the META_PAGE_TOKEN secret (README.md, 'Social wall')."
           exit 1
+
+      # Runs after publishing, so a red run here never holds anything back.
+      - name: Flag stale DigitalSports schedules
+        run: node scripts/ds-status.js
