@@ -2712,8 +2712,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:104042810@super-essex-conference
 DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270122
-DTEND;VALUE=DATE:20270123
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
 SUMMARY:Belleville High School at TBD (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away
 END:VEVENT
@@ -3281,6 +3281,15 @@ DTSTART;TZID=America/New_York:20270321T080000
 DTEND;TZID=America/New_York:20270321T100000
 SUMMARY:Belleville High School at TBD (Varsity Coed Rowing/Crew)
 DESCRIPTION:Varsity Coed Rowing/Crew - Away - 8:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106354979@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270322T160000
+DTEND;TZID=America/New_York:20270322T180000
+SUMMARY:Belleville High School at Columbia High School (Varsity Boys Base
+ ball)
+DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105168293@super-essex-conference
