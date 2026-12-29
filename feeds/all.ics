@@ -43706,16 +43706,6 @@ SUMMARY:Montclair Kimberley Academy at Pingry (8th Girls Basketball)
 DESCRIPTION:8th Girls Basketball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104508209@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261210T173000
-DTEND;TZID=America/New_York:20261210T193000
-SUMMARY:[Canceled] Central High School at Newark School of Global Studies
-  (Junior Varsity Boys Boys Basketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
-STATUS:CANCELLED
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105576540@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261210T173000
@@ -43749,6 +43739,15 @@ DTEND;TZID=America/New_York:20261210T193000
 SUMMARY:West Essex High School at North Arlington High School (Varsity Bo
  ys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:43483:7818063@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261210T173000
+DTEND;TZID=America/New_York:20261210T193000
+SUMMARY:Newark School of Global Studies vs Central High School (Junior Va
+ rsity Boys Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100553250@super-essex-conference
@@ -45824,7 +45823,7 @@ SUMMARY:Science Park High School at West Orange High School (Varsity Boys
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43483:7818127@super-essex-conference
+UID:ds:43483:7638464@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261215T160000
 DTEND;TZID=America/New_York:20261215T180000
@@ -50021,7 +50020,7 @@ SUMMARY:Newark Academy at Science Park High School (Junior Varsity Boys B
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43483:7655844@super-essex-conference
+UID:ds:43483:7818318@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T173000
 DTEND;TZID=America/New_York:20261222T193000
@@ -50642,6 +50641,15 @@ DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:42244:7818333@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261223T190000
+DTEND;TZID=America/New_York:20261223T210000
+SUMMARY:West Caldwell Tech at Columbia High School (Varsity Boys Boys Bas
+ ketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:106188878@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261226T103000
@@ -51168,15 +51176,6 @@ SUMMARY:Millburn High School vs Verona High School (Freshman Boys Boys Ba
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42244:7659345@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261229T093000
-DTEND;TZID=America/New_York:20261229T113000
-SUMMARY:West Caldwell Tech vs Carteret High School (Varsity Girls Girls B
- asketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 9:30 AM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105213953@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261229T100000
@@ -51230,7 +51229,7 @@ SUMMARY:East Orange Campus High School at Payne Tech (Varsity Girls Girls
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105941262@super-essex-conference
+UID:arb:104561274@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261229T113000
 DTEND;TZID=America/New_York:20261229T133000
@@ -51272,6 +51271,15 @@ DTEND;TZID=America/New_York:20261229T140000
 SUMMARY:Newark Lab High School at North Arlington High School (Varsity Gi
  rls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 12:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:42244:7659345@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261229T123000
+DTEND;TZID=America/New_York:20261229T143000
+SUMMARY:West Caldwell Tech vs Carteret High School (Varsity Girls Girls B
+ asketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 12:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105660450@super-essex-conference
@@ -52501,13 +52509,13 @@ SUMMARY:East Side High School vs Verona High School (Varsity Boys Boys Sw
 DESCRIPTION:Varsity Boys Boys Swimming - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:100567891@super-essex-conference
+UID:ds:43483:7664898@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T161500
 DTEND;TZID=America/New_York:20270105T181500
-SUMMARY:Newark Lab High School at Newark School of Global Studies (Varsit
+SUMMARY:Newark School of Global Studies vs Newark Lab High School (Varsit
  y Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:15 PM
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100568361@super-essex-conference
@@ -55663,7 +55671,7 @@ SUMMARY:Verona High School at James Caldwell High School (Varsity Girls G
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43483:7818538@super-essex-conference
+UID:ds:43483:7566492@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T130000
 DTEND;TZID=America/New_York:20270109T150000
@@ -62119,6 +62127,15 @@ DTEND;TZID=America/New_York:20270121T193000
 SUMMARY:Newark School of Global Studies vs Verona High School (Junior Var
  sity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:43483:7664947@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270121T173000
+DTEND;TZID=America/New_York:20270121T193000
+SUMMARY:Newark School of Global Studies at Newark Lab High School (Varsit
+ y Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100563014@super-essex-conference

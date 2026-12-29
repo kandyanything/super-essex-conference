@@ -835,7 +835,7 @@ SUMMARY:North Star Academy at West Essex High School (Varsity Girls Girls
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:43483:7818127@super-essex-conference
+UID:ds:43483:7638464@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261215T160000
 DTEND;TZID=America/New_York:20261215T180000
@@ -1691,15 +1691,6 @@ SUMMARY:Mount Saint Dominic Academy vs Hasbrouck Heights High School (Var
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 1:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:42244:7659345@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261229T093000
-DTEND;TZID=America/New_York:20261229T113000
-SUMMARY:West Caldwell Tech vs Carteret High School (Varsity Girls Girls B
- asketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 9:30 AM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105213953@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261229T100000
@@ -1760,6 +1751,15 @@ DTEND;TZID=America/New_York:20261229T140000
 SUMMARY:Newark Lab High School at North Arlington High School (Varsity Gi
  rls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 12:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:42244:7659345@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261229T123000
+DTEND;TZID=America/New_York:20261229T143000
+SUMMARY:West Caldwell Tech vs Carteret High School (Varsity Girls Girls B
+ asketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 12:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105660450@super-essex-conference
@@ -2053,13 +2053,13 @@ SUMMARY:University High School at James Caldwell High School (Varsity Gir
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:100567891@super-essex-conference
+UID:ds:43483:7664898@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T161500
 DTEND;TZID=America/New_York:20270105T181500
-SUMMARY:Newark Lab High School at Newark School of Global Studies (Varsit
+SUMMARY:Newark School of Global Studies vs Newark Lab High School (Varsit
  y Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:15 PM
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100568361@super-essex-conference
@@ -3372,6 +3372,15 @@ DTEND;TZID=America/New_York:20270121T183000
 SUMMARY:Newark Lab High School vs Newark School of Global Studies (Varsit
  y Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:43483:7664947@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270121T173000
+DTEND;TZID=America/New_York:20270121T193000
+SUMMARY:Newark School of Global Studies at Newark Lab High School (Varsit
+ y Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100563827@super-essex-conference
