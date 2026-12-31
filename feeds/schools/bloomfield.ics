@@ -3202,10 +3202,9 @@ UID:arb:105692181@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261230T100000
 DTEND;TZID=America/New_York:20261230T120000
-SUMMARY:[Postponed] Bloomfield High School vs Verona High School (Varsity
-  Girls Girls Track & Field - Outdoor)
+SUMMARY:Bloomfield High School vs Verona High School (Varsity Girls Girls
+  Track & Field - Outdoor)
 DESCRIPTION:Varsity Girls Girls Track & Field - Outdoor - Home - 10:00 AM
-STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105636795@super-essex-conference
@@ -3812,6 +3811,15 @@ SUMMARY:Bloomfield High School at Montclair High School (Freshman Boys Bo
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:100548859@super-essex-conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270119T160000
+DTEND;TZID=America/New_York:20270119T180000
+SUMMARY:Bloomfield High School at Montclair High School (Varsity Boys Boy
+ s Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:100564397@super-essex-conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T173000
@@ -3828,15 +3836,6 @@ DTEND;TZID=America/New_York:20270119T193000
 SUMMARY:Bloomfield High School at Montclair High School (Junior Varsity B
  oys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:100548859@super-essex-conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270119T190000
-DTEND;TZID=America/New_York:20270119T210000
-SUMMARY:Bloomfield High School at Montclair High School (Varsity Boys Boy
- s Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102741013@super-essex-conference
